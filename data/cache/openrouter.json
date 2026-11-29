@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28",
+  "fetched_at": "2026-11-29",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -3697,24 +3697,6 @@
         "price_output_usd_per_m": 2.5,
         "slug": "moondream/moondream3.1-9b-a2b"
       },
-      "moonshotai/kimi-k2": {
-        "context_length": 131072,
-        "created": 1752263252,
-        "free_tier": false,
-        "hugging_face_id": "moonshotai/Kimi-K2-Instruct",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "kimi-k2",
-        "name": "MoonshotAI: Kimi K2 0711",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.57,
-        "price_output_usd_per_m": 2.3,
-        "slug": "moonshotai/kimi-k2"
-      },
       "moonshotai/kimi-k2-0905": {
         "context_length": 262144,
         "created": 1757021147,
@@ -3826,8 +3808,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2403,
-        "price_output_usd_per_m": 8.4023,
+        "price_input_usd_per_m": 0.253,
+        "price_output_usd_per_m": 8.8,
         "slug": "moonshotai/kimi-k3.1-pro"
       },
       "moonshotai/kimi-k3.1-pro:batch": {
@@ -4107,7 +4089,7 @@
           "text"
         ],
         "price_input_usd_per_m": 0.5,
-        "price_output_usd_per_m": 2.2,
+        "price_output_usd_per_m": 2.15,
         "slug": "nvidia/nemotron-3-ultra-550b-a55b"
       },
       "nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -6203,8 +6185,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.03,
-        "price_output_usd_per_m": 0.13,
+        "price_input_usd_per_m": 0.075,
+        "price_output_usd_per_m": 0.3,
         "slug": "openai/gpt-oss-20b"
       },
       "openai/gpt-oss-20b:batch": {
@@ -7101,8 +7083,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.085,
-        "price_output_usd_per_m": 0.125,
+        "price_input_usd_per_m": 0.078,
+        "price_output_usd_per_m": 0.114,
         "slug": "qwen/qwen3.5-9b"
       },
       "qwen/qwen3.5-flash-02-23": {
