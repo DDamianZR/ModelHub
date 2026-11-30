@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29",
+  "fetched_at": "2026-11-30",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -724,26 +724,6 @@
         "price_output_usd_per_m": 15.0,
         "slug": "anthropic/claude-sonnet-4.5"
       },
-      "anthropic/claude-sonnet-4.5:batch": {
-        "context_length": 1000000,
-        "created": 1759161676,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "claude-sonnet-4.5",
-        "name": "Anthropic: Claude Sonnet 4.5 (batch)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 1.5,
-        "price_output_usd_per_m": 7.5,
-        "slug": "anthropic/claude-sonnet-4.5:batch"
-      },
       "anthropic/claude-sonnet-4.6": {
         "context_length": 1000000,
         "created": 1771342990,
@@ -1301,8 +1281,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.89,
-        "price_output_usd_per_m": 1.5069,
+        "price_input_usd_per_m": 0.737,
+        "price_output_usd_per_m": 1.5063,
         "slug": "deepseek/deepseek-v4-pro"
       },
       "deepseek/deepseek-v4-pro-0813": {
@@ -2370,8 +2350,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0675,
-        "price_output_usd_per_m": 0.225,
+        "price_input_usd_per_m": 0.09,
+        "price_output_usd_per_m": 0.3,
         "slug": "google/gemma-4-26b-a4b-it"
       },
       "google/gemma-4-26b-a4b-it:free": {
@@ -2548,24 +2528,6 @@
         "price_output_usd_per_m": 0.18,
         "slug": "inclusionai/ling-3.0-flash-vl"
       },
-      "inclusionai/ling-3.0-tiny": {
-        "context_length": 262144,
-        "created": 1786034890,
-        "free_tier": false,
-        "hugging_face_id": "inclusionAI/Ling-3.0-tiny",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "ling-3.0-tiny",
-        "name": "inclusionAI: Ling 3.0 Tiny",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.015,
-        "price_output_usd_per_m": 0.045,
-        "slug": "inclusionai/ling-3.0-tiny"
-      },
       "inclusionai/ling-3.1-flash": {
         "context_length": 1048576,
         "created": 1790950024,
@@ -2583,6 +2545,25 @@
         "price_input_usd_per_m": 0.075,
         "price_output_usd_per_m": 0.225,
         "slug": "inclusionai/ling-3.1-flash"
+      },
+      "inclusionai/ling-3.2-air": {
+        "context_length": 262144,
+        "created": 1795589560,
+        "free_tier": false,
+        "hugging_face_id": "inclusionAI/Ling-3.2-air",
+        "input_modalities": [
+          "image",
+          "text"
+        ],
+        "key": "ling-3.2-air",
+        "name": "inclusionAI: Ling 3.2 Air",
+        "open_weights": true,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.5,
+        "price_output_usd_per_m": 1.0,
+        "slug": "inclusionai/ling-3.2-air"
       },
       "inclusionai/ling-3.2-flash": {
         "context_length": 1048576,
@@ -3659,44 +3640,6 @@
         "price_output_usd_per_m": 0.3,
         "slug": "mistralai/voxtral-small-24b-2507"
       },
-      "moondream/moondream3-preview": {
-        "context_length": 32000,
-        "created": 1792102385,
-        "free_tier": false,
-        "hugging_face_id": "moondream/moondream3-preview",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "key": "moondream3",
-        "name": "Moondream: Moondream 3 Preview",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.3,
-        "price_output_usd_per_m": 2.5,
-        "slug": "moondream/moondream3-preview"
-      },
-      "moondream/moondream3.1-9b-a2b": {
-        "context_length": 32000,
-        "created": 1792102373,
-        "free_tier": false,
-        "hugging_face_id": "moondream/moondream3.1-9B-A2B",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "key": "moondream3.1.9b-a2b",
-        "name": "Moondream: Moondream 3.1",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.3,
-        "price_output_usd_per_m": 2.5,
-        "slug": "moondream/moondream3.1-9b-a2b"
-      },
       "moonshotai/kimi-k2-0905": {
         "context_length": 262144,
         "created": 1757021147,
@@ -3768,8 +3711,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.6,
-        "price_output_usd_per_m": 3.0,
+        "price_input_usd_per_m": 0.63,
+        "price_output_usd_per_m": 3.5,
         "slug": "moonshotai/kimi-k2.7-code"
       },
       "moonshotai/kimi-k3": {
@@ -3942,63 +3885,6 @@
         "price_output_usd_per_m": 1.2,
         "slug": "motif-technologies/motif-3"
       },
-      "nex-agi/nex-n2.5-mini": {
-        "context_length": 262144,
-        "created": 1788890061,
-        "free_tier": false,
-        "hugging_face_id": "nex-agi/Nex-N2.5-mini",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "key": "nex-n2.5-mini",
-        "name": "Nex AGI: Nex-N2.5-Mini",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.025,
-        "price_output_usd_per_m": 0.1,
-        "slug": "nex-agi/nex-n2.5-mini"
-      },
-      "nex-agi/nex-n2.5-pro": {
-        "context_length": 262144,
-        "created": 1788890050,
-        "free_tier": false,
-        "hugging_face_id": "nex-agi/Nex-N2.5-Pro",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "key": "nex-n2.5-pro",
-        "name": "Nex AGI: Nex-N2.5-Pro",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.075,
-        "price_output_usd_per_m": 0.25,
-        "slug": "nex-agi/nex-n2.5-pro"
-      },
-      "nex-agi/nex-n2.6": {
-        "context_length": 262144,
-        "created": 1794282379,
-        "free_tier": false,
-        "hugging_face_id": "nex-agi/Nex-N2.6",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "key": "nex-n2.6",
-        "name": "Nex AGI: Nex-N2.6",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.12,
-        "price_output_usd_per_m": 0.4,
-        "slug": "nex-agi/nex-n2.6"
-      },
       "nousresearch/hermes-4-405b": {
         "context_length": 131072,
         "created": 1756235463,
@@ -4110,25 +3996,6 @@
         "price_output_usd_per_m": 0.0,
         "slug": "nvidia/nemotron-3-ultra-550b-a55b:free"
       },
-      "nvidia/nemotron-3.5-content-safety": {
-        "context_length": 131072,
-        "created": 1780581864,
-        "free_tier": false,
-        "hugging_face_id": "nvidia/Nemotron-3.5-Content-Safety",
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "key": "nemotron-3.5-content-safety",
-        "name": "NVIDIA: Nemotron 3.5 Content Safety",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.2,
-        "price_output_usd_per_m": 0.2,
-        "slug": "nvidia/nemotron-3.5-content-safety"
-      },
       "nvidia/nemotron-3.5-lightning": {
         "context_length": 1048576,
         "created": 1786452751,
@@ -4143,7 +4010,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.05,
+        "price_input_usd_per_m": 0.07,
         "price_output_usd_per_m": 0.2,
         "slug": "nvidia/nemotron-3.5-lightning"
       },
@@ -7083,8 +6950,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.078,
-        "price_output_usd_per_m": 0.114,
+        "price_input_usd_per_m": 0.085,
+        "price_output_usd_per_m": 0.125,
         "slug": "qwen/qwen3.5-9b"
       },
       "qwen/qwen3.5-flash-02-23": {
@@ -7804,8 +7671,28 @@
         "price_output_usd_per_m": 1.15,
         "slug": "stepfun/step-3.7-flash"
       },
-      "stepfun/step-5-preview": {
+      "stepfun/step-5": {
         "context_length": 1000000,
+        "created": 1796019325,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "key": "step-5",
+        "name": "StepFun: Step 5",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 1.0,
+        "price_output_usd_per_m": 2.7,
+        "slug": "stepfun/step-5"
+      },
+      "stepfun/step-5-preview": {
+        "context_length": 262144,
         "created": 1791462849,
         "free_tier": false,
         "hugging_face_id": "stepfun-ai/Step-5-Preview",
@@ -7892,8 +7779,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.132,
-        "price_output_usd_per_m": 0.528,
+        "price_input_usd_per_m": 0.0825,
+        "price_output_usd_per_m": 0.33,
         "slug": "tencent/hy3"
       },
       "tencent/hy4": {
@@ -7930,8 +7817,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.035,
-        "price_output_usd_per_m": 0.1405,
+        "price_input_usd_per_m": 0.07,
+        "price_output_usd_per_m": 0.281,
         "slug": "tencent/hy4-flash"
       },
       "tencent/hy4-preview": {
@@ -7948,8 +7835,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.834,
-        "price_output_usd_per_m": 2.501,
+        "price_input_usd_per_m": 0.7506,
+        "price_output_usd_per_m": 2.2509,
         "slug": "tencent/hy4-preview"
       },
       "thedrummer/cydonia-24b-v4.1": {
@@ -8623,8 +8510,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.6,
-        "price_output_usd_per_m": 2.2,
+        "price_input_usd_per_m": 0.4,
+        "price_output_usd_per_m": 1.75,
         "slug": "z-ai/glm-4.7"
       },
       "z-ai/glm-4.7-flash": {
@@ -8717,24 +8604,6 @@
         "price_output_usd_per_m": 6.8,
         "slug": "z-ai/glm-5.2"
       },
-      "z-ai/glm-5.2:batch": {
-        "context_length": 1048576,
-        "created": 1781631930,
-        "free_tier": false,
-        "hugging_face_id": "zai-org/GLM-5.2",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "glm-5.2",
-        "name": "Z.ai: GLM 5.2 (batch)",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.322,
-        "price_output_usd_per_m": 0.989,
-        "slug": "z-ai/glm-5.2:batch"
-      },
       "z-ai/glm-5.3": {
         "context_length": 1048576,
         "created": 1787086655,
@@ -8769,8 +8638,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.15,
-        "price_output_usd_per_m": 0.5,
+        "price_input_usd_per_m": 0.0356,
+        "price_output_usd_per_m": 0.0815,
         "slug": "z-ai/glm-5.3-flash"
       },
       "z-ai/glm-5.3-flash:batch": {
@@ -9088,6 +8957,26 @@
         "price_output_usd_per_m": 12.2894,
         "slug": "~moonshotai/kimi-latest"
       },
+      "~moonshotai/kimi-pro-latest": {
+        "context_length": 1048576,
+        "created": 1796047803,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "key": "kimi-pro",
+        "name": "MoonshotAI: Kimi Pro Latest",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.2403,
+        "price_output_usd_per_m": 8.1523,
+        "slug": "~moonshotai/kimi-pro-latest"
+      },
       "~openai/gpt-astra-latest": {
         "context_length": 1050000,
         "created": 1789130932,
@@ -9261,8 +9150,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0699,
-        "price_output_usd_per_m": 1.4,
+        "price_input_usd_per_m": 0.0698,
+        "price_output_usd_per_m": 1.32,
         "slug": "~z-ai/glm-latest"
       }
     }
