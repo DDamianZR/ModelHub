@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30",
+  "fetched_at": "2026-12-02",
   "payload": {
     "boards": {
       "agentic": {
@@ -222,12 +222,6 @@
               "value": 54.44,
               "variant": "grok-4.7_xhigh"
             },
-            "kimi-k3": {
-              "measured_at": "2026-09-03",
-              "stderr": 11.44,
-              "value": 54.44,
-              "variant": "kimi-k3_max"
-            },
             "kimi-k3.1-pro-together": {
               "measured_at": "2026-11-17",
               "stderr": 10.389,
@@ -257,6 +251,12 @@
               "stderr": 10.599,
               "value": 45.56,
               "variant": "muse-wonder-1.0_max"
+            },
+            "qwen3.7": {
+              "measured_at": "2026-10-29",
+              "stderr": 7.213,
+              "value": 11.11,
+              "variant": "qwen3.7-max"
             },
             "qwen3.8": {
               "measured_at": "2026-10-21",
@@ -947,6 +947,12 @@
               "stderr": 1.199,
               "value": 17.4,
               "variant": "seed-1.6"
+            },
+            "seed-1.8": {
+              "measured_at": "2026-11-09",
+              "stderr": 1.284,
+              "value": 20.8,
+              "variant": "seed-1.8_high"
             }
           }
         }
@@ -3688,6 +3694,24 @@
         "id_key": "seed-1.6",
         "organization": "ByteDance",
         "release_date": "2025-06-11"
+      },
+      "seed-1.8": {
+        "accessibility": "API access",
+        "country": "China",
+        "display_name": "Doubao Seed 1.8 (high)",
+        "eci": 0.0,
+        "id_key": "seed-1.8",
+        "organization": "ByteDance",
+        "release_date": "2025-12-18"
+      },
+      "seed-1.8-minimal": {
+        "accessibility": "API access",
+        "country": "China",
+        "display_name": "Doubao Seed 1.8 (minimal)",
+        "eci": 0.0,
+        "id_key": "seed-1.8-minimal",
+        "organization": "ByteDance",
+        "release_date": "2025-12-18"
       },
       "seed-oss-36b": {
         "accessibility": "",
@@ -7239,6 +7263,18 @@
           "stderr": 2.527,
           "value": 77.59,
           "variant": "seed-1.6"
+        }
+      ],
+      "seed-1.8": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-11-09",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 2.366,
+          "value": 81.06,
+          "variant": "seed-1.8_high"
         }
       ],
       "seed-oss-36b": [

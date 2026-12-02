@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-30",
+    "generated_at": "2026-12-02",
     "in_composite": false
   },
   "boards": [
@@ -131,13 +131,6 @@
               "value": 54.44,
               "stderr": 10.846,
               "measured_at": "2026-10-20"
-            },
-            {
-              "model_id": "moonshot-kimi-k3",
-              "variant": "kimi-k3_max",
-              "value": 54.44,
-              "stderr": 11.44,
-              "measured_at": "2026-09-03"
             },
             {
               "model_id": "xai-grok-4.7",
@@ -292,6 +285,13 @@
               "value": 20.0,
               "stderr": 9.23,
               "measured_at": "2026-08-10"
+            },
+            {
+              "model_id": "alibaba-qwen3.7",
+              "variant": "qwen3.7-max",
+              "value": 11.11,
+              "stderr": 7.213,
+              "measured_at": "2026-10-29"
             },
             {
               "model_id": "google-deepmind-gemini-3.1-pro",
