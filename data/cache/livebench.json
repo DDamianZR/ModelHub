@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02",
+  "fetched_at": "2026-12-03",
   "payload": {
     "category_rule": {
       "coding": {
@@ -1228,6 +1228,17 @@
           "source_url": "https://livebench.ai/",
           "value": 77.64,
           "variant": "glm-5.3-flash"
+        }
+      ],
+      "glm-5.4": [
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-11-06",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 85.2,
+          "variant": "glm-5.4"
         }
       ],
       "gpt-5.2": [
