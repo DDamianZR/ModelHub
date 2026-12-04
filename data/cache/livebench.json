@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03",
+  "fetched_at": "2026-12-04",
   "payload": {
     "category_rule": {
       "coding": {
@@ -2275,6 +2275,17 @@
           "variant": "minimax-m3.1-flash"
         }
       ],
+      "minimax-m4": [
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-11-06",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 85.8,
+          "variant": "minimax-m4"
+        }
+      ],
       "mistral-large-4": [
         {
           "benchmark_id": "livebench_coding",
@@ -2905,6 +2916,17 @@
           "source_url": "https://livebench.ai/",
           "value": 92.2,
           "variant": "qwen4-max"
+        }
+      ],
+      "qwen4.35b-a3b": [
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-11-06",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 75.8,
+          "variant": "qwen4-35b-a3b"
         }
       ],
       "smaug-agentic": [

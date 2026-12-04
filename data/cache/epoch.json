@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03",
+  "fetched_at": "2026-12-04",
   "payload": {
     "boards": {
       "agentic": {
@@ -552,6 +552,12 @@
               "value": 41.9,
               "variant": "doubao-seed-evolving_high"
             },
+            "ergo": {
+              "measured_at": "2026-12-02",
+              "stderr": 1.545,
+              "value": 39.3,
+              "variant": "Ergo"
+            },
             "gemini-3-flash": {
               "measured_at": "2026-08-27",
               "stderr": 1.49,
@@ -641,6 +647,12 @@
               "stderr": 1.556,
               "value": 41.0,
               "variant": "glm-5.3_max"
+            },
+            "glm-5.4": {
+              "measured_at": "2026-12-03",
+              "stderr": 1.528,
+              "value": 37.0,
+              "variant": "glm-5.4_max"
             },
             "gpt-5": {
               "measured_at": "2026-08-27",
@@ -935,6 +947,12 @@
               "stderr": 1.58,
               "value": 47.3,
               "variant": "qwen3.8-max-0902_xhigh"
+            },
+            "qwen3.8.27b": {
+              "measured_at": "2026-12-01",
+              "stderr": 0.936,
+              "value": 9.7,
+              "variant": "qwen3.8-27b_xhigh"
             },
             "qwen4": {
               "measured_at": "2026-11-20",
@@ -1724,6 +1742,24 @@
         "organization": "Moonshot",
         "release_date": "2026-01-27"
       },
+      "flint": {
+        "accessibility": "Open weights (unrestricted)",
+        "country": "",
+        "display_name": "Flint",
+        "eci": 0.0,
+        "id_key": "flint",
+        "organization": "Recursive",
+        "release_date": "2026-10-21"
+      },
+      "flint-int4-gguf": {
+        "accessibility": "Open weights (unrestricted)",
+        "country": "",
+        "display_name": "Flint (Q4_1 GGUF)",
+        "eci": 0.0,
+        "id_key": "flint-int4-gguf",
+        "organization": "Recursive",
+        "release_date": "2026-10-21"
+      },
       "galapagos-alpha": {
         "accessibility": "",
         "country": "United States of America",
@@ -2209,6 +2245,15 @@
         "id_key": "glm-5.3-flash",
         "organization": "Z.ai (Zhipu AI)",
         "release_date": "2026-08-20"
+      },
+      "glm-5.4": {
+        "accessibility": "API access",
+        "country": "China",
+        "display_name": "GLM-5.4 (high)",
+        "eci": 0.0,
+        "id_key": "glm-5.4",
+        "organization": "Z.ai (Zhipu AI)",
+        "release_date": "2026-11-23"
       },
       "gpt-5": {
         "accessibility": "API access",
@@ -4750,6 +4795,18 @@
           "variant": "doubao-seed-evolving_high"
         }
       ],
+      "ergo": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-02",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 1.671,
+          "value": 91.54,
+          "variant": "Ergo"
+        }
+      ],
       "fireworks/deepseek-v3p2": [
         {
           "benchmark_id": "frontiermath",
@@ -5372,6 +5429,18 @@
           "stderr": 1.718,
           "value": 90.15,
           "variant": "glm-5.3-flash_max"
+        }
+      ],
+      "glm-5.4": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-03",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 1.757,
+          "value": 90.53,
+          "variant": "glm-5.4_max"
         }
       ],
       "gpt-5": [
@@ -7248,6 +7317,18 @@
           "stderr": 1.725,
           "value": 92.3,
           "variant": "qwen3.8-max-0902_xhigh"
+        }
+      ],
+      "qwen3.8.27b": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-01",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 1.96,
+          "value": 89.2,
+          "variant": "qwen3.8-27b_xhigh"
         }
       ],
       "qwen4": [

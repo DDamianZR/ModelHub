@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-04",
     "in_composite": false
   },
   "boards": [
@@ -811,6 +811,13 @@
               "measured_at": "2026-08-27"
             },
             {
+              "model_id": "z-ai-zhipu-ai-glm-5.4",
+              "variant": "glm-5.4_max",
+              "value": 37.0,
+              "stderr": 1.528,
+              "measured_at": "2026-12-03"
+            },
+            {
               "model_id": "moonshot-kimi-k2.7-code",
               "variant": "kimi-k2.7-code",
               "value": 36.5,
@@ -935,6 +942,13 @@
               "value": 10.4,
               "stderr": 0.966,
               "measured_at": "2026-08-27"
+            },
+            {
+              "model_id": "alibaba-qwen3.8-27b",
+              "variant": "qwen3.8-27b_xhigh",
+              "value": 9.7,
+              "stderr": 0.936,
+              "measured_at": "2026-12-01"
             },
             {
               "model_id": "thinking-machines-inkling-2-mini",

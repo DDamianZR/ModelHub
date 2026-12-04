@@ -862,6 +862,24 @@
       ]
     }
   },
+  "z-ai-zhipu-ai-glm-5.4": {
+    "canonical_key": "glm-5.4",
+    "display_name": "GLM-5.4 (high)",
+    "variant": "plain",
+    "scored_arena_name": null,
+    "names": [
+      "glm-5.4"
+    ],
+    "matched": {
+      "epoch": [
+        "glm-5.4_max"
+      ],
+      "livebench": [
+        "glm-5.4"
+      ],
+      "lmarena": []
+    }
+  },
   "openai-gpt-5": {
     "canonical_key": "gpt-5",
     "display_name": "GPT-5 Pro",
@@ -1841,7 +1859,9 @@
       "qwen3.8.27b"
     ],
     "matched": {
-      "epoch": [],
+      "epoch": [
+        "qwen3.8-27b_xhigh"
+      ],
       "livebench": [
         "qwen3.8-27b"
       ],

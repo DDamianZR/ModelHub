@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03",
+  "fetched_at": "2026-12-04",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -1190,8 +1190,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.26,
-        "price_output_usd_per_m": 0.38,
+        "price_input_usd_per_m": 0.259,
+        "price_output_usd_per_m": 0.8,
         "slug": "deepseek/deepseek-v3.2"
       },
       "deepseek/deepseek-v3.2-exp": {
@@ -1244,8 +1244,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.13,
-        "price_output_usd_per_m": 0.23,
+        "price_input_usd_per_m": 0.0458,
+        "price_output_usd_per_m": 0.27,
         "slug": "deepseek/deepseek-v4-flash-0731"
       },
       "deepseek/deepseek-v4-flash-0731:batch": {
@@ -1299,8 +1299,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.8882,
-        "price_output_usd_per_m": 1.5082,
+        "price_input_usd_per_m": 0.8485,
+        "price_output_usd_per_m": 1.5217,
         "slug": "deepseek/deepseek-v4-pro"
       },
       "deepseek/deepseek-v4-pro-0813": {
@@ -1317,7 +1317,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2475,
+        "price_input_usd_per_m": 0.2245,
         "price_output_usd_per_m": 4.4,
         "slug": "deepseek/deepseek-v4-pro-0813"
       },
@@ -1336,7 +1336,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.051,
+        "price_input_usd_per_m": 0.0503,
         "price_output_usd_per_m": 0.48,
         "slug": "deepseek/deepseek-v4.1-flash"
       },
@@ -2535,8 +2535,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.075,
-        "price_output_usd_per_m": 0.225,
+        "price_input_usd_per_m": 0.3,
+        "price_output_usd_per_m": 0.9,
         "slug": "inclusionai/ling-3.1-flash"
       },
       "inclusionai/ling-3.2-air": {
@@ -2869,8 +2869,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.25,
-        "price_output_usd_per_m": 1.1,
+        "price_input_usd_per_m": 0.3,
+        "price_output_usd_per_m": 1.2,
         "slug": "meta/muse-glimmer-30b"
       },
       "meta/muse-glimmer-30b:batch": {
@@ -3154,6 +3154,26 @@
         "price_input_usd_per_m": 0.224,
         "price_output_usd_per_m": 0.88,
         "slug": "minimax/minimax-m3:batch"
+      },
+      "minimax/minimax-m4": {
+        "context_length": 1000000,
+        "created": 1796311489,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "key": "minimax-m4",
+        "name": "MiniMax: MiniMax M4",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.8,
+        "price_output_usd_per_m": 3.1,
+        "slug": "minimax/minimax-m4"
       },
       "mistralai/codestral-2508": {
         "context_length": 256000,
@@ -3953,7 +3973,7 @@
         "slug": "nvidia/nemotron-3-ultra-550b-a55b:free"
       },
       "nvidia/nemotron-3.5-lightning": {
-        "context_length": 1048576,
+        "context_length": 262144,
         "created": 1786452751,
         "free_tier": false,
         "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
@@ -3966,7 +3986,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.05,
+        "price_input_usd_per_m": 0.06,
         "price_output_usd_per_m": 0.16,
         "slug": "nvidia/nemotron-3.5-lightning"
       },
@@ -6807,8 +6827,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.083,
-        "price_output_usd_per_m": 0.122,
+        "price_input_usd_per_m": 0.085,
+        "price_output_usd_per_m": 0.125,
         "slug": "qwen/qwen3.5-9b"
       },
       "qwen/qwen3.5-flash-02-23": {
@@ -6907,8 +6927,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.107,
-        "price_output_usd_per_m": 0.804,
+        "price_input_usd_per_m": 0.12,
+        "price_output_usd_per_m": 0.9,
         "slug": "qwen/qwen3.6-35b-a3b"
       },
       "qwen/qwen3.6-flash": {
@@ -7186,6 +7206,26 @@
         "price_output_usd_per_m": 0.47,
         "slug": "qwen/qwen3.8-omni-flash"
       },
+      "qwen/qwen4-35b-a3b": {
+        "context_length": 1048576,
+        "created": 1796350868,
+        "free_tier": false,
+        "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "key": "qwen4.35b-a3b",
+        "name": "Qwen: Qwen4 35B A3B",
+        "open_weights": true,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.06,
+        "price_output_usd_per_m": 0.36,
+        "slug": "qwen/qwen4-35b-a3b"
+      },
       "qwen/qwen4-max": {
         "context_length": 1000000,
         "created": 1794795526,
@@ -7257,7 +7297,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.25,
+        "price_input_usd_per_m": 0.3,
         "price_output_usd_per_m": 1.0,
         "slug": "reflection/beam-1.0-501b-a23b"
       },
@@ -7336,7 +7376,7 @@
         "slug": "relace/relace-search"
       },
       "ricursiveai/ripple-65b-preview": {
-        "context_length": 1048576,
+        "context_length": 131072,
         "created": 1793818990,
         "free_tier": false,
         "hugging_face_id": "ricursiveAI/Ripple-65B-Preview",
@@ -7349,8 +7389,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.1,
-        "price_output_usd_per_m": 0.3,
+        "price_input_usd_per_m": 0.2,
+        "price_output_usd_per_m": 0.6,
         "slug": "ricursiveai/ripple-65b-preview"
       },
       "sakana/fugu-max": {
@@ -7428,8 +7468,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.95,
-        "price_output_usd_per_m": 4.0,
+        "price_input_usd_per_m": 1.9,
+        "price_output_usd_per_m": 6.0,
         "slug": "sakana/sakana-namazu"
       },
       "sao10k/l3-lunaris-8b": {
@@ -7529,10 +7569,10 @@
         "slug": "stepfun/step-3.7-flash"
       },
       "stepfun/step-5": {
-        "context_length": 1000000,
+        "context_length": 1048576,
         "created": 1796019325,
         "free_tier": false,
-        "hugging_face_id": null,
+        "hugging_face_id": "stepfun-ai/Step-5",
         "input_modalities": [
           "image",
           "text",
@@ -7540,7 +7580,7 @@
         ],
         "key": "step-5",
         "name": "StepFun: Step 5",
-        "open_weights": false,
+        "open_weights": true,
         "output_modalities": [
           "text"
         ],
@@ -8749,7 +8789,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2475,
+        "price_input_usd_per_m": 0.2245,
         "price_output_usd_per_m": 4.4,
         "slug": "~deepseek/deepseek-pro-latest"
       },

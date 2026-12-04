@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-03",
-    "model_count": 96,
+    "generated_at": "2026-12-04",
+    "model_count": 97,
     "ranked_count": 65,
-    "provisional_count": 31,
+    "provisional_count": 32,
     "min_coverage_for_ranking": 4,
     "min_release_date": "2025-06-01",
     "contamination_reviewed_at": "2026-08-24",
     "snapshots": {
-      "epoch": "2026-12-03",
+      "epoch": "2026-12-04",
       "livebench": "2026-11-06",
       "lmarena_text": "2026-11-22",
       "lmarena_vision": "2026-11-25"
@@ -2748,6 +2748,21 @@
       "variant": "plain",
       "variant_mismatch": null,
       "measured_name": "GLM-5.3-Flash"
+    },
+    {
+      "model_id": "z-ai-zhipu-ai-glm-5.4",
+      "benchmark_id": "livebench_reasoning",
+      "value": 85.2,
+      "unit": "percent",
+      "stderr": null,
+      "half_width_95": null,
+      "source_type": "third_party_benchmark",
+      "source_url": "https://livebench.ai/",
+      "measured_at": "2026-12-03",
+      "contamination_flag": false,
+      "contamination_evidence": [],
+      "notes": null,
+      "variant": "plain"
     },
     {
       "model_id": "openai-gpt-5",
