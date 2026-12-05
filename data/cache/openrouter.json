@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04",
+  "fetched_at": "2026-12-05",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -145,8 +145,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.3,
-        "price_output_usd_per_m": 2.5,
+        "price_input_usd_per_m": 0.33,
+        "price_output_usd_per_m": 2.75,
         "slug": "amazon/nova-2-lite-v1"
       },
       "amazon/nova-lite-v1": {
@@ -223,24 +223,6 @@
         "price_input_usd_per_m": 0.8,
         "price_output_usd_per_m": 3.2,
         "slug": "amazon/nova-pro-v1"
-      },
-      "anthracite-org/magnum-v4-72b": {
-        "context_length": 32768,
-        "created": 1729555200,
-        "free_tier": false,
-        "hugging_face_id": "anthracite-org/magnum-v4-72b",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "magnum-v4.72b",
-        "name": "Magnum v4 72B",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 2.5,
-        "price_output_usd_per_m": 5.0,
-        "slug": "anthracite-org/magnum-v4-72b"
       },
       "anthropic/claude-fable-5": {
         "context_length": 1000000,
@@ -441,6 +423,66 @@
         "price_input_usd_per_m": 0.05,
         "price_output_usd_per_m": 0.25,
         "slug": "anthropic/claude-haiku-5.5:batch"
+      },
+      "anthropic/claude-mythos-5": {
+        "context_length": 1000000,
+        "created": 1793287254,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "claude-mythos-5",
+        "name": "Anthropic: Claude Mythos 5",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 10.0,
+        "price_output_usd_per_m": 50.0,
+        "slug": "anthropic/claude-mythos-5"
+      },
+      "anthropic/claude-mythos-5.1": {
+        "context_length": 1000000,
+        "created": 1793287252,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "claude-mythos-5.1",
+        "name": "Anthropic: Claude Mythos 5.1",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 10.0,
+        "price_output_usd_per_m": 50.0,
+        "slug": "anthropic/claude-mythos-5.1"
+      },
+      "anthropic/claude-mythos-5.2": {
+        "context_length": 1000000,
+        "created": 1794189415,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "claude-mythos-5.2",
+        "name": "Anthropic: Claude Mythos 5.2",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 8.0,
+        "price_output_usd_per_m": 40.0,
+        "slug": "anthropic/claude-mythos-5.2"
       },
       "anthropic/claude-opus-4.1": {
         "context_length": 200000,
@@ -1190,8 +1232,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.259,
-        "price_output_usd_per_m": 0.8,
+        "price_input_usd_per_m": 0.28,
+        "price_output_usd_per_m": 0.42,
         "slug": "deepseek/deepseek-v3.2"
       },
       "deepseek/deepseek-v3.2-exp": {
@@ -1299,8 +1341,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.8485,
-        "price_output_usd_per_m": 1.5217,
+        "price_input_usd_per_m": 0.89,
+        "price_output_usd_per_m": 1.5069,
         "slug": "deepseek/deepseek-v4-pro"
       },
       "deepseek/deepseek-v4-pro-0813": {
@@ -1317,7 +1359,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2245,
+        "price_input_usd_per_m": 0.1307,
         "price_output_usd_per_m": 4.4,
         "slug": "deepseek/deepseek-v4-pro-0813"
       },
@@ -2343,8 +2385,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.09,
-        "price_output_usd_per_m": 0.3,
+        "price_input_usd_per_m": 0.0675,
+        "price_output_usd_per_m": 0.225,
         "slug": "google/gemma-4-26b-a4b-it"
       },
       "google/gemma-4-26b-a4b-it:free": {
@@ -2448,7 +2490,7 @@
         "slug": "google/lyria-3-pro-preview"
       },
       "gryphe/mythomax-l2-13b": {
-        "context_length": 8192,
+        "context_length": 4096,
         "created": 1688256000,
         "free_tier": false,
         "hugging_face_id": "Gryphe/MythoMax-L2-13b",
@@ -2461,8 +2503,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.3,
-        "price_output_usd_per_m": 0.5,
+        "price_input_usd_per_m": 0.08,
+        "price_output_usd_per_m": 0.11,
         "slug": "gryphe/mythomax-l2-13b"
       },
       "ibm-granite/granite-4.2-8b": {
@@ -2684,24 +2726,6 @@
         "price_input_usd_per_m": 0.0,
         "price_output_usd_per_m": 0.0,
         "slug": "liquid/lfm-3-1.7b:free"
-      },
-      "mancer/weaver": {
-        "context_length": 8000,
-        "created": 1690934400,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "text"
-        ],
-        "key": "weaver",
-        "name": "Mancer: Weaver (alpha)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.3,
-        "price_output_usd_per_m": 0.5,
-        "slug": "mancer/weaver"
       },
       "meta-llama/llama-3.1-70b-instruct": {
         "context_length": 131072,
@@ -3131,8 +3155,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.15,
-        "price_output_usd_per_m": 0.6,
+        "price_input_usd_per_m": 0.075,
+        "price_output_usd_per_m": 0.3,
         "slug": "minimax/minimax-m3.1-flash"
       },
       "minimax/minimax-m3:batch": {
@@ -3668,8 +3692,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.65,
-        "price_output_usd_per_m": 3.41,
+        "price_input_usd_per_m": 0.95,
+        "price_output_usd_per_m": 4.0,
         "slug": "moonshotai/kimi-k2.6"
       },
       "moonshotai/kimi-k2.7-code": {
@@ -3708,7 +3732,7 @@
           "text"
         ],
         "price_input_usd_per_m": 0.192,
-        "price_output_usd_per_m": 16.0,
+        "price_output_usd_per_m": 15.9,
         "slug": "moonshotai/kimi-k3"
       },
       "moonshotai/kimi-k3.1-pro": {
@@ -5038,6 +5062,25 @@
         "price_output_usd_per_m": 15.0,
         "slug": "openai/gpt-5.5:batch"
       },
+      "openai/gpt-5.6-cyber": {
+        "context_length": 400000,
+        "created": 1793287256,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "image",
+          "text"
+        ],
+        "key": "gpt-5.6-cyber",
+        "name": "OpenAI: GPT-5.6 Cyber",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 12.5,
+        "price_output_usd_per_m": 75.0,
+        "slug": "openai/gpt-5.6-cyber"
+      },
       "openai/gpt-5.6-luna": {
         "context_length": 1050000,
         "created": 1783590864,
@@ -5932,8 +5975,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.03,
-        "price_output_usd_per_m": 0.187,
+        "price_input_usd_per_m": 0.09,
+        "price_output_usd_per_m": 0.36,
         "slug": "openai/gpt-oss-120b"
       },
       "openai/gpt-oss-120b:batch": {
@@ -6927,8 +6970,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.12,
-        "price_output_usd_per_m": 0.9,
+        "price_input_usd_per_m": 0.102,
+        "price_output_usd_per_m": 0.765,
         "slug": "qwen/qwen3.6-35b-a3b"
       },
       "qwen/qwen3.6-flash": {
@@ -7548,6 +7591,28 @@
         "price_output_usd_per_m": 0.0,
         "slug": "scaledown/toolcall:free"
       },
+      "stealth/tinsel-alpha": {
+        "context_length": 1048576,
+        "created": 1796352012,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "key": "tinsel-alpha",
+        "name": "Tinsel Alpha",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.0,
+        "price_output_usd_per_m": 0.0,
+        "slug": "stealth/tinsel-alpha"
+      },
       "stepfun/step-3.7-flash": {
         "context_length": 256000,
         "created": 1779985069,
@@ -7675,8 +7740,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.417,
-        "price_output_usd_per_m": 1.2505,
+        "price_input_usd_per_m": 0.834,
+        "price_output_usd_per_m": 2.501,
         "slug": "tencent/hy4"
       },
       "tencent/hy4-flash": {
@@ -7907,24 +7972,6 @@
         "price_input_usd_per_m": null,
         "price_output_usd_per_m": null,
         "slug": "typesafe/jev-router"
-      },
-      "undi95/remm-slerp-l2-13b": {
-        "context_length": 6144,
-        "created": 1689984000,
-        "free_tier": false,
-        "hugging_face_id": "Undi95/ReMM-SLERP-L2-13B",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "remm-slerp-l2.13b",
-        "name": "ReMM SLERP 13B",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.3,
-        "price_output_usd_per_m": 0.5,
-        "slug": "undi95/remm-slerp-l2-13b"
       },
       "upstage/solar-mini-4-5": {
         "context_length": 524288,
@@ -8789,7 +8836,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2245,
+        "price_input_usd_per_m": 0.1307,
         "price_output_usd_per_m": 4.4,
         "slug": "~deepseek/deepseek-pro-latest"
       },
@@ -8807,7 +8854,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0456,
+        "price_input_usd_per_m": 0.0458,
         "price_output_usd_per_m": 0.27,
         "slug": "~deepseek/deepseek-v4-flash-latest"
       },
