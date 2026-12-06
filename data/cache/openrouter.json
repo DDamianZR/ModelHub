@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05",
+  "fetched_at": "2026-12-06",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -1142,8 +1142,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2574,
-        "price_output_usd_per_m": 1.0287,
+        "price_input_usd_per_m": 0.32,
+        "price_output_usd_per_m": 0.89,
         "slug": "deepseek/deepseek-chat"
       },
       "deepseek/deepseek-chat-v3-0324": {
@@ -1286,8 +1286,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0458,
-        "price_output_usd_per_m": 0.27,
+        "price_input_usd_per_m": 0.06,
+        "price_output_usd_per_m": 0.18,
         "slug": "deepseek/deepseek-v4-flash-0731"
       },
       "deepseek/deepseek-v4-flash-0731:batch": {
@@ -3237,25 +3237,6 @@
         "price_output_usd_per_m": 0.45,
         "slug": "mistralai/codestral-2508:batch"
       },
-      "mistralai/devstral-2512": {
-        "context_length": 262144,
-        "created": 1765285419,
-        "free_tier": false,
-        "hugging_face_id": "mistralai/Devstral-2-123B-Instruct-2512",
-        "input_modalities": [
-          "file",
-          "text"
-        ],
-        "key": "devstral-2512",
-        "name": "Mistral: Devstral 2 2512",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.4,
-        "price_output_usd_per_m": 2.0,
-        "slug": "mistralai/devstral-2512"
-      },
       "mistralai/ministral-14b-2512": {
         "context_length": 262144,
         "created": 1764681735,
@@ -3331,44 +3312,6 @@
         "price_input_usd_per_m": 0.075,
         "price_output_usd_per_m": 0.075,
         "slug": "mistralai/ministral-8b-2512:batch"
-      },
-      "mistralai/mistral-large": {
-        "context_length": 128000,
-        "created": 1708905600,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "text"
-        ],
-        "key": "mistral-large",
-        "name": "Mistral Large",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 2.0,
-        "price_output_usd_per_m": 6.0,
-        "slug": "mistralai/mistral-large"
-      },
-      "mistralai/mistral-large-2407": {
-        "context_length": 131072,
-        "created": 1731978415,
-        "free_tier": false,
-        "hugging_face_id": "mistralai/Mistral-Large-Instruct-2407",
-        "input_modalities": [
-          "file",
-          "text"
-        ],
-        "key": "mistral-large-2407",
-        "name": "Mistral Large 2407",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 2.0,
-        "price_output_usd_per_m": 6.0,
-        "slug": "mistralai/mistral-large-2407"
       },
       "mistralai/mistral-large-2512": {
         "context_length": 262144,
@@ -3487,25 +3430,6 @@
         "price_output_usd_per_m": 0.03,
         "slug": "mistralai/mistral-nemo"
       },
-      "mistralai/mistral-saba": {
-        "context_length": 32768,
-        "created": 1739803239,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "text"
-        ],
-        "key": "mistral-saba",
-        "name": "Mistral: Saba",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.2,
-        "price_output_usd_per_m": 0.6,
-        "slug": "mistralai/mistral-saba"
-      },
       "mistralai/mistral-small-24b-instruct-2501": {
         "context_length": 32768,
         "created": 1738255409,
@@ -3599,25 +3523,6 @@
         "price_input_usd_per_m": 0.075,
         "price_output_usd_per_m": 0.2,
         "slug": "mistralai/mistral-small-3.2-24b-instruct"
-      },
-      "mistralai/mixtral-8x22b-instruct": {
-        "context_length": 65536,
-        "created": 1713312000,
-        "free_tier": false,
-        "hugging_face_id": "mistralai/Mixtral-8x22B-Instruct-v0.1",
-        "input_modalities": [
-          "file",
-          "text"
-        ],
-        "key": "mixtral-8x22b",
-        "name": "Mistral: Mixtral 8x22B Instruct",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 2.0,
-        "price_output_usd_per_m": 6.0,
-        "slug": "mistralai/mixtral-8x22b-instruct"
       },
       "mistralai/pixtral-large-2502": {
         "context_length": 128000,
@@ -3752,7 +3657,7 @@
           "text"
         ],
         "price_input_usd_per_m": 0.253,
-        "price_output_usd_per_m": 8.8,
+        "price_output_usd_per_m": 8.1,
         "slug": "moonshotai/kimi-k3.1-pro"
       },
       "moonshotai/kimi-k3.1-pro:batch": {
@@ -4089,60 +3994,6 @@
         "price_input_usd_per_m": null,
         "price_output_usd_per_m": null,
         "slug": "nvidia/switchyard"
-      },
-      "openai/gpt-3.5-turbo-0613": {
-        "context_length": 4095,
-        "created": 1706140800,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "text"
-        ],
-        "key": "gpt-3.5-turbo-0613",
-        "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 1.0,
-        "price_output_usd_per_m": 2.0,
-        "slug": "openai/gpt-3.5-turbo-0613"
-      },
-      "openai/gpt-3.5-turbo-16k": {
-        "context_length": 16385,
-        "created": 1693180800,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "text"
-        ],
-        "key": "gpt-3.5-turbo-16k",
-        "name": "OpenAI: GPT-3.5 Turbo 16k",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 3.0,
-        "price_output_usd_per_m": 4.0,
-        "slug": "openai/gpt-3.5-turbo-16k"
-      },
-      "openai/gpt-4": {
-        "context_length": 8191,
-        "created": 1685232000,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "text"
-        ],
-        "key": "gpt-4",
-        "name": "OpenAI: GPT-4",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 30.0,
-        "price_output_usd_per_m": 60.0,
-        "slug": "openai/gpt-4"
       },
       "openai/gpt-4.1": {
         "context_length": 1047576,
@@ -6011,8 +5862,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.17,
-        "price_output_usd_per_m": 0.36,
+        "price_input_usd_per_m": 0.03,
+        "price_output_usd_per_m": 0.13,
         "slug": "openai/gpt-oss-20b"
       },
       "openai/gpt-oss-20b:batch": {
@@ -6970,8 +6821,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.102,
-        "price_output_usd_per_m": 0.765,
+        "price_input_usd_per_m": 0.12,
+        "price_output_usd_per_m": 0.9,
         "slug": "qwen/qwen3.6-35b-a3b"
       },
       "qwen/qwen3.6-flash": {
