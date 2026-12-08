@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07",
+  "fetched_at": "2026-12-08",
   "payload": {
     "boards": {
       "agentic": {
@@ -17,6 +17,12 @@
               "stderr": 3.917,
               "value": 93.33,
               "variant": "claude-fable-5-1_max"
+            },
+            "claude-fable-5.2": {
+              "measured_at": "2026-11-06",
+              "stderr": 1.111,
+              "value": 98.89,
+              "variant": "claude-fable-5-2_max"
             },
             "claude-haiku-5.5": {
               "measured_at": "2026-10-21",
@@ -557,6 +563,18 @@
               "stderr": 1.545,
               "value": 39.3,
               "variant": "Ergo"
+            },
+            "flint": {
+              "measured_at": "2026-12-03",
+              "stderr": 0.802,
+              "value": 6.9,
+              "variant": "flint"
+            },
+            "flint-int4-gguf": {
+              "measured_at": "2026-12-03",
+              "stderr": 0.823,
+              "value": 7.3,
+              "variant": "flint-int4-gguf"
             },
             "gemini-3-flash": {
               "measured_at": "2026-08-27",
@@ -4839,6 +4857,30 @@
           "stderr": 2.6,
           "value": 27.9,
           "variant": "fireworks/kimi-k2p5"
+        }
+      ],
+      "flint": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-03",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 2.645,
+          "value": 73.99,
+          "variant": "flint"
+        }
+      ],
+      "flint-int4-gguf": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-03",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 2.748,
+          "value": 70.9,
+          "variant": "flint-int4-gguf"
         }
       ],
       "gemini-2.5-deep-think-webapp": [

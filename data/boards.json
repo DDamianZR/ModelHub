@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07",
+    "generated_at": "2026-12-08",
     "in_composite": false
   },
   "boards": [
@@ -13,6 +13,13 @@
           "name": "MirrorCode",
           "source_url": "https://epoch.ai/benchmarks",
           "rows": [
+            {
+              "model_id": "anthropic-claude-fable-5-2",
+              "variant": "claude-fable-5-2_max",
+              "value": 98.89,
+              "stderr": 1.111,
+              "measured_at": "2026-11-06"
+            },
             {
               "model_id": "anthropic-claude-sonnet-5-5",
               "variant": "claude-sonnet-5-5_max",
