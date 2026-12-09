@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08",
+  "fetched_at": "2026-12-09",
   "payload": {
     "category_rule": {
       "coding": {
@@ -2342,6 +2342,17 @@
           "source_url": "https://livebench.ai/",
           "value": 85.2,
           "variant": "mistral-large-4-0"
+        }
+      ],
+      "muse-ember-1.1": [
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-11-06",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 90.6,
+          "variant": "muse-ember-1.1"
         }
       ],
       "muse-spark-1.1": [

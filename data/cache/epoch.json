@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08",
+  "fetched_at": "2026-12-09",
   "payload": {
     "boards": {
       "agentic": {
@@ -830,8 +830,8 @@
             },
             "inkling-2-mini": {
               "measured_at": "2026-11-25",
-              "stderr": 0.905,
-              "value": 9.0,
+              "stderr": 0.887,
+              "value": 8.6,
               "variant": "inkling-2-mini_xhigh"
             },
             "inkling-small": {
@@ -3731,6 +3731,15 @@
         "organization": "Alibaba",
         "release_date": "2026-11-16"
       },
+      "qwen4.35b-a3b": {
+        "accessibility": "",
+        "country": "China",
+        "display_name": "Qwen4-35B-A3B (high)",
+        "eci": 0.0,
+        "id_key": "qwen4-35b-a3b",
+        "organization": "Alibaba",
+        "release_date": "2026-12-04"
+      },
       "ring-2.6.1t": {
         "accessibility": "Open weights (unrestricted)",
         "country": "China",
@@ -6586,8 +6595,8 @@
           "measured_at": "2026-11-25",
           "source_type": "third_party_benchmark",
           "source_url": "https://epoch.ai/benchmarks",
-          "stderr": 2.002,
-          "value": 86.81,
+          "stderr": 1.966,
+          "value": 86.93,
           "variant": "inkling-2-mini_xhigh"
         }
       ],
