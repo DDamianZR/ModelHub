@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T21:05:51+00:00",
+  "generated_at": "2026-12-10T22:31:42+00:00",
   "ok": true,
   "sources": {
     "epoch": {
       "state": "ok",
-      "last_success": "2026-12-09",
+      "last_success": "2026-12-10",
       "error": null,
       "consecutive_failures": 0
     },
     "livebench": {
       "state": "ok",
-      "last_success": "2026-12-09",
+      "last_success": "2026-12-10",
       "error": null,
       "consecutive_failures": 0,
       "category_rule": {
@@ -54,33 +54,33 @@
     },
     "lmarena": {
       "state": "ok",
-      "last_success": "2026-12-09",
+      "last_success": "2026-12-10",
       "error": null,
       "served_by": "filter",
       "consecutive_failures": 0
     },
     "openrouter": {
       "state": "ok",
-      "last_success": "2026-12-09",
+      "last_success": "2026-12-10",
       "error": null,
       "consecutive_failures": 0
     },
     "fx": {
       "state": "ok",
-      "last_success": "2026-12-09",
+      "last_success": "2026-12-10",
       "error": null,
       "consecutive_failures": 0
     },
     "llmfit": {
       "state": "ok",
-      "last_success": "2026-12-09",
+      "last_success": "2026-12-10",
       "error": null,
       "consecutive_failures": 0
     }
   },
   "snapshot_ages": {
     "epoch": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -89,7 +89,7 @@
     },
     "livebench": {
       "date": "2026-12-09",
-      "age_days": 0,
+      "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 30,
       "warn_days": 60,
@@ -106,7 +106,7 @@
     },
     "lmarena": {
       "date": "2026-11-22",
-      "age_days": 17,
+      "age_days": 18,
       "freshness": "degraded",
       "cadence_days": 4,
       "warn_days": 8,
@@ -114,7 +114,7 @@
       "category": "human_preference"
     },
     "openrouter": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -122,7 +122,7 @@
       "degraded_days": 4
     },
     "llmfit": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 7,
@@ -130,7 +130,7 @@
       "degraded_days": 28
     },
     "fx": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 3,
@@ -152,8 +152,8 @@
       "upstream": [
         {
           "url": "https://epoch.ai/data/benchmark_data.zip",
-          "sha256": "96b5cefc49d58bd4f6bd50ce7b15758e8889461cc57d10c46c377c7216187980",
-          "bytes": 2361676
+          "sha256": "9467ad6236a40d04b57036b5c6011457810069c557fc806585330e79f55023f9",
+          "bytes": 2361677
         }
       ]
     },
@@ -168,24 +168,24 @@
       "upstream": []
     },
     "openrouter": {
-      "normalised_sha256": "e4666fc83c9291921fb0b6fa3a54f9cfbc774f0e5d9dcdef7c4e0676af8a8136",
+      "normalised_sha256": "33fc7da9137db3682c82aac65598d9847abd1e4d071b50b1e309f76837fb54f8",
       "requests": 1,
       "upstream": [
         {
           "url": "https://openrouter.ai/api/v1/models",
-          "sha256": "a511e3e7dcff21d39350d1f48e8e84832f9dfc633df08273e0990fb655fc38f7",
-          "bytes": 941833
+          "sha256": "c29e85db8e83429c1a6e95dfeee1eb7cc7d8ea7b01f18926dcbbcc6cf0242743",
+          "bytes": 940972
         }
       ]
     },
     "fx": {
-      "normalised_sha256": "0c05d156b4d27a3a1da1c2e02a31cb3bccbba7dac018bd0fade4b88d8ca090b3",
+      "normalised_sha256": "9bc60cdbe1c3352e4bb4a7ad5aa1d94376e34a29c92bce7e1050ace46cb2aa14",
       "requests": 1,
       "upstream": [
         {
           "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=MXN",
-          "sha256": "b301c829f3a04c5b15415a25def962f4244144ec9ef65cb696c254d1db2888de",
-          "bytes": 70
+          "sha256": "86b7db9ffd8091acefb72a6c994d14c6b44a16df079d0a919ea247c853ae8427",
+          "bytes": 71
         }
       ]
     },
