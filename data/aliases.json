@@ -1562,6 +1562,24 @@
       "lmarena": []
     }
   },
+  "meta-ai-muse-ember-1.1": {
+    "canonical_key": "muse-ember-1.1",
+    "display_name": "Muse Ember 1.1 (high)",
+    "variant": "plain",
+    "scored_arena_name": null,
+    "names": [
+      "muse-ember-1.1"
+    ],
+    "matched": {
+      "epoch": [
+        "muse-ember-1.1_max"
+      ],
+      "livebench": [
+        "muse-ember-1.1"
+      ],
+      "lmarena": []
+    }
+  },
   "meta-ai-muse-spark": {
     "canonical_key": "muse-spark",
     "display_name": "Muse Spark",
@@ -1884,6 +1902,24 @@
       ],
       "livebench": [
         "qwen4-max"
+      ],
+      "lmarena": []
+    }
+  },
+  "alibaba-qwen4-35b-a3b": {
+    "canonical_key": "qwen4.35b-a3b",
+    "display_name": "Qwen4-35B-A3B (high)",
+    "variant": "xhigh",
+    "scored_arena_name": null,
+    "names": [
+      "qwen4.35b-a3b"
+    ],
+    "matched": {
+      "epoch": [
+        "Qwen4-35B-A3B_xhigh"
+      ],
+      "livebench": [
+        "qwen4-35b-a3b"
       ],
       "lmarena": []
     }

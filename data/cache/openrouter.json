@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10",
+  "fetched_at": "2026-12-11",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -1340,7 +1340,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.6136,
+        "price_input_usd_per_m": 0.4717,
         "price_output_usd_per_m": 1.5157,
         "slug": "deepseek/deepseek-v4-pro"
       },
@@ -1377,7 +1377,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.12,
+        "price_input_usd_per_m": 0.05,
         "price_output_usd_per_m": 0.48,
         "slug": "deepseek/deepseek-v4.1-flash"
       },
@@ -2444,8 +2444,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0329,
-        "price_output_usd_per_m": 0.1206,
+        "price_input_usd_per_m": 0.0675,
+        "price_output_usd_per_m": 0.2025,
         "slug": "google/gemma-4-26b-a4b-it"
       },
       "google/gemma-4-26b-a4b-it:free": {
@@ -2484,8 +2484,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0433,
-        "price_output_usd_per_m": 0.159,
+        "price_input_usd_per_m": 0.032,
+        "price_output_usd_per_m": 0.117,
         "slug": "google/gemma-4-26b-a4b-it:tee"
       },
       "google/gemma-4-31b-it": {
@@ -2700,7 +2700,7 @@
         "slug": "inclusionai/ling-3.2-air"
       },
       "inclusionai/ling-3.2-flash": {
-        "context_length": 1048576,
+        "context_length": 262144,
         "created": 1794591958,
         "free_tier": false,
         "hugging_face_id": "inclusionAI/Ling-3.2-flash",
@@ -3737,8 +3737,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.95,
-        "price_output_usd_per_m": 4.0,
+        "price_input_usd_per_m": 0.65,
+        "price_output_usd_per_m": 3.41,
         "slug": "moonshotai/kimi-k2.6"
       },
       "moonshotai/kimi-k2.7-code": {
@@ -4055,8 +4055,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.025,
-        "price_output_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.05,
+        "price_output_usd_per_m": 0.16,
         "slug": "nvidia/nemotron-3.5-lightning"
       },
       "nvidia/nemotron-3.5-lightning:free": {
@@ -4415,27 +4415,6 @@
         "price_output_usd_per_m": 10.0,
         "slug": "openai/gpt-5"
       },
-      "openai/gpt-5-image": {
-        "context_length": 400000,
-        "created": 1760447986,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "gpt-5-image",
-        "name": "OpenAI: GPT-5 Image",
-        "open_weights": false,
-        "output_modalities": [
-          "image",
-          "text"
-        ],
-        "price_input_usd_per_m": 10.0,
-        "price_output_usd_per_m": 10.0,
-        "slug": "openai/gpt-5-image"
-      },
       "openai/gpt-5-mini": {
         "context_length": 400000,
         "created": 1754587407,
@@ -4456,26 +4435,6 @@
         "price_output_usd_per_m": 2.0,
         "slug": "openai/gpt-5-mini"
       },
-      "openai/gpt-5-mini:batch": {
-        "context_length": 400000,
-        "created": 1754587407,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "gpt-5-mini",
-        "name": "OpenAI: GPT-5 Mini (batch)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.125,
-        "price_output_usd_per_m": 1.0,
-        "slug": "openai/gpt-5-mini:batch"
-      },
       "openai/gpt-5-nano": {
         "context_length": 400000,
         "created": 1754587402,
@@ -4495,66 +4454,6 @@
         "price_input_usd_per_m": 0.05,
         "price_output_usd_per_m": 0.4,
         "slug": "openai/gpt-5-nano"
-      },
-      "openai/gpt-5-nano:batch": {
-        "context_length": 400000,
-        "created": 1754587402,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "gpt-5-nano",
-        "name": "OpenAI: GPT-5 Nano (batch)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.025,
-        "price_output_usd_per_m": 0.2,
-        "slug": "openai/gpt-5-nano:batch"
-      },
-      "openai/gpt-5-pro": {
-        "context_length": 400000,
-        "created": 1759776663,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "gpt-5-pro",
-        "name": "OpenAI: GPT-5 Pro",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 15.0,
-        "price_output_usd_per_m": 120.0,
-        "slug": "openai/gpt-5-pro"
-      },
-      "openai/gpt-5-pro:batch": {
-        "context_length": 400000,
-        "created": 1759776663,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "gpt-5-pro",
-        "name": "OpenAI: GPT-5 Pro (batch)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 7.5,
-        "price_output_usd_per_m": 60.0,
-        "slug": "openai/gpt-5-pro:batch"
       },
       "openai/gpt-5.1": {
         "context_length": 400000,
@@ -5168,8 +5067,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 5.5,
-        "price_output_usd_per_m": 33.0,
+        "price_input_usd_per_m": 5.0,
+        "price_output_usd_per_m": 30.0,
         "slug": "openai/gpt-5.6-sol"
       },
       "openai/gpt-5.6-sol-pro": {
@@ -5311,26 +5210,6 @@
         "price_input_usd_per_m": 1.0,
         "price_output_usd_per_m": 6.0,
         "slug": "openai/gpt-5.6-terra:batch"
-      },
-      "openai/gpt-5:batch": {
-        "context_length": 400000,
-        "created": 1754587413,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "gpt-5",
-        "name": "OpenAI: GPT-5 (batch)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.625,
-        "price_output_usd_per_m": 5.0,
-        "slug": "openai/gpt-5:batch"
       },
       "openai/gpt-6-astra": {
         "context_length": 1050000,
@@ -5892,6 +5771,48 @@
         "price_output_usd_per_m": 5.0,
         "slug": "openai/gpt-6.2-sol:batch"
       },
+      "openai/gpt-6.3-astra": {
+        "context_length": 1050000,
+        "created": 1796996550,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "audio",
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "gpt-6.3-astra",
+        "name": "OpenAI: GPT-6.3 Astra",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 8.0,
+        "price_output_usd_per_m": 40.0,
+        "slug": "openai/gpt-6.3-astra"
+      },
+      "openai/gpt-6.3-astra:batch": {
+        "context_length": 1050000,
+        "created": 1796996550,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "audio",
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "gpt-6.3-astra",
+        "name": "OpenAI: GPT-6.3 Astra (batch)",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 4.0,
+        "price_output_usd_per_m": 20.0,
+        "slug": "openai/gpt-6.3-astra:batch"
+      },
       "openai/gpt-audio": {
         "context_length": 128000,
         "created": 1768862569,
@@ -6041,66 +5962,6 @@
         "price_input_usd_per_m": 0.17,
         "price_output_usd_per_m": 0.36,
         "slug": "openai/gpt-oss-safeguard-20b"
-      },
-      "openai/o3": {
-        "context_length": 200000,
-        "created": 1744823457,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "o3",
-        "name": "OpenAI: o3",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 2.0,
-        "price_output_usd_per_m": 8.0,
-        "slug": "openai/o3"
-      },
-      "openai/o3-pro": {
-        "context_length": 200000,
-        "created": 1749598352,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "o3-pro",
-        "name": "OpenAI: o3 Pro",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 20.0,
-        "price_output_usd_per_m": 80.0,
-        "slug": "openai/o3-pro"
-      },
-      "openai/o3:batch": {
-        "context_length": 200000,
-        "created": 1744823457,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "o3",
-        "name": "OpenAI: o3 (batch)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 1.0,
-        "price_output_usd_per_m": 4.0,
-        "slug": "openai/o3:batch"
       },
       "openrouter/auto": {
         "context_length": 2000000,
@@ -6685,7 +6546,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.09,
         "price_output_usd_per_m": 1.1,
         "slug": "qwen/qwen3-next-80b-a3b-instruct"
       },
@@ -6982,8 +6843,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.12,
-        "price_output_usd_per_m": 0.9,
+        "price_input_usd_per_m": 0.116,
+        "price_output_usd_per_m": 0.872,
         "slug": "qwen/qwen3.6-35b-a3b"
       },
       "qwen/qwen3.6-flash": {
@@ -7136,8 +6997,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.06,
-        "price_output_usd_per_m": 1.96,
+        "price_input_usd_per_m": 0.04,
+        "price_output_usd_per_m": 1.35,
         "slug": "qwen/qwen3.8-27b"
       },
       "qwen/qwen3.8-27b:batch": {
@@ -7176,7 +7037,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.034,
+        "price_input_usd_per_m": 0.06,
         "price_output_usd_per_m": 1.25,
         "slug": "qwen/qwen3.8-27b:tee"
       },
@@ -7737,24 +7598,6 @@
         "price_output_usd_per_m": 0.295,
         "slug": "tencent/hy-mt2-7b"
       },
-      "tencent/hy3": {
-        "context_length": 262144,
-        "created": 1783344048,
-        "free_tier": false,
-        "hugging_face_id": "tencent/Hy3",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "hy3",
-        "name": "Tencent: Hy3",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.0825,
-        "price_output_usd_per_m": 0.33,
-        "slug": "tencent/hy3"
-      },
       "tencent/hy4": {
         "context_length": 1048576,
         "created": 1793766031,
@@ -7770,8 +7613,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.834,
-        "price_output_usd_per_m": 2.501,
+        "price_input_usd_per_m": 0.417,
+        "price_output_usd_per_m": 1.2505,
         "slug": "tencent/hy4"
       },
       "tencent/hy4-flash": {
@@ -7920,8 +7763,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.15,
-        "price_output_usd_per_m": 0.5,
+        "price_input_usd_per_m": 0.3,
+        "price_output_usd_per_m": 1.0,
         "slug": "thinkingmachines/inkling-2-small"
       },
       "thinkingmachines/inkling-small": {
@@ -8848,8 +8691,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.02,
-        "price_output_usd_per_m": 0.2,
+        "price_input_usd_per_m": 0.026,
+        "price_output_usd_per_m": 0.26,
         "slug": "~deepseek/deepseek-flash-latest"
       },
       "~deepseek/deepseek-flash-latest:tee": {
@@ -8885,8 +8728,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.1386,
-        "price_output_usd_per_m": 0.4158,
+        "price_input_usd_per_m": 0.5491,
+        "price_output_usd_per_m": 1.6474,
         "slug": "~deepseek/deepseek-pro-latest"
       },
       "~deepseek/deepseek-v4-flash-latest": {
@@ -9063,6 +8906,7 @@
         "free_tier": false,
         "hugging_face_id": null,
         "input_modalities": [
+          "audio",
           "file",
           "image",
           "text"

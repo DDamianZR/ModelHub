@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-10",
+    "generated_at": "2026-12-11",
     "in_composite": false
   },
   "boards": [
@@ -888,6 +888,13 @@
               "measured_at": "2026-08-27"
             },
             {
+              "model_id": "meta-ai-muse-ember-1.1",
+              "variant": "muse-ember-1.1_max",
+              "value": 29.6,
+              "stderr": 1.444,
+              "measured_at": "2026-12-10"
+            },
+            {
               "model_id": "openai-gpt-5.4-mini",
               "variant": "gpt-5.4-mini-2026-03-17_high",
               "value": 29.4,
@@ -930,11 +937,18 @@
               "measured_at": "2026-08-27"
             },
             {
+              "model_id": "alibaba-qwen4-35b-a3b",
+              "variant": "Qwen4-35B-A3B_xhigh",
+              "value": 12.9,
+              "stderr": 1.061,
+              "measured_at": "2026-12-08"
+            },
+            {
               "model_id": "anthropic-claude-haiku-4-5",
-              "variant": "claude-haiku-4-5-20251001",
-              "value": 13.2,
-              "stderr": 1.071,
-              "measured_at": "2026-08-10"
+              "variant": "claude-haiku-4-5-20251001_32K",
+              "value": 12.6,
+              "stderr": 1.05,
+              "measured_at": "2026-08-27"
             },
             {
               "model_id": "openai-gpt-5.4-nano",

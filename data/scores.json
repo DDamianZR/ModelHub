@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-10",
-    "model_count": 97,
+    "generated_at": "2026-12-11",
+    "model_count": 99,
     "ranked_count": 65,
-    "provisional_count": 32,
+    "provisional_count": 34,
     "min_coverage_for_ranking": 4,
     "min_release_date": "2025-06-01",
     "contamination_reviewed_at": "2026-08-24",
     "snapshots": {
-      "epoch": "2026-12-10",
+      "epoch": "2026-12-11",
       "livebench": "2026-11-06",
       "lmarena_text": "2026-11-22",
       "lmarena_vision": "2026-11-25"
@@ -4929,6 +4929,21 @@
       "variant": "high"
     },
     {
+      "model_id": "meta-ai-muse-ember-1.1",
+      "benchmark_id": "livebench_reasoning",
+      "value": 90.6,
+      "unit": "percent",
+      "stderr": null,
+      "half_width_95": null,
+      "source_type": "third_party_benchmark",
+      "source_url": "https://livebench.ai/",
+      "measured_at": "2026-12-09",
+      "contamination_flag": false,
+      "contamination_evidence": [],
+      "notes": null,
+      "variant": "plain"
+    },
+    {
       "model_id": "meta-ai-muse-spark",
       "benchmark_id": "gpqa_diamond",
       "value": 89.8,
@@ -5952,6 +5967,21 @@
       "source_type": "third_party_benchmark",
       "source_url": "https://epoch.ai/benchmarks",
       "measured_at": "2026-11-20",
+      "contamination_flag": false,
+      "contamination_evidence": [],
+      "notes": null,
+      "variant": "xhigh"
+    },
+    {
+      "model_id": "alibaba-qwen4-35b-a3b",
+      "benchmark_id": "gpqa_diamond",
+      "value": 88.01,
+      "unit": "percent",
+      "stderr": 1.961,
+      "half_width_95": 3.844,
+      "source_type": "third_party_benchmark",
+      "source_url": "https://epoch.ai/benchmarks",
+      "measured_at": "2026-12-08",
       "contamination_flag": false,
       "contamination_evidence": [],
       "notes": null,
