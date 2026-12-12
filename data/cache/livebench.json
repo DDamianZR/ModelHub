@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11",
+  "fetched_at": "2026-12-12",
   "payload": {
     "category_rule": {
       "coding": {
@@ -1802,6 +1802,17 @@
           "source_url": "https://livebench.ai/",
           "value": 90.6,
           "variant": "gpt-6.2-sol"
+        }
+      ],
+      "gpt-6.3-astra": [
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-11-06",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 90.1,
+          "variant": "gpt-6.3-astra"
         }
       ],
       "grok-4.3": [
