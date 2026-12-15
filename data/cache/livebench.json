@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13",
+  "fetched_at": "2026-12-15",
   "payload": {
     "category_rule": {
       "coding": {
@@ -802,6 +802,17 @@
           "source_url": "https://livebench.ai/",
           "value": 89.1,
           "variant": "deepseek-v4.1-flash-1017"
+        }
+      ],
+      "deepseek-v4.1-flash-1214": [
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-11-06",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 91.1,
+          "variant": "deepseek-v4.1-flash-1214"
         }
       ],
       "ergo-1.0": [

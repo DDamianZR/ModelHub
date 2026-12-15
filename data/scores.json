@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-13",
-    "model_count": 99,
+    "generated_at": "2026-12-15",
+    "model_count": 100,
     "ranked_count": 65,
-    "provisional_count": 34,
+    "provisional_count": 35,
     "min_coverage_for_ranking": 4,
     "min_release_date": "2025-06-01",
     "contamination_reviewed_at": "2026-08-24",
     "snapshots": {
-      "epoch": "2026-12-13",
+      "epoch": "2026-12-15",
       "livebench": "2026-11-06",
       "lmarena_text": "2026-11-22",
       "lmarena_vision": "2026-11-25"
@@ -3986,6 +3986,21 @@
       "source_type": "third_party_benchmark",
       "source_url": "https://livebench.ai/",
       "measured_at": "2026-11-18",
+      "contamination_flag": false,
+      "contamination_evidence": [],
+      "notes": null,
+      "variant": "plain"
+    },
+    {
+      "model_id": "openai-gpt-6.3-astra",
+      "benchmark_id": "livebench_reasoning",
+      "value": 90.1,
+      "unit": "percent",
+      "stderr": null,
+      "half_width_95": null,
+      "source_type": "third_party_benchmark",
+      "source_url": "https://livebench.ai/",
+      "measured_at": "2026-12-12",
       "contamination_flag": false,
       "contamination_evidence": [],
       "notes": null,

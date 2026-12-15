@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13",
+  "fetched_at": "2026-12-15",
   "payload": {
     "boards": {
       "agentic": {
@@ -157,10 +157,10 @@
               "variant": "gpt-5.6-luna_max"
             },
             "gpt-5.6-sol": {
-              "measured_at": "2026-08-10",
-              "stderr": 9.23,
-              "value": 20.0,
-              "variant": "gpt-5.6-sol_high"
+              "measured_at": "2026-10-29",
+              "stderr": 10.991,
+              "value": 55.56,
+              "variant": "gpt-5.6-sol_max"
             },
             "gpt-5.6-terra": {
               "measured_at": "2026-10-20",
@@ -797,6 +797,12 @@
               "stderr": 1.439,
               "value": 70.8,
               "variant": "gpt-6.2-sol_max"
+            },
+            "gpt-6.3-astra": {
+              "measured_at": "2026-12-11",
+              "stderr": 1.343,
+              "value": 76.4,
+              "variant": "gpt-6.3-astra_max"
             },
             "grok-4.20.0309": {
               "measured_at": "2026-08-27",
@@ -6513,6 +6519,18 @@
           "stderr": 1.327,
           "value": 96.21,
           "variant": "gpt-6.2-sol_max"
+        }
+      ],
+      "gpt-6.3-astra": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-11",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 1.246,
+          "value": 96.53,
+          "variant": "gpt-6.3-astra_max"
         }
       ],
       "gpt-oss-20b": [
