@@ -1340,8 +1340,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.5612,
-        "price_output_usd_per_m": 1.5451,
+        "price_input_usd_per_m": 0.8164,
+        "price_output_usd_per_m": 1.5369,
         "slug": "deepseek/deepseek-v4-pro"
       },
       "deepseek/deepseek-v4-pro-0813": {
@@ -1358,8 +1358,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 1.32,
-        "price_output_usd_per_m": 3.96,
+        "price_input_usd_per_m": 0.66,
+        "price_output_usd_per_m": 1.98,
         "slug": "deepseek/deepseek-v4-pro-0813"
       },
       "deepseek/deepseek-v4.1-flash": {
@@ -1396,8 +1396,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.036,
-        "price_output_usd_per_m": 0.5,
+        "price_input_usd_per_m": 0.045,
+        "price_output_usd_per_m": 0.25,
         "slug": "deepseek/deepseek-v4.1-flash-1017"
       },
       "deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -1453,8 +1453,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.3,
-        "price_output_usd_per_m": 1.2,
+        "price_input_usd_per_m": 0.15,
+        "price_output_usd_per_m": 0.6,
         "slug": "deepseek/deepseek-v4.1-flash-1214"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -2482,8 +2482,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0765,
-        "price_output_usd_per_m": 0.2295,
+        "price_input_usd_per_m": 0.09,
+        "price_output_usd_per_m": 0.27,
         "slug": "google/gemma-4-26b-a4b-it"
       },
       "google/gemma-4-26b-a4b-it:free": {
@@ -3053,10 +3053,10 @@
         "price_output_usd_per_m": 0.5,
         "slug": "meta/muse-ember"
       },
-      "meta/muse-ember-1.1:free": {
+      "meta/muse-ember-1.1": {
         "context_length": 1048576,
         "created": 1796741635,
-        "free_tier": true,
+        "free_tier": false,
         "hugging_face_id": null,
         "input_modalities": [
           "audio",
@@ -3066,14 +3066,14 @@
           "video"
         ],
         "key": "muse-ember-1.1",
-        "name": "Meta: Muse Ember 1.1 (free)",
+        "name": "Meta: Muse Ember 1.1",
         "open_weights": false,
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0,
-        "price_output_usd_per_m": 0.0,
-        "slug": "meta/muse-ember-1.1:free"
+        "price_input_usd_per_m": 0.07,
+        "price_output_usd_per_m": 0.35,
+        "slug": "meta/muse-ember-1.1"
       },
       "meta/muse-glimmer-30b": {
         "context_length": 131072,
@@ -3352,8 +3352,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.15,
-        "price_output_usd_per_m": 0.6,
+        "price_input_usd_per_m": 0.075,
+        "price_output_usd_per_m": 0.3,
         "slug": "minimax/minimax-m3.1-flash"
       },
       "minimax/minimax-m3:batch": {
@@ -6603,7 +6603,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.09,
+        "price_input_usd_per_m": 0.1,
         "price_output_usd_per_m": 1.1,
         "slug": "qwen/qwen3-next-80b-a3b-instruct"
       },
@@ -6622,8 +6622,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2,
-        "price_output_usd_per_m": 0.88,
+        "price_input_usd_per_m": 0.21,
+        "price_output_usd_per_m": 1.9,
         "slug": "qwen/qwen3-vl-235b-a22b-instruct"
       },
       "qwen/qwen3-vl-30b-a3b-instruct": {
@@ -6740,8 +6740,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.15,
-        "price_output_usd_per_m": 1.0,
+        "price_input_usd_per_m": 0.065,
+        "price_output_usd_per_m": 0.75,
         "slug": "qwen/qwen3.5-35b-a3b"
       },
       "qwen/qwen3.5-397b-a17b": {
@@ -6780,8 +6780,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.071,
-        "price_output_usd_per_m": 0.104,
+        "price_input_usd_per_m": 0.085,
+        "price_output_usd_per_m": 0.125,
         "slug": "qwen/qwen3.5-9b"
       },
       "qwen/qwen3.5-flash-02-23": {
@@ -6900,8 +6900,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.117,
-        "price_output_usd_per_m": 0.878,
+        "price_input_usd_per_m": 0.12,
+        "price_output_usd_per_m": 0.9,
         "slug": "qwen/qwen3.6-35b-a3b"
       },
       "qwen/qwen3.6-flash": {
@@ -8804,8 +8804,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.3,
-        "price_output_usd_per_m": 1.2,
+        "price_input_usd_per_m": 0.15,
+        "price_output_usd_per_m": 0.6,
         "slug": "~deepseek/deepseek-flash-latest"
       },
       "~deepseek/deepseek-flash-latest:tee": {
@@ -8841,8 +8841,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 1.32,
-        "price_output_usd_per_m": 3.96,
+        "price_input_usd_per_m": 0.66,
+        "price_output_usd_per_m": 1.98,
         "slug": "~deepseek/deepseek-pro-latest"
       },
       "~deepseek/deepseek-v4-flash-latest": {

@@ -371,18 +371,18 @@
               "measured_at": "2026-11-27"
             },
             {
+              "model_id": "anthropic-claude-fable-5-2",
+              "variant": "claude-fable-5-2_max",
+              "value": 17.0,
+              "stderr": 3.275,
+              "measured_at": "2026-12-15"
+            },
+            {
               "model_id": "google-deepmind-gemini-4-argon",
               "variant": "gemini-4-argon_high",
               "value": 16.67,
               "stderr": 3.21,
               "measured_at": "2026-11-20"
-            },
-            {
-              "model_id": "anthropic-claude-fable-5-2",
-              "variant": "claude-fable-5-2_max",
-              "value": 15.33,
-              "stderr": 3.12,
-              "measured_at": "2026-11-06"
             },
             {
               "model_id": "google-deepmind-gemini-4-hydrogen",
@@ -962,13 +962,6 @@
               "variant": "gpt-5.4-nano-2026-03-17_high",
               "value": 11.7,
               "stderr": 1.017,
-              "measured_at": "2026-08-27"
-            },
-            {
-              "model_id": "google-deepmind-gemma-4-31b",
-              "variant": "gemma-4-31b-it",
-              "value": 10.4,
-              "stderr": 0.966,
               "measured_at": "2026-08-27"
             },
             {

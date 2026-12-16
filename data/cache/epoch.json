@@ -294,9 +294,9 @@
               "variant": "claude-fable-5-1_max"
             },
             "claude-fable-5.2": {
-              "measured_at": "2026-11-06",
-              "stderr": 3.12,
-              "value": 15.33,
+              "measured_at": "2026-12-15",
+              "stderr": 3.275,
+              "value": 17.0,
               "variant": "claude-fable-5-2_max"
             },
             "claude-opus-5.5": {
@@ -636,11 +636,11 @@
               "value": 75.2,
               "variant": "gemini-4-neon_xhigh"
             },
-            "gemma-4.31b": {
-              "measured_at": "2026-08-27",
-              "stderr": 0.966,
-              "value": 10.4,
-              "variant": "gemma-4-31b-it"
+            "gemma-4.31b-it-qat-w4a16-ct": {
+              "measured_at": "2026-12-10",
+              "stderr": 0.958,
+              "value": 10.2,
+              "variant": "gemma-4-31B-it-qat-w4a16-ct"
             },
             "gemma-4.31b-it-self-hosted": {
               "measured_at": "2026-12-11",
@@ -2225,7 +2225,7 @@
       "gemma-4.31b-it-self-hosted": {
         "accessibility": "Open weights (restricted use)",
         "country": "United States of America",
-        "display_name": "Gemma 4 31B IT (self-hosted, thinking)",
+        "display_name": "Gemma 4 31B IT (thinking)",
         "eci": 145.48,
         "id_key": "gemma-4-31b-it-self-hosted",
         "organization": "Google DeepMind",
@@ -5431,6 +5431,18 @@
           "stderr": 3.053,
           "value": 75.76,
           "variant": "gemma-4-31b-it_minimal"
+        }
+      ],
+      "gemma-4.31b-it-qat-w4a16-ct": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-10",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 2.194,
+          "value": 85.16,
+          "variant": "gemma-4-31B-it-qat-w4a16-ct"
         }
       ],
       "gemma-4.31b-it-self-hosted": [

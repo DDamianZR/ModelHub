@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:14:43+00:00",
+  "generated_at": "2026-12-16T17:16:31+00:00",
   "ok": true,
   "sources": {
     "epoch": {
@@ -105,9 +105,9 @@
       }
     },
     "lmarena": {
-      "date": "2026-11-22",
-      "age_days": 24,
-      "freshness": "degraded",
+      "date": "2026-12-15",
+      "age_days": 1,
+      "freshness": "fresh",
       "cadence_days": 4,
       "warn_days": 8,
       "degraded_days": 16,
@@ -130,8 +130,8 @@
       "degraded_days": 28
     },
     "fx": {
-      "date": "2026-12-15",
-      "age_days": 1,
+      "date": "2026-12-16",
+      "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 3,
       "warn_days": 6,
@@ -147,45 +147,45 @@
   "rejected_snapshots": [],
   "integrity": {
     "epoch": {
-      "normalised_sha256": "295d65e532cdf8fd8ff1ca8e56fe792ab03a6d78b737a756e8c227a4778392db",
+      "normalised_sha256": "99a847d58bcedc7da7f957fbb5d1ae3aef6613aa1e25e45fed2e2c1c0b57d90e",
       "requests": 1,
       "upstream": [
         {
           "url": "https://epoch.ai/data/benchmark_data.zip",
-          "sha256": "2a27e85b68ccf71e7ea4a15419e8c897a129acde71dafcb9340cbbe2f88dd5a7",
-          "bytes": 2414689
+          "sha256": "faaf9920d9441fcdcf3ebc53aadd669f153f54e90055edcb09ed7e80869281c6",
+          "bytes": 2415184
         }
       ]
     },
     "livebench": {
       "normalised_sha256": "f66c42d26f5c3066926a63ca71c59eb3985af783ed60adec6c1cd21501fc4003",
-      "requests": 30,
+      "requests": 28,
       "upstream": []
     },
     "lmarena": {
-      "normalised_sha256": "bfeef9fc5e4229cd15474bcb615e8717d83ba52bbd1228161fe4e8640534683f",
-      "requests": 13,
+      "normalised_sha256": "a9fc366fe225aeada495148bff121db4da4b57ce4ee634afc14b400f61003a13",
+      "requests": 17,
       "upstream": []
     },
     "openrouter": {
-      "normalised_sha256": "fdb8cf5696c0ac47f77097d0e3cf46416adab3434ccecde7409bc3aeadf30a7f",
+      "normalised_sha256": "f0a82818ee7ac8e92946d7a024aa983426733a567e25c2c80f7165c437314f22",
       "requests": 1,
       "upstream": [
         {
           "url": "https://openrouter.ai/api/v1/models",
-          "sha256": "b5fca2c61f7c7f7d7f1f5a34931b4d8e840c417426ac1364027138cbce017241",
-          "bytes": 945003
+          "sha256": "16bbb4a1c518af942fd94aaba115aa9822e2c8fe81e44e6be24808b266c254d8",
+          "bytes": 945932
         }
       ]
     },
     "fx": {
-      "normalised_sha256": "12c90417aabf6535f2f165675007b08dc87d0cf7e8421ff2880c0904637f8d5f",
+      "normalised_sha256": "8335ca4f77caa24ba5d6853e256164d39b4cf47b88732a36c331114eb92f3263",
       "requests": 1,
       "upstream": [
         {
           "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=MXN",
-          "sha256": "4ef4a360364e97f827b8bc78585b04fc9054951fa1bf004e06ff932febc2b084",
-          "bytes": 70
+          "sha256": "14e6f13a85d33904b4b905d267e821a92892e9d910a027b0fb62de74625c3e09",
+          "bytes": 71
         }
       ]
     },

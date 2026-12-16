@@ -497,8 +497,8 @@
         "image",
         "text"
       ],
-      "price_input_usd_per_m": 0.3,
-      "price_output_usd_per_m": 1.2,
+      "price_input_usd_per_m": 0.15,
+      "price_output_usd_per_m": 0.6,
       "open_weights": true,
       "hugging_face_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "measured_at": "2026-12-16"
@@ -761,8 +761,8 @@
         "text",
         "video"
       ],
-      "price_input_usd_per_m": 0.0765,
-      "price_output_usd_per_m": 0.2295,
+      "price_input_usd_per_m": 0.09,
+      "price_output_usd_per_m": 0.27,
       "open_weights": true,
       "hugging_face_id": "google/gemma-4-26B-A4B-it",
       "measured_at": "2026-12-16"
@@ -1254,8 +1254,8 @@
         "text",
         "video"
       ],
-      "price_input_usd_per_m": 0.15,
-      "price_output_usd_per_m": 0.6,
+      "price_input_usd_per_m": 0.075,
+      "price_output_usd_per_m": 0.3,
       "open_weights": true,
       "hugging_face_id": "MiniMaxAI/MiniMax-M3.1-Flash",
       "measured_at": "2026-12-16"
@@ -2602,7 +2602,7 @@
       "input_modalities": [
         "text"
       ],
-      "price_input_usd_per_m": 0.09,
+      "price_input_usd_per_m": 0.1,
       "price_output_usd_per_m": 1.1,
       "open_weights": true,
       "hugging_face_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
@@ -2617,8 +2617,8 @@
         "image",
         "text"
       ],
-      "price_input_usd_per_m": 0.2,
-      "price_output_usd_per_m": 0.88,
+      "price_input_usd_per_m": 0.21,
+      "price_output_usd_per_m": 1.9,
       "open_weights": true,
       "hugging_face_id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
       "measured_at": "2026-12-16"
@@ -2695,8 +2695,8 @@
         "text",
         "video"
       ],
-      "price_input_usd_per_m": 0.071,
-      "price_output_usd_per_m": 0.104,
+      "price_input_usd_per_m": 0.085,
+      "price_output_usd_per_m": 0.125,
       "open_weights": true,
       "hugging_face_id": "Qwen/Qwen3.5-9B",
       "measured_at": "2026-12-16"
@@ -2759,8 +2759,8 @@
         "text",
         "video"
       ],
-      "price_input_usd_per_m": 0.117,
-      "price_output_usd_per_m": 0.878,
+      "price_input_usd_per_m": 0.12,
+      "price_output_usd_per_m": 0.9,
       "open_weights": true,
       "hugging_face_id": "Qwen/Qwen3.6-35B-A3B",
       "measured_at": "2026-12-16"
@@ -3681,8 +3681,8 @@
         "image",
         "text"
       ],
-      "price_input_usd_per_m": 0.3,
-      "price_output_usd_per_m": 1.2,
+      "price_input_usd_per_m": 0.15,
+      "price_output_usd_per_m": 0.6,
       "open_weights": false,
       "hugging_face_id": null,
       "measured_at": "2026-12-16"
@@ -3695,8 +3695,8 @@
       "input_modalities": [
         "text"
       ],
-      "price_input_usd_per_m": 1.32,
-      "price_output_usd_per_m": 3.96,
+      "price_input_usd_per_m": 0.66,
+      "price_output_usd_per_m": 1.98,
       "open_weights": false,
       "hugging_face_id": null,
       "measured_at": "2026-12-16"

@@ -10,13 +10,13 @@
     "snapshots": {
       "epoch": "2026-12-16",
       "livebench": "2026-11-06",
-      "lmarena_text": "2026-11-22",
+      "lmarena_text": "2026-12-15",
       "lmarena_vision": "2026-11-25"
     },
     "arena_normalization": {
       "method": "min-max across the cohort in this build",
-      "min": 1287.57,
-      "max": 1496.79
+      "min": 1287.51,
+      "max": 1496.6
     }
   },
   "models": [
@@ -544,17 +544,17 @@
         "instruction_following": 74.08,
         "math": 91.31,
         "reasoning": 88.2,
-        "human_preference": 94.32
+        "human_preference": 94.95
       },
       "category_errors": {
         "coding": null,
         "instruction_following": null,
         "math": null,
         "reasoning": null,
-        "human_preference": 2.096
+        "human_preference": 1.999
       },
-      "composite": 82.56,
-      "composite_error": 0.31,
+      "composite": 82.65,
+      "composite_error": 0.3,
       "uncertainty": {
         "measured_inputs": 1,
         "total_inputs": 5,
@@ -1117,7 +1117,7 @@
         "coding": 57.07,
         "instruction_following": 79.1,
         "math": 91.05,
-        "human_preference": 91.98
+        "human_preference": 92.16
       },
       "category_errors": {
         "reasoning": 1.599,
@@ -1126,7 +1126,7 @@
         "math": null,
         "human_preference": 1.392
       },
-      "composite": 80.44,
+      "composite": 80.47,
       "composite_error": 0.45,
       "uncertainty": {
         "measured_inputs": 2,
@@ -1157,7 +1157,7 @@
       "rank": 13,
       "tied_with": 4,
       "blended_price_usd_per_m": 4.5,
-      "price_per_composite_point": 0.05594,
+      "price_per_composite_point": 0.05592,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -1192,16 +1192,16 @@
         "coding": 66.56,
         "instruction_following": 74.04,
         "math": 85.25,
-        "human_preference": 89.47
+        "human_preference": 89.63
       },
       "category_errors": {
         "reasoning": 2.007,
         "coding": 1.869,
         "instruction_following": null,
         "math": null,
-        "human_preference": 4.65
+        "human_preference": 4.656
       },
-      "composite": 80.0,
+      "composite": 80.02,
       "composite_error": 0.98,
       "uncertainty": {
         "measured_inputs": 3,
@@ -1226,7 +1226,7 @@
       "rank": 13,
       "tied_with": 4,
       "blended_price_usd_per_m": 2.2125,
-      "price_per_composite_point": 0.02766,
+      "price_per_composite_point": 0.02765,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -1478,16 +1478,16 @@
         "instruction_following": 69.64,
         "math": 87.14,
         "reasoning": 87.73,
-        "human_preference": 91.58
+        "human_preference": 91.69
       },
       "category_errors": {
         "coding": null,
         "instruction_following": null,
         "math": null,
         "reasoning": null,
-        "human_preference": 1.981
+        "human_preference": 1.984
       },
-      "composite": 80.04,
+      "composite": 80.06,
       "composite_error": 0.3,
       "uncertainty": {
         "measured_inputs": 1,
@@ -1518,7 +1518,7 @@
       "rank": 16,
       "tied_with": 1,
       "blended_price_usd_per_m": 2.0,
-      "price_per_composite_point": 0.02499,
+      "price_per_composite_point": 0.02498,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -1555,16 +1555,16 @@
         "math": 73.78,
         "coding": 72.91,
         "instruction_following": 70.73,
-        "human_preference": 85.4
+        "human_preference": 85.44
       },
       "category_errors": {
         "reasoning": 1.516,
         "math": 2.842,
         "coding": 1.764,
         "instruction_following": null,
-        "human_preference": 1.755
+        "human_preference": 1.757
       },
-      "composite": 79.36,
+      "composite": 79.37,
       "composite_error": 0.85,
       "uncertainty": {
         "measured_inputs": 4,
@@ -1595,7 +1595,7 @@
       "rank": 17,
       "tied_with": 0,
       "blended_price_usd_per_m": 11.25,
-      "price_per_composite_point": 0.14176,
+      "price_per_composite_point": 0.14174,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -1903,8 +1903,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_m": 1.32,
-        "output_usd_per_m": 3.96,
+        "input_usd_per_m": 0.66,
+        "output_usd_per_m": 1.98,
         "source_url": "https://openrouter.ai/models",
         "measured_at": "2026-12-16"
       },
@@ -1953,8 +1953,8 @@
       "vision": null,
       "rank": 27,
       "tied_with": 0,
-      "blended_price_usd_per_m": 1.98,
-      "price_per_composite_point": 0.02527,
+      "blended_price_usd_per_m": 0.99,
+      "price_per_composite_point": 0.01264,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -2060,16 +2060,16 @@
         "instruction_following": 71.53,
         "math": 90.82,
         "reasoning": 87.17,
-        "human_preference": 76.62
+        "human_preference": 76.6
       },
       "category_errors": {
         "coding": null,
         "instruction_following": null,
         "math": null,
         "reasoning": null,
-        "human_preference": 2.084
+        "human_preference": 2.085
       },
-      "composite": 77.51,
+      "composite": 77.5,
       "composite_error": 0.31,
       "uncertainty": {
         "measured_inputs": 1,
@@ -2100,7 +2100,7 @@
       "rank": 29,
       "tied_with": 1,
       "blended_price_usd_per_m": 3.0,
-      "price_per_composite_point": 0.0387,
+      "price_per_composite_point": 0.03871,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -2210,14 +2210,14 @@
         "math": 68.32,
         "coding": 63.23,
         "instruction_following": 66.74,
-        "human_preference": 93.59
+        "human_preference": 93.6
       },
       "category_errors": {
         "reasoning": 1.809,
         "math": 2.86,
         "coding": null,
         "instruction_following": null,
-        "human_preference": 1.799
+        "human_preference": 1.801
       },
       "composite": 75.69,
       "composite_error": 0.78,
@@ -2287,17 +2287,17 @@
         "instruction_following": 72.66,
         "math": 86.21,
         "reasoning": 80.0,
-        "human_preference": 71.76
+        "human_preference": 71.87
       },
       "category_errors": {
         "coding": null,
         "instruction_following": null,
         "math": null,
         "reasoning": null,
-        "human_preference": 2.106
+        "human_preference": 2.042
       },
-      "composite": 75.68,
-      "composite_error": 0.32,
+      "composite": 75.69,
+      "composite_error": 0.31,
       "uncertainty": {
         "measured_inputs": 1,
         "total_inputs": 5,
@@ -2506,14 +2506,14 @@
         "math": 70.78,
         "coding": 63.03,
         "instruction_following": 72.03,
-        "human_preference": 79.33
+        "human_preference": 79.37
       },
       "category_errors": {
         "reasoning": 1.877,
         "math": 2.878,
         "coding": null,
         "instruction_following": null,
-        "human_preference": 1.846
+        "human_preference": 1.847
       },
       "composite": 75.15,
       "composite_error": 0.79,
@@ -2583,16 +2583,16 @@
         "math": 70.88,
         "coding": 63.32,
         "instruction_following": 70.22,
-        "human_preference": 78.73
+        "human_preference": 78.89
       },
       "category_errors": {
         "reasoning": 1.764,
         "math": 2.842,
         "coding": null,
         "instruction_following": null,
-        "human_preference": 1.753
+        "human_preference": 1.755
       },
-      "composite": 75.03,
+      "composite": 75.05,
       "composite_error": 0.77,
       "uncertainty": {
         "measured_inputs": 3,
@@ -2623,7 +2623,7 @@
       "rank": 31,
       "tied_with": 6,
       "blended_price_usd_per_m": 5.625,
-      "price_per_composite_point": 0.07497,
+      "price_per_composite_point": 0.07495,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -2726,15 +2726,15 @@
         "reasoning": 92.61,
         "math": 37.6,
         "coding": 72.93,
-        "human_preference": 91.85
+        "human_preference": 91.92
       },
       "category_errors": {
         "reasoning": 3.24,
         "math": 5.566,
         "coding": 3.963,
-        "human_preference": 1.804
+        "human_preference": 1.805
       },
-      "composite": 73.74,
+      "composite": 73.76,
       "composite_error": 2.02,
       "uncertainty": {
         "measured_inputs": 4,
@@ -2804,16 +2804,16 @@
         "coding": 58.04,
         "instruction_following": 70.1,
         "math": 88.36,
-        "human_preference": 74.77
+        "human_preference": 74.26
       },
       "category_errors": {
         "reasoning": 1.897,
         "coding": null,
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.881
+        "human_preference": 1.817
       },
-      "composite": 74.74,
+      "composite": 74.66,
       "composite_error": 0.55,
       "uncertainty": {
         "measured_inputs": 2,
@@ -2838,7 +2838,7 @@
       "rank": 33,
       "tied_with": 2,
       "blended_price_usd_per_m": 2.15,
-      "price_per_composite_point": 0.02877,
+      "price_per_composite_point": 0.0288,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -2946,16 +2946,16 @@
         "coding": 57.28,
         "instruction_following": 63.22,
         "math": 86.99,
-        "human_preference": 81.33
+        "human_preference": 81.58
       },
       "category_errors": {
         "reasoning": 2.602,
         "coding": null,
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.675
+        "human_preference": 1.676
       },
-      "composite": 74.41,
+      "composite": 74.45,
       "composite_error": 0.7,
       "uncertainty": {
         "measured_inputs": 2,
@@ -2986,7 +2986,7 @@
       "rank": 33,
       "tied_with": 2,
       "blended_price_usd_per_m": 6.0,
-      "price_per_composite_point": 0.08063,
+      "price_per_composite_point": 0.08059,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -3160,13 +3160,13 @@
         "reasoning": 86.17,
         "math": 65.27,
         "coding": 73.55,
-        "human_preference": 55.39
+        "human_preference": 55.4
       },
       "category_errors": {
         "reasoning": 4.075,
         "math": 2.716,
         "coding": 3.934,
-        "human_preference": 2.041
+        "human_preference": 2.044
       },
       "composite": 72.11,
       "composite_error": 1.82,
@@ -3269,7 +3269,7 @@
       "variant": "xhigh",
       "human_preference_variant": null,
       "vision": null,
-      "rank": 41,
+      "rank": 42,
       "tied_with": 0,
       "blended_price_usd_per_m": 0.4625,
       "price_per_composite_point": 0.00627,
@@ -3290,8 +3290,8 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_m": 0.5612,
-        "output_usd_per_m": 1.5451,
+        "input_usd_per_m": 0.8164,
+        "output_usd_per_m": 1.5369,
         "source_url": "https://openrouter.ai/models",
         "measured_at": "2026-12-16"
       },
@@ -3307,7 +3307,7 @@
         "instruction_following": 62.35,
         "math": 90.68,
         "reasoning": 82.69,
-        "human_preference": 78.28
+        "human_preference": 78.54
       },
       "category_errors": {
         "coding": null,
@@ -3316,7 +3316,7 @@
         "reasoning": null,
         "human_preference": 1.862
       },
-      "composite": 73.3,
+      "composite": 73.33,
       "composite_error": 0.28,
       "uncertainty": {
         "measured_inputs": 1,
@@ -3340,85 +3340,8 @@
       "vision": null,
       "rank": 44,
       "tied_with": 3,
-      "blended_price_usd_per_m": 0.8072,
-      "price_per_composite_point": 0.01101,
-      "pareto_frontier": false,
-      "cohort_recalibration": null
-    },
-    {
-      "id": "z-ai-zhipu-ai-glm-5.3-flash",
-      "display_name": "GLM-5.3-Flash (high)",
-      "provider_id": "z-ai-zhipu-ai",
-      "is_open_weights": true,
-      "license": "Open weights (unrestricted)",
-      "api_only": false,
-      "release_date": "2026-08-20",
-      "country": "China",
-      "context_window": 1048576,
-      "modalities": [
-        "text",
-        "vision",
-        "video"
-      ],
-      "pricing": {
-        "input_usd_per_m": 0.074,
-        "output_usd_per_m": 0.24,
-        "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-16"
-      },
-      "acquisition": {
-        "hf_repo": null,
-        "provider_page": null,
-        "api_docs": null,
-        "ollama_tag": null
-      },
-      "status": "verified",
-      "category_scores": {
-        "coding": 65.64,
-        "instruction_following": 52.82,
-        "math": 81.24,
-        "reasoning": 77.6,
-        "human_preference": 88.03
-      },
-      "category_errors": {
-        "coding": null,
-        "instruction_following": null,
-        "math": null,
-        "reasoning": null,
-        "human_preference": 2.038
-      },
-      "composite": 73.19,
-      "composite_error": 0.31,
-      "uncertainty": {
-        "measured_inputs": 1,
-        "total_inputs": 5,
-        "is_lower_bound": true
-      },
-      "coverage": {
-        "covered": 5,
-        "total": 5,
-        "missing": []
-      },
-      "evidence": {
-        "sources": 3,
-        "max_sources": 3,
-        "benchmarks": 6
-      },
-      "provisional": false,
-      "awaiting_human_votes": false,
-      "variant": "plain",
-      "human_preference_variant": null,
-      "vision": {
-        "rating": 1296.4,
-        "rank": 22,
-        "variant": "GLM-5.3-Flash",
-        "measured_at": "2026-11-25",
-        "source_url": "https://lmarena.ai/leaderboard"
-      },
-      "rank": 44,
-      "tied_with": 3,
-      "blended_price_usd_per_m": 0.1155,
-      "price_per_composite_point": 0.00158,
+      "blended_price_usd_per_m": 0.9965,
+      "price_per_composite_point": 0.01359,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -3455,16 +3378,16 @@
         "instruction_following": 62.55,
         "math": 90.39,
         "reasoning": 80.09,
-        "human_preference": 78.01
+        "human_preference": 78.07
       },
       "category_errors": {
         "coding": null,
         "instruction_following": null,
         "math": null,
         "reasoning": null,
-        "human_preference": 1.489
+        "human_preference": 1.49
       },
-      "composite": 73.1,
+      "composite": 73.11,
       "composite_error": 0.22,
       "uncertainty": {
         "measured_inputs": 1,
@@ -3489,7 +3412,84 @@
       "rank": 44,
       "tied_with": 3,
       "blended_price_usd_per_m": 10.0,
-      "price_per_composite_point": 0.1368,
+      "price_per_composite_point": 0.13678,
+      "pareto_frontier": false,
+      "cohort_recalibration": null
+    },
+    {
+      "id": "z-ai-zhipu-ai-glm-5.3-flash",
+      "display_name": "GLM-5.3-Flash (high)",
+      "provider_id": "z-ai-zhipu-ai",
+      "is_open_weights": true,
+      "license": "Open weights (unrestricted)",
+      "api_only": false,
+      "release_date": "2026-08-20",
+      "country": "China",
+      "context_window": 1048576,
+      "modalities": [
+        "text",
+        "vision",
+        "video"
+      ],
+      "pricing": {
+        "input_usd_per_m": 0.074,
+        "output_usd_per_m": 0.24,
+        "source_url": "https://openrouter.ai/models",
+        "measured_at": "2026-12-16"
+      },
+      "acquisition": {
+        "hf_repo": null,
+        "provider_page": null,
+        "api_docs": null,
+        "ollama_tag": null
+      },
+      "status": "verified",
+      "category_scores": {
+        "coding": 65.64,
+        "instruction_following": 52.82,
+        "math": 81.24,
+        "reasoning": 77.6,
+        "human_preference": 87.31
+      },
+      "category_errors": {
+        "coding": null,
+        "instruction_following": null,
+        "math": null,
+        "reasoning": null,
+        "human_preference": 1.932
+      },
+      "composite": 73.08,
+      "composite_error": 0.29,
+      "uncertainty": {
+        "measured_inputs": 1,
+        "total_inputs": 5,
+        "is_lower_bound": true
+      },
+      "coverage": {
+        "covered": 5,
+        "total": 5,
+        "missing": []
+      },
+      "evidence": {
+        "sources": 3,
+        "max_sources": 3,
+        "benchmarks": 6
+      },
+      "provisional": false,
+      "awaiting_human_votes": false,
+      "variant": "plain",
+      "human_preference_variant": null,
+      "vision": {
+        "rating": 1296.4,
+        "rank": 22,
+        "variant": "GLM-5.3-Flash",
+        "measured_at": "2026-11-25",
+        "source_url": "https://lmarena.ai/leaderboard"
+      },
+      "rank": 44,
+      "tied_with": 3,
+      "blended_price_usd_per_m": 0.1155,
+      "price_per_composite_point": 0.00158,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -3525,16 +3525,16 @@
         "math": 61.62,
         "coding": 68.12,
         "instruction_following": 64.36,
-        "human_preference": 80.27
+        "human_preference": 80.47
       },
       "category_errors": {
         "reasoning": 1.683,
         "math": 2.812,
         "coding": 1.887,
         "instruction_following": null,
-        "human_preference": 2.114
+        "human_preference": 2.115
       },
-      "composite": 72.32,
+      "composite": 72.35,
       "composite_error": 0.9,
       "uncertainty": {
         "measured_inputs": 4,
@@ -3565,7 +3565,7 @@
       "rank": 44,
       "tied_with": 3,
       "blended_price_usd_per_m": 1.34,
-      "price_per_composite_point": 0.01853,
+      "price_per_composite_point": 0.01852,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -3599,7 +3599,7 @@
         "reasoning": 89.9,
         "math": 33.45,
         "coding": 74.17,
-        "human_preference": 83.51
+        "human_preference": 83.65
       },
       "category_errors": {
         "reasoning": 4.208,
@@ -3607,7 +3607,7 @@
         "coding": 3.9,
         "human_preference": 1.677
       },
-      "composite": 70.86,
+      "composite": 70.89,
       "composite_error": 2.14,
       "uncertainty": {
         "measured_inputs": 4,
@@ -3634,7 +3634,7 @@
       "rank": 45,
       "tied_with": 0,
       "blended_price_usd_per_m": 1.4426,
-      "price_per_composite_point": 0.02036,
+      "price_per_composite_point": 0.02035,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -3672,15 +3672,15 @@
         "reasoning": 83.21,
         "math": 35.64,
         "coding": 75.41,
-        "human_preference": 85.25
+        "human_preference": 85.38
       },
       "category_errors": {
         "reasoning": 3.732,
         "math": 5.531,
         "coding": 3.84,
-        "human_preference": 2.066
+        "human_preference": 2.069
       },
-      "composite": 70.08,
+      "composite": 70.11,
       "composite_error": 2.08,
       "uncertainty": {
         "measured_inputs": 4,
@@ -3820,16 +3820,16 @@
         "math": 66.75,
         "coding": 67.17,
         "instruction_following": 61.77,
-        "human_preference": 59.44
+        "human_preference": 59.57
       },
       "category_errors": {
         "reasoning": 1.875,
         "math": 2.829,
         "coding": 1.962,
         "instruction_following": null,
-        "human_preference": 1.507
+        "human_preference": 1.508
       },
-      "composite": 69.75,
+      "composite": 69.77,
       "composite_error": 0.91,
       "uncertainty": {
         "measured_inputs": 4,
@@ -3860,7 +3860,7 @@
       "rank": 49,
       "tied_with": 1,
       "blended_price_usd_per_m": 4.8125,
-      "price_per_composite_point": 0.069,
+      "price_per_composite_point": 0.06898,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -3889,15 +3889,15 @@
         "reasoning": 87.37,
         "math": 23.1,
         "coding": 76.65,
-        "human_preference": 75.89
+        "human_preference": 76.04
       },
       "category_errors": {
         "reasoning": 4.637,
         "math": 4.859,
         "coding": 3.773,
-        "human_preference": 3.918
+        "human_preference": 3.925
       },
-      "composite": 67.07,
+      "composite": 67.1,
       "composite_error": 2.21,
       "uncertainty": {
         "measured_inputs": 4,
@@ -4034,14 +4034,14 @@
         "coding": 57.58,
         "instruction_following": 67.24,
         "math": 73.74,
-        "human_preference": 70.45
+        "human_preference": 70.46
       },
       "category_errors": {
         "reasoning": 2.602,
         "coding": null,
         "instruction_following": null,
         "math": null,
-        "human_preference": 2.151
+        "human_preference": 2.153
       },
       "composite": 67.74,
       "composite_error": 0.73,
@@ -4072,7 +4072,7 @@
         "source_url": "https://lmarena.ai/leaderboard"
       },
       "rank": 53,
-      "tied_with": 1,
+      "tied_with": 0,
       "blended_price_usd_per_m": 0.85,
       "price_per_composite_point": 0.01255,
       "pareto_frontier": false,
@@ -4111,16 +4111,16 @@
         "coding": 51.67,
         "instruction_following": 57.51,
         "math": 76.95,
-        "human_preference": 66.28
+        "human_preference": 65.55
       },
       "category_errors": {
         "reasoning": 2.007,
         "coding": null,
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.703
+        "human_preference": 1.654
       },
-      "composite": 67.55,
+      "composite": 67.44,
       "composite_error": 0.56,
       "uncertainty": {
         "measured_inputs": 2,
@@ -4148,10 +4148,10 @@
         "measured_at": "2026-11-25",
         "source_url": "https://lmarena.ai/leaderboard"
       },
-      "rank": 53,
-      "tied_with": 1,
+      "rank": 54,
+      "tied_with": 0,
       "blended_price_usd_per_m": 0.525,
-      "price_per_composite_point": 0.00777,
+      "price_per_composite_point": 0.00778,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -4257,16 +4257,16 @@
         "instruction_following": 63.14,
         "math": 79.65,
         "reasoning": 70.58,
-        "human_preference": 68.94
+        "human_preference": 69.0
       },
       "category_errors": {
         "coding": null,
         "instruction_following": null,
         "math": null,
         "reasoning": null,
-        "human_preference": 1.927
+        "human_preference": 1.929
       },
-      "composite": 65.95,
+      "composite": 65.96,
       "composite_error": 0.29,
       "uncertainty": {
         "measured_inputs": 1,
@@ -4328,7 +4328,7 @@
         "math": 54.97,
         "coding": 56.97,
         "instruction_following": 58.34,
-        "human_preference": 71.0
+        "human_preference": 71.16
       },
       "category_errors": {
         "reasoning": 2.237,
@@ -4337,7 +4337,7 @@
         "instruction_following": null,
         "human_preference": 1.971
       },
-      "composite": 65.16,
+      "composite": 65.19,
       "composite_error": 0.98,
       "uncertainty": {
         "measured_inputs": 4,
@@ -4398,15 +4398,15 @@
         "reasoning": 87.63,
         "math": 31.03,
         "coding": 67.98,
-        "human_preference": 64.36
+        "human_preference": 64.47
       },
       "category_errors": {
         "reasoning": 3.675,
         "math": 5.333,
         "coding": 4.161,
-        "human_preference": 1.702
+        "human_preference": 1.703
       },
-      "composite": 64.43,
+      "composite": 64.45,
       "composite_error": 2.08,
       "uncertainty": {
         "measured_inputs": 4,
@@ -4439,7 +4439,7 @@
       "rank": 57,
       "tied_with": 3,
       "blended_price_usd_per_m": 3.4375,
-      "price_per_composite_point": 0.05335,
+      "price_per_composite_point": 0.05334,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -4473,15 +4473,15 @@
         "reasoning": 87.82,
         "math": 16.43,
         "coding": 72.08,
-        "human_preference": 75.69
+        "human_preference": 75.9
       },
       "category_errors": {
         "reasoning": 4.579,
         "math": 4.302,
         "coding": 4.094,
-        "human_preference": 2.02
+        "human_preference": 2.021
       },
-      "composite": 64.25,
+      "composite": 64.29,
       "composite_error": 2.1,
       "uncertainty": {
         "measured_inputs": 4,
@@ -4508,7 +4508,7 @@
       "rank": 57,
       "tied_with": 3,
       "blended_price_usd_per_m": 1.55,
-      "price_per_composite_point": 0.02412,
+      "price_per_composite_point": 0.02411,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -4545,16 +4545,16 @@
         "instruction_following": 62.75,
         "math": 84.34,
         "reasoning": 70.82,
-        "human_preference": 52.22
+        "human_preference": 52.35
       },
       "category_errors": {
         "coding": null,
         "instruction_following": null,
         "math": null,
         "reasoning": null,
-        "human_preference": 1.733
+        "human_preference": 1.736
       },
-      "composite": 61.59,
+      "composite": 61.61,
       "composite_error": 0.26,
       "uncertainty": {
         "measured_inputs": 1,
@@ -4585,7 +4585,7 @@
       "rank": 63,
       "tied_with": 1,
       "blended_price_usd_per_m": 1.5625,
-      "price_per_composite_point": 0.02537,
+      "price_per_composite_point": 0.02536,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -4622,15 +4622,15 @@
         "reasoning": 85.29,
         "math": 14.14,
         "coding": 57.56,
-        "human_preference": 81.38
+        "human_preference": 81.47
       },
       "category_errors": {
         "reasoning": 4.149,
         "math": 4.016,
         "coding": 4.412,
-        "human_preference": 1.166
+        "human_preference": 1.167
       },
-      "composite": 59.7,
+      "composite": 59.72,
       "composite_error": 2.03,
       "uncertainty": {
         "measured_inputs": 4,
@@ -4663,7 +4663,7 @@
       "rank": 63,
       "tied_with": 1,
       "blended_price_usd_per_m": 3.4375,
-      "price_per_composite_point": 0.05758,
+      "price_per_composite_point": 0.05756,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -4699,15 +4699,15 @@
         "reasoning": 73.23,
         "math": 5.86,
         "coding": 73.35,
-        "human_preference": 62.57
+        "human_preference": 62.6
       },
       "category_errors": {
         "reasoning": 6.182,
         "math": 2.709,
         "coding": 3.944,
-        "human_preference": 1.426
+        "human_preference": 1.428
       },
-      "composite": 55.53,
+      "composite": 55.54,
       "composite_error": 2.26,
       "uncertainty": {
         "measured_inputs": 4,
@@ -4734,7 +4734,7 @@
       "rank": 64,
       "tied_with": 0,
       "blended_price_usd_per_m": 30.0,
-      "price_per_composite_point": 0.54025,
+      "price_per_composite_point": 0.54015,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -5100,8 +5100,8 @@
         "video"
       ],
       "pricing": {
-        "input_usd_per_m": 0.0,
-        "output_usd_per_m": 0.0,
+        "input_usd_per_m": 0.07,
+        "output_usd_per_m": 0.35,
         "source_url": "https://openrouter.ai/models",
         "measured_at": "2026-12-16"
       },
@@ -5147,7 +5147,7 @@
       "vision": null,
       "rank": null,
       "tied_with": 0,
-      "blended_price_usd_per_m": 0.0,
+      "blended_price_usd_per_m": 0.14,
       "price_per_composite_point": null,
       "pareto_frontier": null,
       "cohort_recalibration": null
@@ -5306,8 +5306,8 @@
         "vision"
       ],
       "pricing": {
-        "input_usd_per_m": 0.036,
-        "output_usd_per_m": 0.5,
+        "input_usd_per_m": 0.045,
+        "output_usd_per_m": 0.25,
         "source_url": "https://openrouter.ai/models",
         "measured_at": "2026-12-16"
       },
@@ -5353,7 +5353,7 @@
       "vision": null,
       "rank": null,
       "tied_with": 0,
-      "blended_price_usd_per_m": 0.152,
+      "blended_price_usd_per_m": 0.0963,
       "price_per_composite_point": null,
       "pareto_frontier": null,
       "cohort_recalibration": null
@@ -5730,14 +5730,14 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 79.6,
-        "human_preference": 98.13
+        "human_preference": 97.77
       },
       "category_errors": {
         "reasoning": null,
-        "human_preference": 4.513
+        "human_preference": 4.523
       },
-      "composite": 86.55,
-      "composite_error": 1.69,
+      "composite": 86.41,
+      "composite_error": 1.7,
       "uncertainty": {
         "measured_inputs": 1,
         "total_inputs": 2,
@@ -5872,13 +5872,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 87.88,
-        "human_preference": 79.72
+        "human_preference": 79.6
       },
       "category_errors": {
         "reasoning": 4.557,
-        "human_preference": 2.073
+        "human_preference": 2.075
       },
-      "composite": 84.82,
+      "composite": 84.77,
       "composite_error": 2.95,
       "uncertainty": {
         "measured_inputs": 2,
@@ -5941,14 +5941,14 @@
       "category_scores": {
         "reasoning": 72.6,
         "math": 97.13,
-        "human_preference": 72.46
+        "human_preference": 72.51
       },
       "category_errors": {
         "reasoning": 5.361,
         "math": 0.823,
-        "human_preference": 2.159
+        "human_preference": 2.163
       },
-      "composite": 80.74,
+      "composite": 80.75,
       "composite_error": 2.31,
       "uncertainty": {
         "measured_inputs": 3,
@@ -6010,13 +6010,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 85.86,
-        "human_preference": 71.71
+        "human_preference": 71.74
       },
       "category_errors": {
         "reasoning": 4.867,
         "human_preference": 1.448
       },
-      "composite": 80.55,
+      "composite": 80.56,
       "composite_error": 3.09,
       "uncertainty": {
         "measured_inputs": 2,
@@ -6085,13 +6085,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 83.8,
-        "human_preference": 74.67
+        "human_preference": 74.32
       },
       "category_errors": {
         "reasoning": null,
-        "human_preference": 2.985
+        "human_preference": 2.994
       },
-      "composite": 80.38,
+      "composite": 80.24,
       "composite_error": 1.12,
       "uncertainty": {
         "measured_inputs": 1,
@@ -6158,13 +6158,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 83.33,
-        "human_preference": 70.66
+        "human_preference": 70.84
       },
       "category_errors": {
         "reasoning": 4.655,
-        "human_preference": 2.884
+        "human_preference": 2.889
       },
-      "composite": 78.58,
+      "composite": 78.65,
       "composite_error": 3.1,
       "uncertainty": {
         "measured_inputs": 2,
@@ -6227,13 +6227,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 88.51,
-        "human_preference": 60.41
+        "human_preference": 60.5
       },
       "category_errors": {
         "reasoning": 3.744,
-        "human_preference": 2.161
+        "human_preference": 2.165
       },
-      "composite": 77.97,
+      "composite": 78.01,
       "composite_error": 2.48,
       "uncertainty": {
         "measured_inputs": 2,
@@ -6295,13 +6295,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 84.22,
-        "human_preference": 60.65
+        "human_preference": 60.69
       },
       "category_errors": {
         "reasoning": 4.092,
-        "human_preference": 1.468
+        "human_preference": 1.469
       },
-      "composite": 75.38,
+      "composite": 75.4,
       "composite_error": 2.62,
       "uncertainty": {
         "measured_inputs": 2,
@@ -6358,13 +6358,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 82.51,
-        "human_preference": 62.96
+        "human_preference": 63.08
       },
       "category_errors": {
         "reasoning": 4.416,
         "human_preference": 2.361
       },
-      "composite": 75.18,
+      "composite": 75.22,
       "composite_error": 2.9,
       "uncertainty": {
         "measured_inputs": 2,
@@ -6432,14 +6432,14 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 87.1,
-        "human_preference": 55.09
+        "human_preference": 54.97
       },
       "category_errors": {
         "reasoning": null,
-        "human_preference": 5.582
+        "human_preference": 5.625
       },
-      "composite": 75.1,
-      "composite_error": 2.09,
+      "composite": 75.05,
+      "composite_error": 2.11,
       "uncertainty": {
         "measured_inputs": 1,
         "total_inputs": 2,
@@ -6509,13 +6509,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 81.82,
-        "human_preference": 61.44
+        "human_preference": 61.47
       },
       "category_errors": {
         "reasoning": 5.386,
-        "human_preference": 1.733
+        "human_preference": 1.734
       },
-      "composite": 74.18,
+      "composite": 74.19,
       "composite_error": 3.43,
       "uncertainty": {
         "measured_inputs": 2,
@@ -6579,14 +6579,14 @@
       "category_scores": {
         "reasoning": 89.8,
         "math": 39.0,
-        "human_preference": 89.31
+        "human_preference": 89.58
       },
       "category_errors": {
         "reasoning": 4.312,
         "math": 5.684,
-        "human_preference": 2.743
+        "human_preference": 2.746
       },
-      "composite": 72.74,
+      "composite": 72.81,
       "composite_error": 2.7,
       "uncertainty": {
         "measured_inputs": 3,
@@ -6640,8 +6640,8 @@
         "video"
       ],
       "pricing": {
-        "input_usd_per_m": 0.15,
-        "output_usd_per_m": 1.0,
+        "input_usd_per_m": 0.065,
+        "output_usd_per_m": 0.75,
         "source_url": "https://openrouter.ai/models",
         "measured_at": "2026-12-16"
       },
@@ -6654,13 +6654,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 83.46,
-        "human_preference": 51.23
+        "human_preference": 51.3
       },
       "category_errors": {
         "reasoning": 4.271,
-        "human_preference": 2.015
+        "human_preference": 2.016
       },
-      "composite": 71.37,
+      "composite": 71.4,
       "composite_error": 2.77,
       "uncertainty": {
         "measured_inputs": 2,
@@ -6688,7 +6688,7 @@
       "vision": null,
       "rank": null,
       "tied_with": 0,
-      "blended_price_usd_per_m": 0.3625,
+      "blended_price_usd_per_m": 0.2363,
       "price_per_composite_point": null,
       "pareto_frontier": null,
       "cohort_recalibration": null
@@ -6724,12 +6724,12 @@
       "category_scores": {
         "reasoning": 81.73,
         "math": 56.48,
-        "human_preference": 72.13
+        "human_preference": 72.12
       },
       "category_errors": {
         "reasoning": 5.41,
         "math": 2.113,
-        "human_preference": 1.365
+        "human_preference": 1.366
       },
       "composite": 70.91,
       "composite_error": 2.39,
@@ -6793,13 +6793,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 68.3,
-        "human_preference": 74.24
+        "human_preference": 74.4
       },
       "category_errors": {
         "reasoning": null,
-        "human_preference": 3.542
+        "human_preference": 3.545
       },
-      "composite": 70.53,
+      "composite": 70.59,
       "composite_error": 1.33,
       "uncertainty": {
         "measured_inputs": 1,
@@ -6869,14 +6869,14 @@
       "category_scores": {
         "reasoning": 71.21,
         "math": 51.13,
-        "human_preference": 52.08
+        "human_preference": 52.12
       },
       "category_errors": {
         "reasoning": 6.323,
         "math": 1.454,
         "human_preference": 1.136
       },
-      "composite": 59.73,
+      "composite": 59.74,
       "composite_error": 2.69,
       "uncertainty": {
         "measured_inputs": 4,
@@ -6937,14 +6937,14 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 78.9,
-        "human_preference": 26.82
+        "human_preference": 26.96
       },
       "category_errors": {
         "reasoning": null,
-        "human_preference": 6.872
+        "human_preference": 3.599
       },
-      "composite": 59.37,
-      "composite_error": 2.58,
+      "composite": 59.42,
+      "composite_error": 1.35,
       "uncertainty": {
         "measured_inputs": 1,
         "total_inputs": 2,
@@ -7006,14 +7006,14 @@
       "category_scores": {
         "reasoning": 82.32,
         "math": 6.21,
-        "human_preference": 52.41
+        "human_preference": 52.61
       },
       "category_errors": {
         "reasoning": 5.327,
         "math": 2.781,
         "human_preference": 1.749
       },
-      "composite": 49.47,
+      "composite": 49.52,
       "composite_error": 2.44,
       "uncertainty": {
         "measured_inputs": 3,
@@ -7077,7 +7077,7 @@
       },
       "category_errors": {
         "reasoning": 4.873,
-        "human_preference": 3.057
+        "human_preference": 3.059
       },
       "composite": 38.0,
       "composite_error": 3.25,
@@ -7136,13 +7136,13 @@
       "status": "verified",
       "category_scores": {
         "math": 4.84,
-        "human_preference": 61.8
+        "human_preference": 61.83
       },
       "category_errors": {
         "math": 2.479,
-        "human_preference": 1.151
+        "human_preference": 1.152
       },
-      "composite": 29.25,
+      "composite": 29.26,
       "composite_error": 1.5,
       "uncertainty": {
         "measured_inputs": 2,
