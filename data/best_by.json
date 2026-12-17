@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-16",
+    "generated_at": "2026-12-17",
     "in_composite": false,
     "price_blend": {
       "input": 3,
       "output": 1
     },
     "ranked_only": true,
-    "pareto_members": 5,
-    "pareto_evaluated": 61
+    "pareto_members": 6,
+    "pareto_evaluated": 23
   },
   "boards": [
     {
@@ -16,34 +16,38 @@
       "metric": "composite",
       "order": "max",
       "filter": {},
-      "candidates": 65,
-      "value": 84.49,
+      "candidates": 25,
+      "value": 90.01,
       "winners": [
-        "anthropic-claude-fable-5-1",
-        "anthropic-claude-opus-5-5"
+        "google-deepmind-gemini-3.1-pro"
       ],
-      "indistinguishable": true
+      "indistinguishable": false
     },
     {
       "id": "reasoning",
       "metric": "category:reasoning",
       "order": "max",
       "filter": {},
-      "candidates": 65,
-      "value": 94.21,
+      "candidates": 25,
+      "value": 94.44,
       "winners": [
-        "openai-gpt-6-astra",
-        "openai-gpt-6.1-sol",
-        "anthropic-claude-sonnet-5-5",
-        "google-deepmind-gemini-3-pro",
-        "openai-gpt-5.6-sol",
-        "anthropic-claude-opus-5",
-        "google-deepmind-gemini-3.8-flash",
-        "openai-gpt-5.6-terra",
+        "google-deepmind-gemini-3.1-pro",
         "openai-gpt-5.5",
-        "openai-gpt-6-sol",
-        "anthropic-claude-opus-5-5",
-        "z-ai-zhipu-ai-glm-5.1"
+        "openai-gpt-5.4",
+        "google-deepmind-gemini-3.5-flash",
+        "google-deepmind-gemini-3-pro",
+        "anthropic-claude-opus-4-8",
+        "alibaba-qwen3.7",
+        "minimax-minimax-m3",
+        "moonshot-kimi-k2.6",
+        "anthropic-claude-opus-4-7",
+        "z-ai-zhipu-ai-glm-5.1",
+        "alibaba-qwen3.6-plus",
+        "thinking-machines-inkling",
+        "openai-gpt-5.2",
+        "z-ai-zhipu-ai-glm-5",
+        "openai-gpt-5.1",
+        "alibaba-qwen3.6"
       ],
       "indistinguishable": true
     },
@@ -52,12 +56,20 @@
       "metric": "category:coding",
       "order": "max",
       "filter": {},
-      "candidates": 65,
-      "value": 78.73,
+      "candidates": 17,
+      "value": 80.58,
       "winners": [
-        "anthropic-claude-opus-5-5",
+        "openai-gpt-5.5",
+        "google-deepmind-gemini-3.5-flash",
+        "alibaba-qwen3.7",
         "alibaba-qwen3.6",
-        "google-deepmind-gemini-3-flash"
+        "anthropic-claude-opus-4-5",
+        "moonshot-kimi-k2.6",
+        "google-deepmind-gemini-3-flash",
+        "z-ai-zhipu-ai-glm-5.1",
+        "openai-gpt-5.2",
+        "openai-gpt-5",
+        "anthropic-claude-opus-4-1"
       ],
       "indistinguishable": true
     },
@@ -66,10 +78,10 @@
       "metric": "category:math",
       "order": "max",
       "filter": {},
-      "candidates": 65,
-      "value": 97.08,
+      "candidates": 25,
+      "value": 91.05,
       "winners": [
-        "anthropic-claude-opus-5-5"
+        "google-deepmind-gemini-3.1-pro"
       ],
       "indistinguishable": false
     },
@@ -78,22 +90,25 @@
       "metric": "category:human_preference",
       "order": "max",
       "filter": {},
-      "candidates": 32,
-      "value": 100.0,
+      "candidates": 24,
+      "value": 93.6,
       "winners": [
-        "anthropic-claude-opus-4-6"
+        "anthropic-claude-opus-4-7",
+        "google-deepmind-gemini-3.1-pro",
+        "google-deepmind-gemini-3-pro",
+        "alibaba-qwen3.7"
       ],
-      "indistinguishable": false
+      "indistinguishable": true
     },
     {
       "id": "instruction_following",
       "metric": "category:instruction_following",
       "order": "max",
       "filter": {},
-      "candidates": 56,
-      "value": 81.41,
+      "candidates": 15,
+      "value": 79.1,
       "winners": [
-        "google-deepmind-gemini-3.8-flash"
+        "google-deepmind-gemini-3.1-pro"
       ],
       "indistinguishable": false
     },
@@ -104,10 +119,10 @@
       "filter": {
         "is_open_weights": true
       },
-      "candidates": 17,
-      "value": 83.32,
+      "candidates": 6,
+      "value": 81.85,
       "winners": [
-        "deepseek-deepseek-v4.1-flash"
+        "thinking-machines-inkling"
       ],
       "indistinguishable": false
     },
@@ -118,12 +133,13 @@
       "filter": {
         "max_blended_price": 1.0
       },
-      "candidates": 15,
-      "value": 83.32,
+      "candidates": 4,
+      "value": 75.44,
       "winners": [
-        "deepseek-deepseek-v4.1-flash"
+        "minimax-minimax-m3",
+        "google-deepmind-gemini-3.5-flash-lite"
       ],
-      "indistinguishable": false
+      "indistinguishable": true
     },
     {
       "id": "cheapest_covered",
@@ -132,10 +148,10 @@
       "filter": {
         "min_coverage": 4
       },
-      "candidates": 61,
-      "value": 0.09,
+      "candidates": 23,
+      "value": 0.1155,
       "winners": [
-        "deepseek-deepseek-v4-flash-0731"
+        "z-ai-zhipu-ai-glm-5.3-flash"
       ],
       "indistinguishable": false
     }
