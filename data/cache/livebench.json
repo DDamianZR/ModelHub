@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17",
+  "fetched_at": "2026-12-18",
   "payload": {
     "category_rule": {
       "coding": {
@@ -1509,6 +1509,46 @@
           "source_url": "https://livebench.ai/",
           "value": 85.8,
           "variant": "minimax-m4"
+        }
+      ],
+      "mistral-5-flash": [
+        {
+          "benchmark_id": "livebench_coding",
+          "category": "coding",
+          "measured_at": "2026-12-16",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 66.3,
+          "variant": "mistral-5-flash"
+        },
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-12-16",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 91.6,
+          "variant": "mistral-5-flash"
+        }
+      ],
+      "mistral-5-nano": [
+        {
+          "benchmark_id": "livebench_coding",
+          "category": "coding",
+          "measured_at": "2026-12-16",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 61.5,
+          "variant": "mistral-5-nano"
+        },
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-12-16",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 90.1,
+          "variant": "mistral-5-nano"
         }
       ],
       "mistral-large-4": [

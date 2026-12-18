@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17",
+    "generated_at": "2026-12-18",
     "in_composite": false
   },
   "boards": [
@@ -307,6 +307,13 @@
           "name": "SpireClimb",
           "source_url": "https://epoch.ai/benchmarks",
           "rows": [
+            {
+              "model_id": "openai-gpt-6.3-astra",
+              "variant": "gpt-6.3-astra_max",
+              "value": 66.17,
+              "stderr": 4.117,
+              "measured_at": "2026-12-16"
+            },
             {
               "model_id": "google-deepmind-gemini-4-neon",
               "variant": "gemini-4-neon_xhigh",

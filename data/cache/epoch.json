@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17",
+  "fetched_at": "2026-12-18",
   "payload": {
     "boards": {
       "agentic": {
@@ -376,6 +376,12 @@
               "stderr": 3.466,
               "value": 19.83,
               "variant": "gpt-6.2-sol_max"
+            },
+            "gpt-6.3-astra": {
+              "measured_at": "2026-12-16",
+              "stderr": 4.117,
+              "value": 66.17,
+              "variant": "gpt-6.3-astra_max"
             },
             "kimi-k3.1-pro-together": {
               "measured_at": "2026-11-13",
@@ -3248,6 +3254,24 @@
         "organization": "MiniMax",
         "release_date": "2026-06-01"
       },
+      "mistral-5.0-flash": {
+        "accessibility": "Open weights (restricted use)",
+        "country": "France,United States of America",
+        "display_name": "Mistral 5 Flash Preview (high)",
+        "eci": 0.0,
+        "id_key": "mistral-5-0-flash",
+        "organization": "Mistral AI,Nvidia",
+        "release_date": "2026-12-17"
+      },
+      "mistral-5.0-nano": {
+        "accessibility": "Open weights (restricted use)",
+        "country": "France,United States of America",
+        "display_name": "Mistral 5 Nano Preview (high)",
+        "eci": 0.0,
+        "id_key": "mistral-5-0-nano",
+        "organization": "Mistral AI,Nvidia",
+        "release_date": "2026-12-17"
+      },
       "mistral-large-2512": {
         "accessibility": "Open weights (unrestricted)",
         "country": "France",
@@ -3618,7 +3642,7 @@
         "release_date": "2025-08-06"
       },
       "qwen3.5-flash": {
-        "accessibility": "",
+        "accessibility": "API access",
         "country": "China",
         "display_name": "Qwen3.5 Flash",
         "eci": 143.96,
@@ -3627,7 +3651,7 @@
         "release_date": "2026-02-25"
       },
       "qwen3.5-plus": {
-        "accessibility": "",
+        "accessibility": "API access",
         "country": "China",
         "display_name": "Qwen3.5 Plus",
         "eci": 147.32,
@@ -3708,7 +3732,7 @@
         "release_date": "2026-02-24"
       },
       "qwen3.6": {
-        "accessibility": "",
+        "accessibility": "API access",
         "country": "China",
         "display_name": "Qwen 3.6 Max (Preview)",
         "eci": 149.8,
@@ -3717,7 +3741,7 @@
         "release_date": "2026-04-20"
       },
       "qwen3.6-flash": {
-        "accessibility": "",
+        "accessibility": "API access",
         "country": "China",
         "display_name": "Qwen 3.6 Flash (2026-04-16)",
         "eci": 143.96,
@@ -3825,7 +3849,7 @@
         "release_date": "2026-11-16"
       },
       "qwen4.35b-a3b": {
-        "accessibility": "",
+        "accessibility": "Open weights (unrestricted)",
         "country": "China",
         "display_name": "Qwen4-35B-A3B (high)",
         "eci": 151.21,
