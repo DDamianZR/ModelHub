@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T12:37:01+00:00",
+  "generated_at": "2026-12-19T11:56:03+00:00",
   "ok": true,
   "sources": {
     "epoch": {
       "state": "ok",
-      "last_success": "2026-12-18",
+      "last_success": "2026-12-19",
       "error": null,
       "consecutive_failures": 0
     },
     "livebench": {
       "state": "ok",
-      "last_success": "2026-12-18",
+      "last_success": "2026-12-19",
       "error": null,
       "consecutive_failures": 0,
       "category_rule": {
@@ -54,33 +54,33 @@
     },
     "lmarena": {
       "state": "ok",
-      "last_success": "2026-12-18",
+      "last_success": "2026-12-19",
       "error": null,
       "served_by": "filter",
       "consecutive_failures": 0
     },
     "openrouter": {
       "state": "ok",
-      "last_success": "2026-12-18",
+      "last_success": "2026-12-19",
       "error": null,
       "consecutive_failures": 0
     },
     "fx": {
       "state": "ok",
-      "last_success": "2026-12-18",
+      "last_success": "2026-12-19",
       "error": null,
       "consecutive_failures": 0
     },
     "llmfit": {
       "state": "ok",
-      "last_success": "2026-12-18",
+      "last_success": "2026-12-19",
       "error": null,
       "consecutive_failures": 0
     }
   },
   "snapshot_ages": {
     "epoch": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -88,7 +88,7 @@
       "degraded_days": 4
     },
     "livebench": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 30,
@@ -105,8 +105,8 @@
       }
     },
     "lmarena": {
-      "date": "2026-12-15",
-      "age_days": 3,
+      "date": "2026-12-18",
+      "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 4,
       "warn_days": 8,
@@ -114,7 +114,7 @@
       "category": "human_preference"
     },
     "openrouter": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -122,7 +122,7 @@
       "degraded_days": 4
     },
     "llmfit": {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 7,
@@ -130,7 +130,7 @@
       "degraded_days": 28
     },
     "fx": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 3,
@@ -147,56 +147,56 @@
   "rejected_snapshots": [],
   "integrity": {
     "epoch": {
-      "normalised_sha256": "a511ba9f13fc772e56e0b58197ab5b189febade1a1f2e5b55f141f6163a57bc3",
+      "normalised_sha256": "f6bf3a792344a3226afaa7921884778c77a3477bc758575f103b4787401497eb",
       "requests": 1,
       "upstream": [
         {
           "url": "https://epoch.ai/data/benchmark_data.zip",
-          "sha256": "05988762caa7c28aefab5e673a03e616818e3014552db8ad1e3c839bbc601eb2",
-          "bytes": 2432701
+          "sha256": "c210e5976e17685b8538c2193e6b7a27b6e529da17167d61360ef453c293eda4",
+          "bytes": 2442961
         }
       ]
     },
     "livebench": {
-      "normalised_sha256": "1e07d4e4531a5c2330daa89fb5a47c3094d76cb483f749e2e3d1a7fbee024084",
+      "normalised_sha256": "0ecb37817bcc6034f8c99a0fa27890d7859b82cb5835b8805254ec720682211e",
       "requests": 32,
       "upstream": []
     },
     "lmarena": {
-      "normalised_sha256": "a9fc366fe225aeada495148bff121db4da4b57ce4ee634afc14b400f61003a13",
-      "requests": 17,
+      "normalised_sha256": "2920bdca7425545e3a6518cbd4258e167451dbdecf1c692331c0739705d08f66",
+      "requests": 13,
       "upstream": []
     },
     "openrouter": {
-      "normalised_sha256": "9b56b2c714256eea0fd54f80e1dfcfe9a765f4ba3b74d62df307b3d5c6392c62",
+      "normalised_sha256": "fcd4df013399b5f849374d989a95c360335ef5b1f87881d253f03afab895348c",
       "requests": 1,
       "upstream": [
         {
           "url": "https://openrouter.ai/api/v1/models",
-          "sha256": "ee815d8388d78f02cb562c3887813e284f2d854054730f5657331a4cf968f64b",
-          "bytes": 951107
+          "sha256": "ceea3e1b05da1ae4f55c8699650595b68786d3014bec39e71b6c7c747ece5793",
+          "bytes": 961652
         }
       ]
     },
     "fx": {
-      "normalised_sha256": "e595053421b96b7086e1a11218e7178b67d1acab8d4d539cdd79eaf562764481",
+      "normalised_sha256": "d9ec8b9e018f48b21b2843a92d65da76db8d4cc4c04ab11be2617d8ae3e2c49d",
       "requests": 1,
       "upstream": [
         {
           "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=MXN",
-          "sha256": "592e70cfb63d6f1021171f1adb94f8f99ba1152059171f25e0a1a3ba5d99205c",
+          "sha256": "7d67898a4ae8bf63820ab8213b31662e3419767c576df0d514031bf7cf1cbe00",
           "bytes": 71
         }
       ]
     },
     "llmfit": {
-      "normalised_sha256": "8424641f2072e672470f6464da9bb00b5c88bcb757840d01d30aee7c1bd58119",
+      "normalised_sha256": "11c90180c49b485b0dc9e2f2969a79b02ac357c186021a4b1c118661f5deae02",
       "requests": 1,
       "upstream": [
         {
           "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/llmfit-core/data/hf_models.json",
-          "sha256": "7e82a0ff0fc1dc5d4b48616a7b801ff1fdb521f2ccbd4043252b18bef90ea442",
-          "bytes": 19942609
+          "sha256": "ffbd6c95f5872e8f1ed848382a875af557f6ccd0b25be77fc2ae4e3ba3bf32d6",
+          "bytes": 21324576
         }
       ]
     }

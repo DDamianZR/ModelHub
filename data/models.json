@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18",
+    "generated_at": "2026-12-19",
     "model_count": 96,
     "ranked_count": 25,
     "provisional_count": 71,
@@ -8,15 +8,15 @@
     "min_release_date": "2025-06-01",
     "contamination_reviewed_at": "2026-08-24",
     "snapshots": {
-      "epoch": "2026-12-18",
+      "epoch": "2026-12-19",
       "livebench": "2026-12-16",
-      "lmarena_text": "2026-12-15",
+      "lmarena_text": "2026-12-18",
       "lmarena_vision": "2026-11-25"
     },
     "arena_normalization": {
       "method": "min-max across the cohort in this build",
-      "min": 1287.51,
-      "max": 1496.6
+      "min": 1287.47,
+      "max": 1496.66
     }
   },
   "models": [
@@ -41,7 +41,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 12.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -54,15 +54,15 @@
         "reasoning": 94.44,
         "instruction_following": 79.1,
         "math": 91.05,
-        "human_preference": 92.16
+        "human_preference": 92.12
       },
       "category_errors": {
         "reasoning": 3.199,
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.392
+        "human_preference": 1.391
       },
-      "composite": 90.01,
+      "composite": 90.0,
       "composite_error": 1.1,
       "uncertainty": {
         "measured_inputs": 2,
@@ -95,7 +95,7 @@
       "rank": 1,
       "tied_with": 0,
       "blended_price_usd_per_m": 4.5,
-      "price_per_composite_point": 0.04999,
+      "price_per_composite_point": 0.05,
       "pareto_frontier": true,
       "cohort_recalibration": null
     },
@@ -116,7 +116,7 @@
         "input_usd_per_m": 1.475,
         "output_usd_per_m": 4.425,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -130,7 +130,7 @@
         "coding": 77.27,
         "instruction_following": 74.04,
         "math": 85.25,
-        "human_preference": 89.63
+        "human_preference": 89.45
       },
       "category_errors": {
         "reasoning": 4.014,
@@ -139,7 +139,7 @@
         "math": null,
         "human_preference": 4.656
       },
-      "composite": 83.65,
+      "composite": 83.62,
       "composite_error": 1.54,
       "uncertainty": {
         "measured_inputs": 3,
@@ -164,7 +164,7 @@
       "rank": 2,
       "tied_with": 2,
       "blended_price_usd_per_m": 2.2125,
-      "price_per_composite_point": 0.02645,
+      "price_per_composite_point": 0.02646,
       "pareto_frontier": true,
       "cohort_recalibration": null
     },
@@ -187,7 +187,7 @@
         "input_usd_per_m": 1.2,
         "output_usd_per_m": 5.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -200,15 +200,15 @@
         "reasoning": 88.26,
         "instruction_following": 70.1,
         "math": 88.36,
-        "human_preference": 74.26
+        "human_preference": 74.28
       },
       "category_errors": {
         "reasoning": 3.795,
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.817
+        "human_preference": 1.812
       },
-      "composite": 81.85,
+      "composite": 81.86,
       "composite_error": 1.32,
       "uncertainty": {
         "measured_inputs": 2,
@@ -235,7 +235,7 @@
       "rank": 2,
       "tied_with": 2,
       "blended_price_usd_per_m": 2.15,
-      "price_per_composite_point": 0.02627,
+      "price_per_composite_point": 0.02626,
       "pareto_frontier": true,
       "cohort_recalibration": null
     },
@@ -258,7 +258,7 @@
         "input_usd_per_m": 5.0,
         "output_usd_per_m": 30.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -272,16 +272,16 @@
         "math": 73.78,
         "coding": 80.58,
         "instruction_following": 70.73,
-        "human_preference": 85.44
+        "human_preference": 85.51
       },
       "category_errors": {
         "reasoning": 3.032,
         "math": 2.842,
         "coding": 3.528,
         "instruction_following": null,
-        "human_preference": 1.757
+        "human_preference": 1.756
       },
-      "composite": 81.83,
+      "composite": 81.84,
       "composite_error": 1.32,
       "uncertainty": {
         "measured_inputs": 4,
@@ -312,7 +312,7 @@
       "rank": 2,
       "tied_with": 2,
       "blended_price_usd_per_m": 11.25,
-      "price_per_composite_point": 0.13748,
+      "price_per_composite_point": 0.13746,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -335,7 +335,7 @@
         "input_usd_per_m": 5.0,
         "output_usd_per_m": 25.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -348,13 +348,13 @@
         "reasoning": 90.15,
         "math": 68.32,
         "instruction_following": 66.74,
-        "human_preference": 93.6
+        "human_preference": 93.63
       },
       "category_errors": {
         "reasoning": 3.618,
         "math": 2.86,
         "instruction_following": null,
-        "human_preference": 1.801
+        "human_preference": 1.8
       },
       "composite": 80.34,
       "composite_error": 1.47,
@@ -412,7 +412,7 @@
         "input_usd_per_m": 3.0,
         "output_usd_per_m": 15.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -425,7 +425,7 @@
         "reasoning": 83.33,
         "instruction_following": 63.22,
         "math": 86.99,
-        "human_preference": 81.58
+        "human_preference": 81.55
       },
       "category_errors": {
         "reasoning": 5.204,
@@ -489,7 +489,7 @@
         "input_usd_per_m": 2.5,
         "output_usd_per_m": 15.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -502,13 +502,13 @@
         "reasoning": 93.3,
         "math": 70.88,
         "instruction_following": 70.22,
-        "human_preference": 78.89
+        "human_preference": 78.88
       },
       "category_errors": {
         "reasoning": 3.528,
         "math": 2.842,
         "instruction_following": null,
-        "human_preference": 1.755
+        "human_preference": 1.754
       },
       "composite": 79.82,
       "composite_error": 1.44,
@@ -566,7 +566,7 @@
         "input_usd_per_m": 5.0,
         "output_usd_per_m": 25.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -579,15 +579,15 @@
         "reasoning": 91.04,
         "math": 70.78,
         "instruction_following": 72.03,
-        "human_preference": 79.37
+        "human_preference": 79.3
       },
       "category_errors": {
         "reasoning": 3.755,
         "math": 2.878,
         "instruction_following": null,
-        "human_preference": 1.847
+        "human_preference": 1.846
       },
-      "composite": 79.5,
+      "composite": 79.49,
       "composite_error": 1.51,
       "uncertainty": {
         "measured_inputs": 3,
@@ -620,7 +620,7 @@
       "rank": 3,
       "tied_with": 3,
       "blended_price_usd_per_m": 10.0,
-      "price_per_composite_point": 0.12579,
+      "price_per_composite_point": 0.1258,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -645,7 +645,7 @@
         "input_usd_per_m": 1.5,
         "output_usd_per_m": 9.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -715,7 +715,7 @@
         "input_usd_per_m": 0.65,
         "output_usd_per_m": 3.41,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -729,7 +729,7 @@
         "math": 61.62,
         "coding": 76.65,
         "instruction_following": 64.36,
-        "human_preference": 80.47
+        "human_preference": 80.49
       },
       "category_errors": {
         "reasoning": 3.365,
@@ -792,7 +792,7 @@
         "input_usd_per_m": 0.3,
         "output_usd_per_m": 1.2,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -805,15 +805,15 @@
         "reasoning": 90.91,
         "instruction_following": 57.51,
         "math": 76.95,
-        "human_preference": 65.55
+        "human_preference": 65.62
       },
       "category_errors": {
         "reasoning": 4.014,
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.654
+        "human_preference": 1.651
       },
-      "composite": 75.44,
+      "composite": 75.45,
       "composite_error": 1.38,
       "uncertainty": {
         "measured_inputs": 2,
@@ -871,7 +871,7 @@
         "input_usd_per_m": 0.3,
         "output_usd_per_m": 2.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -884,15 +884,15 @@
         "reasoning": 83.33,
         "instruction_following": 67.24,
         "math": 73.74,
-        "human_preference": 70.46
+        "human_preference": 70.55
       },
       "category_errors": {
         "reasoning": 5.204,
         "instruction_following": null,
         "math": null,
-        "human_preference": 2.153
+        "human_preference": 2.152
       },
-      "composite": 74.98,
+      "composite": 75.0,
       "composite_error": 1.79,
       "uncertainty": {
         "measured_inputs": 2,
@@ -925,7 +925,7 @@
       "rank": 10,
       "tied_with": 3,
       "blended_price_usd_per_m": 0.85,
-      "price_per_composite_point": 0.01134,
+      "price_per_composite_point": 0.01133,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -961,7 +961,7 @@
         "reasoning": 3.24,
         "math": 5.566,
         "coding": 3.963,
-        "human_preference": 1.805
+        "human_preference": 1.804
       },
       "composite": 73.76,
       "composite_error": 2.02,
@@ -1019,7 +1019,7 @@
         "input_usd_per_m": 1.25,
         "output_usd_per_m": 10.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1032,13 +1032,13 @@
         "reasoning": 86.17,
         "math": 65.27,
         "coding": 73.55,
-        "human_preference": 55.4
+        "human_preference": 55.42
       },
       "category_errors": {
         "reasoning": 4.075,
         "math": 2.716,
         "coding": 3.934,
-        "human_preference": 2.044
+        "human_preference": 2.043
       },
       "composite": 72.11,
       "composite_error": 1.82,
@@ -1096,7 +1096,7 @@
         "input_usd_per_m": 1.75,
         "output_usd_per_m": 14.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1110,14 +1110,14 @@
         "math": 66.75,
         "coding": 73.76,
         "instruction_following": 61.77,
-        "human_preference": 59.57
+        "human_preference": 59.58
       },
       "category_errors": {
         "reasoning": 3.751,
         "math": 2.829,
         "coding": 3.924,
         "instruction_following": null,
-        "human_preference": 1.508
+        "human_preference": 1.507
       },
       "composite": 72.04,
       "composite_error": 1.49,
@@ -1173,7 +1173,7 @@
         "input_usd_per_m": 0.042,
         "output_usd_per_m": 0.184,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1187,16 +1187,16 @@
         "instruction_following": 52.82,
         "math": 81.24,
         "reasoning": 77.6,
-        "human_preference": 87.31
+        "human_preference": 86.96
       },
       "category_errors": {
         "coding": null,
         "instruction_following": null,
         "math": null,
         "reasoning": null,
-        "human_preference": 1.932
+        "human_preference": 1.907
       },
-      "composite": 72.52,
+      "composite": 72.47,
       "composite_error": 0.29,
       "uncertainty": {
         "measured_inputs": 1,
@@ -1225,7 +1225,7 @@
         "source_url": "https://lmarena.ai/leaderboard"
       },
       "rank": 13,
-      "tied_with": 1,
+      "tied_with": 2,
       "blended_price_usd_per_m": 0.0775,
       "price_per_composite_point": 0.00107,
       "pareto_frontier": true,
@@ -1245,10 +1245,10 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_m": 1.4,
-        "output_usd_per_m": 4.4,
+        "input_usd_per_m": 0.94,
+        "output_usd_per_m": 2.95,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1261,13 +1261,13 @@
         "reasoning": 89.9,
         "math": 33.45,
         "coding": 74.17,
-        "human_preference": 83.65
+        "human_preference": 83.67
       },
       "category_errors": {
         "reasoning": 4.208,
         "math": 5.439,
         "coding": 3.9,
-        "human_preference": 1.677
+        "human_preference": 1.676
       },
       "composite": 70.89,
       "composite_error": 2.14,
@@ -1294,9 +1294,9 @@
       "human_preference_variant": null,
       "vision": null,
       "rank": 13,
-      "tied_with": 1,
-      "blended_price_usd_per_m": 2.15,
-      "price_per_composite_point": 0.03033,
+      "tied_with": 2,
+      "blended_price_usd_per_m": 1.4425,
+      "price_per_composite_point": 0.02035,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -1321,7 +1321,7 @@
         "input_usd_per_m": 0.5,
         "output_usd_per_m": 3.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1334,13 +1334,13 @@
         "reasoning": 83.21,
         "math": 35.64,
         "coding": 75.41,
-        "human_preference": 85.38
+        "human_preference": 85.39
       },
       "category_errors": {
         "reasoning": 3.732,
         "math": 5.531,
         "coding": 3.84,
-        "human_preference": 2.069
+        "human_preference": 2.068
       },
       "composite": 70.11,
       "composite_error": 2.08,
@@ -1372,8 +1372,8 @@
         "measured_at": "2026-11-25",
         "source_url": "https://lmarena.ai/leaderboard"
       },
-      "rank": 14,
-      "tied_with": 0,
+      "rank": 13,
+      "tied_with": 2,
       "blended_price_usd_per_m": 1.125,
       "price_per_composite_point": 0.01605,
       "pareto_frontier": false,
@@ -1404,15 +1404,15 @@
         "reasoning": 87.37,
         "math": 23.1,
         "coding": 76.65,
-        "human_preference": 76.04
+        "human_preference": 76.12
       },
       "category_errors": {
         "reasoning": 4.637,
         "math": 4.859,
         "coding": 3.773,
-        "human_preference": 3.925
+        "human_preference": 3.924
       },
-      "composite": 67.1,
+      "composite": 67.11,
       "composite_error": 2.21,
       "uncertainty": {
         "measured_inputs": 4,
@@ -1462,7 +1462,7 @@
         "input_usd_per_m": 0.325,
         "output_usd_per_m": 1.95,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1476,7 +1476,7 @@
         "math": 54.97,
         "coding": 57.85,
         "instruction_following": 58.34,
-        "human_preference": 71.16
+        "human_preference": 71.15
       },
       "category_errors": {
         "reasoning": 4.475,
@@ -1485,7 +1485,7 @@
         "instruction_following": null,
         "human_preference": 1.971
       },
-      "composite": 66.98,
+      "composite": 66.97,
       "composite_error": 1.68,
       "uncertainty": {
         "measured_inputs": 4,
@@ -1533,7 +1533,7 @@
         "input_usd_per_m": 5.0,
         "output_usd_per_m": 25.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1604,7 +1604,7 @@
         "input_usd_per_m": 1.25,
         "output_usd_per_m": 10.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1676,10 +1676,10 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_m": 1.0,
-        "output_usd_per_m": 3.2,
+        "input_usd_per_m": 0.6,
+        "output_usd_per_m": 1.92,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1692,15 +1692,15 @@
         "reasoning": 87.82,
         "math": 16.43,
         "coding": 72.08,
-        "human_preference": 75.9
+        "human_preference": 75.82
       },
       "category_errors": {
         "reasoning": 4.579,
         "math": 4.302,
         "coding": 4.094,
-        "human_preference": 2.021
+        "human_preference": 2.02
       },
-      "composite": 64.29,
+      "composite": 64.28,
       "composite_error": 2.1,
       "uncertainty": {
         "measured_inputs": 4,
@@ -1726,8 +1726,8 @@
       "vision": null,
       "rank": 19,
       "tied_with": 2,
-      "blended_price_usd_per_m": 1.55,
-      "price_per_composite_point": 0.02411,
+      "blended_price_usd_per_m": 0.93,
+      "price_per_composite_point": 0.01447,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -1751,7 +1751,7 @@
         "input_usd_per_m": 1.25,
         "output_usd_per_m": 10.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1764,7 +1764,7 @@
         "reasoning": 85.29,
         "math": 14.14,
         "coding": 57.56,
-        "human_preference": 81.47
+        "human_preference": 81.44
       },
       "category_errors": {
         "reasoning": 4.149,
@@ -1772,7 +1772,7 @@
         "coding": 4.412,
         "human_preference": 1.167
       },
-      "composite": 59.72,
+      "composite": 59.71,
       "composite_error": 2.03,
       "uncertainty": {
         "measured_inputs": 4,
@@ -1805,7 +1805,7 @@
       "rank": 24,
       "tied_with": 1,
       "blended_price_usd_per_m": 3.4375,
-      "price_per_composite_point": 0.05756,
+      "price_per_composite_point": 0.05757,
       "pareto_frontier": false,
       "cohort_recalibration": null
     },
@@ -1828,7 +1828,7 @@
         "input_usd_per_m": 15.0,
         "output_usd_per_m": 75.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1841,7 +1841,7 @@
         "reasoning": 73.23,
         "math": 5.86,
         "coding": 73.35,
-        "human_preference": 62.6
+        "human_preference": 62.63
       },
       "category_errors": {
         "reasoning": 6.182,
@@ -1899,7 +1899,7 @@
         "input_usd_per_m": 10.0,
         "output_usd_per_m": 50.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -1971,7 +1971,7 @@
         "input_usd_per_m": 0.75,
         "output_usd_per_m": 3.75,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2043,7 +2043,7 @@
         "input_usd_per_m": 0.825,
         "output_usd_per_m": 4.125,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2113,7 +2113,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 10.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2183,7 +2183,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 6.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2254,7 +2254,7 @@
         "input_usd_per_m": 8.0,
         "output_usd_per_m": 40.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2323,7 +2323,7 @@
         "input_usd_per_m": 5.0,
         "output_usd_per_m": 30.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2393,7 +2393,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 10.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2469,14 +2469,14 @@
       "category_scores": {
         "instruction_following": 74.08,
         "math": 91.31,
-        "human_preference": 94.95
+        "human_preference": 95.05
       },
       "category_errors": {
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.999
+        "human_preference": 1.992
       },
-      "composite": 87.23,
+      "composite": 87.26,
       "composite_error": 0.6,
       "uncertainty": {
         "measured_inputs": 1,
@@ -2533,7 +2533,7 @@
         "input_usd_per_m": 5.0,
         "output_usd_per_m": 25.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2605,7 +2605,7 @@
         "input_usd_per_m": 4.0,
         "output_usd_per_m": 20.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2676,7 +2676,7 @@
         "input_usd_per_m": 0.75,
         "output_usd_per_m": 3.75,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2746,7 +2746,7 @@
         "input_usd_per_m": 10.0,
         "output_usd_per_m": 50.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2815,7 +2815,7 @@
         "input_usd_per_m": 10.0,
         "output_usd_per_m": 50.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2885,7 +2885,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 12.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -2955,7 +2955,7 @@
         "input_usd_per_m": 4.0,
         "output_usd_per_m": 20.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3025,7 +3025,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 10.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3094,7 +3094,7 @@
         "input_usd_per_m": 0.05,
         "output_usd_per_m": 0.48,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3163,7 +3163,7 @@
         "input_usd_per_m": 0.32,
         "output_usd_per_m": 1.28,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3174,11 +3174,11 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 87.88,
-        "human_preference": 79.6
+        "human_preference": 79.59
       },
       "category_errors": {
         "reasoning": 4.557,
-        "human_preference": 2.075
+        "human_preference": 2.073
       },
       "composite": 84.77,
       "composite_error": 2.95,
@@ -3238,7 +3238,7 @@
         "input_usd_per_m": 5.0,
         "output_usd_per_m": 25.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3314,7 +3314,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 10.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3386,7 +3386,7 @@
         "input_usd_per_m": 3.0,
         "output_usd_per_m": 15.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3455,7 +3455,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 10.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3524,7 +3524,7 @@
         "input_usd_per_m": 8.0,
         "output_usd_per_m": 40.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3594,7 +3594,7 @@
         "input_usd_per_m": 1.25,
         "output_usd_per_m": 4.25,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3663,7 +3663,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 6.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3730,7 +3730,7 @@
         "input_usd_per_m": 0.66,
         "output_usd_per_m": 1.98,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3800,7 +3800,7 @@
         "input_usd_per_m": 1.25,
         "output_usd_per_m": 4.25,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3812,15 +3812,15 @@
       "category_scores": {
         "instruction_following": 69.64,
         "math": 87.14,
-        "human_preference": 91.69
+        "human_preference": 91.77
       },
       "category_errors": {
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.984
+        "human_preference": 1.983
       },
-      "composite": 83.25,
-      "composite_error": 0.6,
+      "composite": 83.28,
+      "composite_error": 0.59,
       "uncertainty": {
         "measured_inputs": 1,
         "total_inputs": 3,
@@ -3876,7 +3876,7 @@
         "input_usd_per_m": 1.0,
         "output_usd_per_m": 5.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -3945,7 +3945,7 @@
         "input_usd_per_m": 0.2,
         "output_usd_per_m": 1.2,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4015,7 +4015,7 @@
         "input_usd_per_m": 0.1,
         "output_usd_per_m": 0.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4085,7 +4085,7 @@
         "input_usd_per_m": 0.2,
         "output_usd_per_m": 1.25,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4154,7 +4154,7 @@
         "input_usd_per_m": 2.0,
         "output_usd_per_m": 6.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4166,14 +4166,14 @@
       "category_scores": {
         "instruction_following": 71.53,
         "math": 90.82,
-        "human_preference": 76.6
+        "human_preference": 76.63
       },
       "category_errors": {
         "instruction_following": null,
         "math": null,
-        "human_preference": 2.085
+        "human_preference": 2.084
       },
-      "composite": 80.77,
+      "composite": 80.78,
       "composite_error": 0.63,
       "uncertainty": {
         "measured_inputs": 1,
@@ -4235,14 +4235,14 @@
       "category_scores": {
         "reasoning": 72.6,
         "math": 97.13,
-        "human_preference": 72.51
+        "human_preference": 72.43
       },
       "category_errors": {
         "reasoning": 5.361,
         "math": 0.823,
-        "human_preference": 2.163
+        "human_preference": 2.161
       },
-      "composite": 80.75,
+      "composite": 80.73,
       "composite_error": 2.31,
       "uncertainty": {
         "measured_inputs": 3,
@@ -4293,7 +4293,7 @@
         "input_usd_per_m": 0.45,
         "output_usd_per_m": 3.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4304,11 +4304,11 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 85.86,
-        "human_preference": 71.74
+        "human_preference": 71.72
       },
       "category_errors": {
         "reasoning": 4.867,
-        "human_preference": 1.448
+        "human_preference": 1.447
       },
       "composite": 80.56,
       "composite_error": 3.09,
@@ -4366,7 +4366,7 @@
         "input_usd_per_m": 0.0697,
         "output_usd_per_m": 1.4,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4435,7 +4435,7 @@
         "input_usd_per_m": 0.192,
         "output_usd_per_m": 15.9,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4499,10 +4499,10 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_m": 0.6,
-        "output_usd_per_m": 2.2,
+        "input_usd_per_m": 0.4,
+        "output_usd_per_m": 1.75,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4513,13 +4513,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 83.33,
-        "human_preference": 70.84
+        "human_preference": 70.87
       },
       "category_errors": {
         "reasoning": 4.655,
-        "human_preference": 2.889
+        "human_preference": 2.888
       },
-      "composite": 78.65,
+      "composite": 78.66,
       "composite_error": 3.1,
       "uncertainty": {
         "measured_inputs": 2,
@@ -4547,7 +4547,7 @@
       "vision": null,
       "rank": null,
       "tied_with": 0,
-      "blended_price_usd_per_m": 1.0,
+      "blended_price_usd_per_m": 0.7375,
       "price_per_composite_point": null,
       "pareto_frontier": null,
       "cohort_recalibration": null
@@ -4573,7 +4573,7 @@
         "input_usd_per_m": 1.5,
         "output_usd_per_m": 7.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4637,10 +4637,10 @@
         "text"
       ],
       "pricing": {
-        "input_usd_per_m": 0.8882,
+        "input_usd_per_m": 0.8812,
         "output_usd_per_m": 1.5082,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4652,14 +4652,14 @@
       "category_scores": {
         "instruction_following": 62.35,
         "math": 90.68,
-        "human_preference": 78.54
+        "human_preference": 78.58
       },
       "category_errors": {
         "instruction_following": null,
         "math": null,
         "human_preference": 1.862
       },
-      "composite": 78.54,
+      "composite": 78.55,
       "composite_error": 0.56,
       "uncertainty": {
         "measured_inputs": 1,
@@ -4686,82 +4686,7 @@
       "vision": null,
       "rank": null,
       "tied_with": 0,
-      "blended_price_usd_per_m": 1.0432,
-      "price_per_composite_point": null,
-      "pareto_frontier": null,
-      "cohort_recalibration": null
-    },
-    {
-      "id": "thinking-machines-inkling-small",
-      "display_name": "Inkling Small",
-      "provider_id": "thinking-machines",
-      "is_open_weights": true,
-      "license": "Open weights (unrestricted)",
-      "api_only": false,
-      "release_date": "2026-07-15",
-      "country": "United States of America",
-      "context_window": 524288,
-      "modalities": [
-        "text",
-        "vision",
-        "audio"
-      ],
-      "pricing": {
-        "input_usd_per_m": 0.45,
-        "output_usd_per_m": 1.2,
-        "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
-      },
-      "acquisition": {
-        "hf_repo": null,
-        "provider_page": null,
-        "api_docs": null,
-        "ollama_tag": null
-      },
-      "status": "verified",
-      "category_scores": {
-        "reasoning": 88.51,
-        "human_preference": 60.5
-      },
-      "category_errors": {
-        "reasoning": 3.744,
-        "human_preference": 2.165
-      },
-      "composite": 78.01,
-      "composite_error": 2.48,
-      "uncertainty": {
-        "measured_inputs": 2,
-        "total_inputs": 2,
-        "is_lower_bound": true
-      },
-      "coverage": {
-        "covered": 2,
-        "total": 5,
-        "missing": [
-          "coding",
-          "instruction_following",
-          "math"
-        ]
-      },
-      "evidence": {
-        "sources": 2,
-        "max_sources": 3,
-        "benchmarks": 2
-      },
-      "provisional": true,
-      "awaiting_human_votes": false,
-      "variant": "xhigh",
-      "human_preference_variant": "plain",
-      "vision": {
-        "rating": 1236.1,
-        "rank": 76,
-        "variant": "Inkling-Small",
-        "measured_at": "2026-11-25",
-        "source_url": "https://lmarena.ai/leaderboard"
-      },
-      "rank": null,
-      "tied_with": 0,
-      "blended_price_usd_per_m": 0.6375,
+      "blended_price_usd_per_m": 1.0379,
       "price_per_composite_point": null,
       "pareto_frontier": null,
       "cohort_recalibration": null
@@ -4783,7 +4708,7 @@
         "input_usd_per_m": 0.62,
         "output_usd_per_m": 2.42,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4834,6 +4759,81 @@
       "cohort_recalibration": null
     },
     {
+      "id": "thinking-machines-inkling-small",
+      "display_name": "Inkling Small",
+      "provider_id": "thinking-machines",
+      "is_open_weights": true,
+      "license": "Open weights (unrestricted)",
+      "api_only": false,
+      "release_date": "2026-07-15",
+      "country": "United States of America",
+      "context_window": 524288,
+      "modalities": [
+        "text",
+        "vision",
+        "audio"
+      ],
+      "pricing": {
+        "input_usd_per_m": 0.45,
+        "output_usd_per_m": 1.2,
+        "source_url": "https://openrouter.ai/models",
+        "measured_at": "2026-12-19"
+      },
+      "acquisition": {
+        "hf_repo": null,
+        "provider_page": null,
+        "api_docs": null,
+        "ollama_tag": null
+      },
+      "status": "verified",
+      "category_scores": {
+        "reasoning": 88.51,
+        "human_preference": 60.48
+      },
+      "category_errors": {
+        "reasoning": 3.744,
+        "human_preference": 2.163
+      },
+      "composite": 78.0,
+      "composite_error": 2.48,
+      "uncertainty": {
+        "measured_inputs": 2,
+        "total_inputs": 2,
+        "is_lower_bound": true
+      },
+      "coverage": {
+        "covered": 2,
+        "total": 5,
+        "missing": [
+          "coding",
+          "instruction_following",
+          "math"
+        ]
+      },
+      "evidence": {
+        "sources": 2,
+        "max_sources": 3,
+        "benchmarks": 2
+      },
+      "provisional": true,
+      "awaiting_human_votes": false,
+      "variant": "xhigh",
+      "human_preference_variant": "plain",
+      "vision": {
+        "rating": 1236.1,
+        "rank": 76,
+        "variant": "Inkling-Small",
+        "measured_at": "2026-11-25",
+        "source_url": "https://lmarena.ai/leaderboard"
+      },
+      "rank": null,
+      "tied_with": 0,
+      "blended_price_usd_per_m": 0.6375,
+      "price_per_composite_point": null,
+      "pareto_frontier": null,
+      "cohort_recalibration": null
+    },
+    {
       "id": "alibaba-qwen3.8-27b",
       "display_name": "Qwen3.8 27B",
       "provider_id": "alibaba",
@@ -4849,10 +4849,10 @@
         "video"
       ],
       "pricing": {
-        "input_usd_per_m": 0.04,
-        "output_usd_per_m": 1.35,
+        "input_usd_per_m": 0.06,
+        "output_usd_per_m": 1.96,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4864,7 +4864,7 @@
       "category_scores": {
         "instruction_following": 72.66,
         "math": 86.21,
-        "human_preference": 71.87
+        "human_preference": 71.86
       },
       "category_errors": {
         "instruction_following": null,
@@ -4904,7 +4904,7 @@
       },
       "rank": null,
       "tied_with": 0,
-      "blended_price_usd_per_m": 0.3675,
+      "blended_price_usd_per_m": 0.535,
       "price_per_composite_point": null,
       "pareto_frontier": null,
       "cohort_recalibration": null
@@ -4926,7 +4926,7 @@
         "input_usd_per_m": 0.06,
         "output_usd_per_m": 0.18,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -4995,7 +4995,7 @@
         "input_usd_per_m": 0.75,
         "output_usd_per_m": 4.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5064,7 +5064,7 @@
         "input_usd_per_m": 0.63,
         "output_usd_per_m": 3.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5135,7 +5135,7 @@
         "input_usd_per_m": 1.25,
         "output_usd_per_m": 4.25,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5203,7 +5203,7 @@
         "input_usd_per_m": 0.1,
         "output_usd_per_m": 0.4,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5272,7 +5272,7 @@
         "input_usd_per_m": 0.45,
         "output_usd_per_m": 3.2,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5342,7 +5342,7 @@
         "input_usd_per_m": 0.1,
         "output_usd_per_m": 0.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5478,13 +5478,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 82.51,
-        "human_preference": 63.08
+        "human_preference": 63.11
       },
       "category_errors": {
         "reasoning": 4.416,
-        "human_preference": 2.361
+        "human_preference": 2.36
       },
-      "composite": 75.22,
+      "composite": 75.23,
       "composite_error": 2.9,
       "uncertainty": {
         "measured_inputs": 2,
@@ -5544,7 +5544,7 @@
         "input_usd_per_m": 0.25,
         "output_usd_per_m": 1.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5555,13 +5555,13 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 81.82,
-        "human_preference": 61.47
+        "human_preference": 61.49
       },
       "category_errors": {
         "reasoning": 5.386,
-        "human_preference": 1.734
+        "human_preference": 1.733
       },
-      "composite": 74.19,
+      "composite": 74.2,
       "composite_error": 3.43,
       "uncertainty": {
         "measured_inputs": 2,
@@ -5683,7 +5683,7 @@
         "input_usd_per_m": 0.07,
         "output_usd_per_m": 0.35,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5751,7 +5751,7 @@
         "input_usd_per_m": 0.15,
         "output_usd_per_m": 0.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5763,14 +5763,14 @@
       "category_scores": {
         "coding": 69.8,
         "reasoning": 87.1,
-        "human_preference": 54.97
+        "human_preference": 54.58
       },
       "category_errors": {
         "coding": null,
         "reasoning": null,
-        "human_preference": 5.625
+        "human_preference": 5.619
       },
-      "composite": 73.03,
+      "composite": 72.94,
       "composite_error": 1.3,
       "uncertainty": {
         "measured_inputs": 1,
@@ -5833,14 +5833,14 @@
       "category_scores": {
         "reasoning": 89.8,
         "math": 39.0,
-        "human_preference": 89.58
+        "human_preference": 89.63
       },
       "category_errors": {
         "reasoning": 4.312,
         "math": 5.684,
-        "human_preference": 2.746
+        "human_preference": 2.745
       },
-      "composite": 72.81,
+      "composite": 72.82,
       "composite_error": 2.7,
       "uncertainty": {
         "measured_inputs": 3,
@@ -5897,7 +5897,7 @@
         "input_usd_per_m": 1.4,
         "output_usd_per_m": 4.4,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5964,7 +5964,7 @@
         "input_usd_per_m": 0.09,
         "output_usd_per_m": 0.18,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -5976,12 +5976,12 @@
       "category_scores": {
         "instruction_following": 63.14,
         "math": 79.65,
-        "human_preference": 69.0
+        "human_preference": 68.99
       },
       "category_errors": {
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.929
+        "human_preference": 1.928
       },
       "composite": 71.5,
       "composite_error": 0.58,
@@ -6034,7 +6034,7 @@
         "input_usd_per_m": 0.065,
         "output_usd_per_m": 0.75,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6045,11 +6045,11 @@
       "status": "verified",
       "category_scores": {
         "reasoning": 83.46,
-        "human_preference": 51.3
+        "human_preference": 51.31
       },
       "category_errors": {
         "reasoning": 4.271,
-        "human_preference": 2.016
+        "human_preference": 2.015
       },
       "composite": 71.4,
       "composite_error": 2.77,
@@ -6103,7 +6103,7 @@
         "input_usd_per_m": 3.0,
         "output_usd_per_m": 15.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6115,12 +6115,12 @@
       "category_scores": {
         "reasoning": 81.73,
         "math": 56.48,
-        "human_preference": 72.12
+        "human_preference": 72.13
       },
       "category_errors": {
         "reasoning": 5.41,
         "math": 2.113,
-        "human_preference": 1.366
+        "human_preference": 1.365
       },
       "composite": 70.91,
       "composite_error": 2.39,
@@ -6172,7 +6172,7 @@
         "input_usd_per_m": 0.7,
         "output_usd_per_m": 2.1,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6241,7 +6241,7 @@
         "input_usd_per_m": 1.425,
         "output_usd_per_m": 4.275,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6311,7 +6311,7 @@
         "input_usd_per_m": 0.435,
         "output_usd_per_m": 0.87,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6323,14 +6323,14 @@
       "category_scores": {
         "coding": 42.0,
         "reasoning": 79.6,
-        "human_preference": 97.77
+        "human_preference": 97.65
       },
       "category_errors": {
         "coding": null,
         "reasoning": null,
-        "human_preference": 4.523
+        "human_preference": 4.521
       },
-      "composite": 69.33,
+      "composite": 69.3,
       "composite_error": 1.04,
       "uncertainty": {
         "measured_inputs": 1,
@@ -6387,7 +6387,7 @@
         "input_usd_per_m": 1.25,
         "output_usd_per_m": 2.5,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6404,7 +6404,7 @@
       "category_errors": {
         "instruction_following": null,
         "math": null,
-        "human_preference": 1.736
+        "human_preference": 1.735
       },
       "composite": 68.27,
       "composite_error": 0.52,
@@ -6460,10 +6460,10 @@
         "video"
       ],
       "pricing": {
-        "input_usd_per_m": 0.06,
-        "output_usd_per_m": 0.36,
+        "input_usd_per_m": 0.02,
+        "output_usd_per_m": 0.15,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6508,7 +6508,7 @@
       "vision": null,
       "rank": null,
       "tied_with": 0,
-      "blended_price_usd_per_m": 0.135,
+      "blended_price_usd_per_m": 0.0525,
       "price_per_composite_point": null,
       "pareto_frontier": null,
       "cohort_recalibration": null
@@ -6532,7 +6532,7 @@
         "input_usd_per_m": 1.0,
         "output_usd_per_m": 5.0,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6544,7 +6544,7 @@
       "category_scores": {
         "reasoning": 71.21,
         "math": 51.13,
-        "human_preference": 52.12
+        "human_preference": 52.1
       },
       "category_errors": {
         "reasoning": 6.323,
@@ -6601,7 +6601,7 @@
         "input_usd_per_m": 0.0248,
         "output_usd_per_m": 0.099,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6613,14 +6613,14 @@
       "category_scores": {
         "coding": 46.4,
         "reasoning": 78.9,
-        "human_preference": 26.96
+        "human_preference": 28.27
       },
       "category_errors": {
         "coding": null,
         "reasoning": null,
-        "human_preference": 3.599
+        "human_preference": 3.576
       },
-      "composite": 54.41,
+      "composite": 54.72,
       "composite_error": 0.83,
       "uncertainty": {
         "measured_inputs": 1,
@@ -6682,14 +6682,14 @@
       "category_scores": {
         "reasoning": 82.32,
         "math": 6.21,
-        "human_preference": 52.61
+        "human_preference": 52.55
       },
       "category_errors": {
         "reasoning": 5.327,
         "math": 2.781,
         "human_preference": 1.749
       },
-      "composite": 49.52,
+      "composite": 49.51,
       "composite_error": 2.44,
       "uncertainty": {
         "measured_inputs": 3,
@@ -6738,7 +6738,7 @@
         "input_usd_per_m": 0.03,
         "output_usd_per_m": 0.13,
         "source_url": "https://openrouter.ai/models",
-        "measured_at": "2026-12-18"
+        "measured_at": "2026-12-19"
       },
       "acquisition": {
         "hf_repo": null,
@@ -6753,7 +6753,7 @@
       },
       "category_errors": {
         "reasoning": 4.873,
-        "human_preference": 3.059
+        "human_preference": 3.058
       },
       "composite": 38.0,
       "composite_error": 3.25,
@@ -6812,7 +6812,7 @@
       "status": "verified",
       "category_scores": {
         "math": 4.84,
-        "human_preference": 61.83
+        "human_preference": 61.82
       },
       "category_errors": {
         "math": 2.479,

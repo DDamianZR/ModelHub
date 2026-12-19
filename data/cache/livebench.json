@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18",
+  "fetched_at": "2026-12-19",
   "payload": {
     "category_rule": {
       "coding": {
@@ -735,6 +735,26 @@
           "source_url": "https://livebench.ai/",
           "value": 89.6,
           "variant": "gemini-4-neon"
+        }
+      ],
+      "gemini-helium": [
+        {
+          "benchmark_id": "livebench_coding",
+          "category": "coding",
+          "measured_at": "2026-12-16",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 73.8,
+          "variant": "gemini-helium"
+        },
+        {
+          "benchmark_id": "livebench_reasoning",
+          "category": "reasoning",
+          "measured_at": "2026-12-16",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://livebench.ai/",
+          "value": 90.2,
+          "variant": "gemini-helium"
         }
       ],
       "glm-5.2": [
