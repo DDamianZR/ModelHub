@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19",
+  "fetched_at": "2026-12-20",
   "payload": {
     "boards": {
       "agentic": {
@@ -227,6 +227,12 @@
               "stderr": 11.44,
               "value": 54.44,
               "variant": "grok-4.7_xhigh"
+            },
+            "hy4-fp8-modal": {
+              "measured_at": "2026-12-12",
+              "stderr": 10.44,
+              "value": 46.67,
+              "variant": "hy4-fp8-modal_high"
             },
             "kimi-k3.1-pro-together": {
               "measured_at": "2026-11-17",
@@ -3419,6 +3425,15 @@
         "display_name": "Muse Glimmer 1.5 (high)",
         "eci": 0.0,
         "id_key": "muse-glimmer-1.5-30b",
+        "organization": "Meta AI",
+        "release_date": "2026-12-18"
+      },
+      "muse-glimmer-1.5.30b-gguf": {
+        "accessibility": "Open weights (unrestricted)",
+        "country": "United States of America",
+        "display_name": "Muse Glimmer 1.5 INT4 (high)",
+        "eci": 0.0,
+        "id_key": "muse-glimmer-1.5-30b-gguf",
         "organization": "Meta AI",
         "release_date": "2026-12-18"
       },

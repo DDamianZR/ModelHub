@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T11:56:03+00:00",
+  "generated_at": "2026-12-20T12:05:06+00:00",
   "ok": true,
   "sources": {
     "epoch": {
       "state": "ok",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-20",
       "error": null,
       "consecutive_failures": 0
     },
     "livebench": {
       "state": "ok",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-20",
       "error": null,
       "consecutive_failures": 0,
       "category_rule": {
@@ -54,33 +54,33 @@
     },
     "lmarena": {
       "state": "ok",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-20",
       "error": null,
-      "served_by": "filter",
+      "served_by": "rows-latest",
       "consecutive_failures": 0
     },
     "openrouter": {
       "state": "ok",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-20",
       "error": null,
       "consecutive_failures": 0
     },
     "fx": {
       "state": "ok",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-20",
       "error": null,
       "consecutive_failures": 0
     },
     "llmfit": {
       "state": "ok",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-20",
       "error": null,
       "consecutive_failures": 0
     }
   },
   "snapshot_ages": {
     "epoch": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -89,7 +89,7 @@
     },
     "livebench": {
       "date": "2026-12-19",
-      "age_days": 0,
+      "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 30,
       "warn_days": 60,
@@ -106,7 +106,7 @@
     },
     "lmarena": {
       "date": "2026-12-18",
-      "age_days": 1,
+      "age_days": 2,
       "freshness": "fresh",
       "cadence_days": 4,
       "warn_days": 8,
@@ -114,7 +114,7 @@
       "category": "human_preference"
     },
     "openrouter": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -122,7 +122,7 @@
       "degraded_days": 4
     },
     "llmfit": {
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 7,
@@ -131,7 +131,7 @@
     },
     "fx": {
       "date": "2026-12-18",
-      "age_days": 1,
+      "age_days": 2,
       "freshness": "fresh",
       "cadence_days": 3,
       "warn_days": 6,
@@ -147,13 +147,13 @@
   "rejected_snapshots": [],
   "integrity": {
     "epoch": {
-      "normalised_sha256": "f6bf3a792344a3226afaa7921884778c77a3477bc758575f103b4787401497eb",
+      "normalised_sha256": "5c5bb48095ce761046b21b47197de2a297cade3c03a2458e5c4938d443cf7781",
       "requests": 1,
       "upstream": [
         {
           "url": "https://epoch.ai/data/benchmark_data.zip",
-          "sha256": "c210e5976e17685b8538c2193e6b7a27b6e529da17167d61360ef453c293eda4",
-          "bytes": 2442961
+          "sha256": "05aa70c7ff6e072cf15aff25e29cd1b261168e38fd99d72b6b52d6941a6c45c1",
+          "bytes": 2443650
         }
       ]
     },
@@ -163,18 +163,18 @@
       "upstream": []
     },
     "lmarena": {
-      "normalised_sha256": "2920bdca7425545e3a6518cbd4258e167451dbdecf1c692331c0739705d08f66",
-      "requests": 13,
+      "normalised_sha256": "331525d860ae85a6c867d6a750819a56e7f40afb6171b030bb7dcd798f9b0923",
+      "requests": 16,
       "upstream": []
     },
     "openrouter": {
-      "normalised_sha256": "fcd4df013399b5f849374d989a95c360335ef5b1f87881d253f03afab895348c",
+      "normalised_sha256": "ae885496d9a48f0d9373ff9f8c5671d6af11b4a92d69c01cb8641bacdf4d3ccd",
       "requests": 1,
       "upstream": [
         {
           "url": "https://openrouter.ai/api/v1/models",
-          "sha256": "ceea3e1b05da1ae4f55c8699650595b68786d3014bec39e71b6c7c747ece5793",
-          "bytes": 961652
+          "sha256": "ff2e7f73b2db7554b0f620ea1f29dd8db7608bcf1ac500233da14ece0deb20a0",
+          "bytes": 960256
         }
       ]
     },
