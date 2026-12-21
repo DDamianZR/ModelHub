@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20",
+    "generated_at": "2026-12-21",
     "in_composite": false
   },
   "boards": [
@@ -117,6 +117,13 @@
               "value": 60.0,
               "stderr": 11.819,
               "measured_at": "2026-10-29"
+            },
+            {
+              "model_id": "google-deepmind-gemini-4-hydrogen",
+              "variant": "gemini-4-hydrogen_xhigh",
+              "value": 58.89,
+              "stderr": 11.486,
+              "measured_at": "2026-12-14"
             },
             {
               "model_id": "openai-gpt-5.6-sol",

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20",
+  "fetched_at": "2026-12-21",
   "payload": {
     "boards": {
       "agentic": {
@@ -113,6 +113,12 @@
               "stderr": 11.714,
               "value": 58.89,
               "variant": "gemini-4-argon_high"
+            },
+            "gemini-4-hydrogen": {
+              "measured_at": "2026-12-14",
+              "stderr": 11.486,
+              "value": 58.89,
+              "variant": "gemini-4-hydrogen_xhigh"
             },
             "gemini-4-neon": {
               "measured_at": "2026-11-19",
@@ -923,6 +929,18 @@
               "stderr": 1.444,
               "value": 29.6,
               "variant": "muse-ember-1.1_max"
+            },
+            "muse-glimmer-1.5.30b": {
+              "measured_at": "2026-12-19",
+              "stderr": 1.046,
+              "value": 12.5,
+              "variant": "Muse-Glimmer-1.5-30B_xhigh"
+            },
+            "muse-glimmer-1.5.30b-gguf": {
+              "measured_at": "2026-12-19",
+              "stderr": 1.021,
+              "value": 11.8,
+              "variant": "Muse-Glimmer-1.5-30B-GGUF_xhigh"
             },
             "muse-spark-1.1": {
               "measured_at": "2026-08-31",
@@ -2158,6 +2176,24 @@
         "id_key": "gemini-4-neon",
         "organization": "Google DeepMind",
         "release_date": "2026-11-18"
+      },
+      "gemini-helium": {
+        "accessibility": "",
+        "country": "United States of America",
+        "display_name": "Gemini Helium (high)",
+        "eci": 0.0,
+        "id_key": "gemini-helium",
+        "organization": "Google DeepMind",
+        "release_date": "2026-12-18"
+      },
+      "gemini-helium-minimal": {
+        "accessibility": "",
+        "country": "United States of America",
+        "display_name": "Gemini Helium (minimal)",
+        "eci": 0.0,
+        "id_key": "gemini-helium-minimal",
+        "organization": "Google DeepMind",
+        "release_date": "2026-12-18"
       },
       "gemini-robotics-er-1.5": {
         "accessibility": "",
@@ -7035,6 +7071,30 @@
           "stderr": 1.61,
           "value": 92.3,
           "variant": "muse-ember-1.1_max"
+        }
+      ],
+      "muse-glimmer-1.5.30b": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-19",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 1.83,
+          "value": 90.28,
+          "variant": "Muse-Glimmer-1.5-30B_xhigh"
+        }
+      ],
+      "muse-glimmer-1.5.30b-gguf": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-19",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 1.925,
+          "value": 89.02,
+          "variant": "Muse-Glimmer-1.5-30B-GGUF_xhigh"
         }
       ],
       "muse-spark": [
