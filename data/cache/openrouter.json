@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21",
+  "fetched_at": "2026-12-22",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -142,8 +142,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.5,
-        "price_output_usd_per_m": 1.5,
+        "price_input_usd_per_m": 0.439,
+        "price_output_usd_per_m": 1.327,
         "slug": "amazon/ergo-1.0:batch"
       },
       "amazon/ergo-1.0:tee": {
@@ -761,6 +761,26 @@
         "price_output_usd_per_m": 10.0,
         "slug": "anthropic/claude-opus-5.5:batch"
       },
+      "anthropic/claude-opus-5.6": {
+        "context_length": 1000000,
+        "created": 1797877359,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "claude-opus-5.6",
+        "name": "Anthropic: Claude Opus 5.6",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 4.0,
+        "price_output_usd_per_m": 20.0,
+        "slug": "anthropic/claude-opus-5.6"
+      },
       "anthropic/claude-opus-5:batch": {
         "context_length": 1000000,
         "created": 1784912544,
@@ -900,6 +920,26 @@
         "price_input_usd_per_m": 1.0,
         "price_output_usd_per_m": 5.0,
         "slug": "anthropic/claude-sonnet-5.5:batch"
+      },
+      "anthropic/claude-sonnet-5.6": {
+        "context_length": 1000000,
+        "created": 1797877358,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "claude-sonnet-5.6",
+        "name": "Anthropic: Claude Sonnet 5.6",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 2.0,
+        "price_output_usd_per_m": 10.0,
+        "slug": "anthropic/claude-sonnet-5.6"
       },
       "anthropic/claude-sonnet-5:batch": {
         "context_length": 1000000,
@@ -1050,8 +1090,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2,
-        "price_output_usd_per_m": 0.9,
+        "price_input_usd_per_m": 0.1,
+        "price_output_usd_per_m": 0.45,
         "slug": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
       },
       "cohere/command-a": {
@@ -1472,7 +1512,7 @@
           "text"
         ],
         "price_input_usd_per_m": 0.034,
-        "price_output_usd_per_m": 0.6,
+        "price_output_usd_per_m": 0.46,
         "slug": "deepseek/deepseek-v4.1-flash-1214"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -1491,7 +1531,7 @@
           "text"
         ],
         "price_input_usd_per_m": 0.045,
-        "price_output_usd_per_m": 0.196,
+        "price_output_usd_per_m": 0.194,
         "slug": "deepseek/deepseek-v4.1-flash-1214:batch"
       },
       "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -2543,8 +2583,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.05,
-        "price_output_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.04,
+        "price_output_usd_per_m": 0.05,
         "slug": "google/gemma-3-4b-it"
       },
       "google/gemma-4-26b-a4b-it": {
@@ -3973,6 +4013,26 @@
         "price_input_usd_per_m": 0.372,
         "price_output_usd_per_m": 5.583,
         "slug": "moonshotai/kimi-k3.1-pro:batch"
+      },
+      "moonshotai/kimi-k3.1-pro:tee": {
+        "context_length": 1048576,
+        "created": 1792778188,
+        "free_tier": false,
+        "hugging_face_id": "moonshotai/Kimi-K3.1-Pro",
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "key": "kimi-k3.1-pro",
+        "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+        "open_weights": true,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 4.0,
+        "price_output_usd_per_m": 20.0,
+        "slug": "moonshotai/kimi-k3.1-pro:tee"
       },
       "moonshotai/kimi-k3:batch": {
         "context_length": 1048576,
@@ -5866,6 +5926,24 @@
         "price_output_usd_per_m": 20.0,
         "slug": "openai/gpt-6.2-astra:batch"
       },
+      "openai/gpt-6.2-cyber": {
+        "context_length": 1050000,
+        "created": 1797888342,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "text"
+        ],
+        "key": "gpt-6.2-cyber",
+        "name": "OpenAI: GPT-6.2 Cyber",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 40.0,
+        "price_output_usd_per_m": 200.0,
+        "slug": "openai/gpt-6.2-cyber"
+      },
       "openai/gpt-6.2-sol": {
         "context_length": 1050000,
         "created": 1794938371,
@@ -6062,8 +6140,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.037,
-        "price_output_usd_per_m": 0.17,
+        "price_input_usd_per_m": 0.09,
+        "price_output_usd_per_m": 0.36,
         "slug": "openai/gpt-oss-120b"
       },
       "openai/gpt-oss-120b:batch": {
@@ -6298,6 +6376,25 @@
         "price_input_usd_per_m": 0.07,
         "price_output_usd_per_m": 0.5,
         "slug": "particle-ai/particle-1"
+      },
+      "particle-ai/particle-1:free": {
+        "context_length": 1048576,
+        "created": 1793207893,
+        "free_tier": true,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "image",
+          "text"
+        ],
+        "key": "particle-1",
+        "name": "Particle AI: Particle-1 (free)",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.0,
+        "price_output_usd_per_m": 0.0,
+        "slug": "particle-ai/particle-1:free"
       },
       "perceptron/perceptron-mk1": {
         "context_length": 32768,
@@ -7054,8 +7151,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.117,
-        "price_output_usd_per_m": 0.878,
+        "price_input_usd_per_m": 0.12,
+        "price_output_usd_per_m": 0.9,
         "slug": "qwen/qwen3.6-35b-a3b"
       },
       "qwen/qwen3.6-flash": {
@@ -7792,6 +7889,26 @@
         "price_input_usd_per_m": 1.0,
         "price_output_usd_per_m": 2.7,
         "slug": "stepfun/step-5"
+      },
+      "subquadratic/subq-savant-1.5": {
+        "context_length": 4194304,
+        "created": 1797869677,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "subq-savant-1.5",
+        "name": "Subquadratic: SubQ Savant 1.5",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.05,
+        "price_output_usd_per_m": 0.25,
+        "slug": "subquadratic/subq-savant-1.5"
       },
       "tencent/hy-mt2-1.8b": {
         "context_length": 8192,
@@ -8649,8 +8766,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.042,
-        "price_output_usd_per_m": 0.184,
+        "price_input_usd_per_m": 0.11,
+        "price_output_usd_per_m": 0.6,
         "slug": "z-ai/glm-5.3-flash"
       },
       "z-ai/glm-5.3-flash:batch": {
@@ -8941,7 +9058,7 @@
           "text"
         ],
         "price_input_usd_per_m": 0.034,
-        "price_output_usd_per_m": 0.6,
+        "price_output_usd_per_m": 0.46,
         "slug": "~deepseek/deepseek-flash-latest"
       },
       "~deepseek/deepseek-flash-latest:tee": {
@@ -9169,6 +9286,26 @@
         "price_output_usd_per_m": 8.991,
         "slug": "~moonshotai/kimi-pro-latest"
       },
+      "~moonshotai/kimi-pro-latest:tee": {
+        "context_length": 1048576,
+        "created": 1796047803,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "key": "kimi-pro",
+        "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 4.0,
+        "price_output_usd_per_m": 20.0,
+        "slug": "~moonshotai/kimi-pro-latest:tee"
+      },
       "~openai/gpt-astra-latest": {
         "context_length": 1050000,
         "created": 1789130932,
@@ -9343,8 +9480,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.042,
-        "price_output_usd_per_m": 0.184,
+        "price_input_usd_per_m": 0.11,
+        "price_output_usd_per_m": 0.6,
         "slug": "~z-ai/glm-flash-latest"
       },
       "~z-ai/glm-flash-latest:tee": {
