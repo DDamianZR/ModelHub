@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22",
+  "fetched_at": "2026-12-23",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -142,8 +142,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.439,
-        "price_output_usd_per_m": 1.327,
+        "price_input_usd_per_m": 0.448,
+        "price_output_usd_per_m": 1.357,
         "slug": "amazon/ergo-1.0:batch"
       },
       "amazon/ergo-1.0:tee": {
@@ -781,6 +781,26 @@
         "price_output_usd_per_m": 20.0,
         "slug": "anthropic/claude-opus-5.6"
       },
+      "anthropic/claude-opus-5.6:batch": {
+        "context_length": 1000000,
+        "created": 1797877359,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "claude-opus-5.6",
+        "name": "Anthropic: Claude Opus 5.6 (batch)",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 2.0,
+        "price_output_usd_per_m": 10.0,
+        "slug": "anthropic/claude-opus-5.6:batch"
+      },
       "anthropic/claude-opus-5:batch": {
         "context_length": 1000000,
         "created": 1784912544,
@@ -940,6 +960,26 @@
         "price_input_usd_per_m": 2.0,
         "price_output_usd_per_m": 10.0,
         "slug": "anthropic/claude-sonnet-5.6"
+      },
+      "anthropic/claude-sonnet-5.6:batch": {
+        "context_length": 1000000,
+        "created": 1797877358,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "file",
+          "image",
+          "text"
+        ],
+        "key": "claude-sonnet-5.6",
+        "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 1.0,
+        "price_output_usd_per_m": 5.0,
+        "slug": "anthropic/claude-sonnet-5.6:batch"
       },
       "anthropic/claude-sonnet-5:batch": {
         "context_length": 1000000,
@@ -1511,8 +1551,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.034,
-        "price_output_usd_per_m": 0.46,
+        "price_input_usd_per_m": 0.15,
+        "price_output_usd_per_m": 0.6,
         "slug": "deepseek/deepseek-v4.1-flash-1214"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -1530,8 +1570,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.045,
-        "price_output_usd_per_m": 0.194,
+        "price_input_usd_per_m": 0.024,
+        "price_output_usd_per_m": 0.093,
         "slug": "deepseek/deepseek-v4.1-flash-1214:batch"
       },
       "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -2470,6 +2510,26 @@
         "price_output_usd_per_m": 7.5,
         "slug": "google/gemini-nano-banana-3"
       },
+      "google/gemini-nano-banana-3:batch": {
+        "context_length": 131072,
+        "created": 1796749366,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "image",
+          "text"
+        ],
+        "key": "gemini-nano-banana-3",
+        "name": "Google: Nano Banana 3 (batch)",
+        "open_weights": false,
+        "output_modalities": [
+          "image",
+          "text"
+        ],
+        "price_input_usd_per_m": 0.75,
+        "price_output_usd_per_m": 3.75,
+        "slug": "google/gemini-nano-banana-3:batch"
+      },
       "google/gemini-omni-1.1-flash": {
         "context_length": 131072,
         "created": 1793825668,
@@ -2583,8 +2643,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.04,
-        "price_output_usd_per_m": 0.05,
+        "price_input_usd_per_m": 0.05,
+        "price_output_usd_per_m": 0.1,
         "slug": "google/gemma-3-4b-it"
       },
       "google/gemma-4-26b-a4b-it": {
@@ -2802,24 +2862,6 @@
         "price_input_usd_per_m": 0.06,
         "price_output_usd_per_m": 0.15,
         "slug": "ibm-granite/granite-4.2-8b"
-      },
-      "inclusionai/ling-3.0-flash": {
-        "context_length": 262144,
-        "created": 1784818580,
-        "free_tier": false,
-        "hugging_face_id": "inclusionAI/Ling-3.0-flash",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "ling-3.0-flash",
-        "name": "inclusionAI: Ling 3.0 Flash",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.021,
-        "price_output_usd_per_m": 0.063,
-        "slug": "inclusionai/ling-3.0-flash"
       },
       "inclusionai/ling-3.1-flash": {
         "context_length": 1048576,
@@ -3990,8 +4032,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2298,
-        "price_output_usd_per_m": 8.991,
+        "price_input_usd_per_m": 0.3,
+        "price_output_usd_per_m": 8.0,
         "slug": "moonshotai/kimi-k3.1-pro"
       },
       "moonshotai/kimi-k3.1-pro:batch": {
@@ -4164,42 +4206,6 @@
         "price_input_usd_per_m": 0.6,
         "price_output_usd_per_m": 2.4,
         "slug": "nex-agi/nex-ic"
-      },
-      "nousresearch/hermes-4-405b": {
-        "context_length": 131072,
-        "created": 1756235463,
-        "free_tier": false,
-        "hugging_face_id": "NousResearch/Hermes-4-405B",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "hermes-4.405b",
-        "name": "Nous: Hermes 4 405B",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 1.0,
-        "price_output_usd_per_m": 3.0,
-        "slug": "nousresearch/hermes-4-405b"
-      },
-      "nvidia/nemotron-3-nano-30b-a3b": {
-        "context_length": 262144,
-        "created": 1765731275,
-        "free_tier": false,
-        "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-        "input_modalities": [
-          "text"
-        ],
-        "key": "nemotron-3-nano-30b-a3b",
-        "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-        "open_weights": true,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.06,
-        "price_output_usd_per_m": 0.24,
-        "slug": "nvidia/nemotron-3-nano-30b-a3b"
       },
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
         "context_length": 256000,
@@ -5302,8 +5308,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 5.0,
-        "price_output_usd_per_m": 30.0,
+        "price_input_usd_per_m": 5.5,
+        "price_output_usd_per_m": 33.0,
         "slug": "openai/gpt-5.6-sol"
       },
       "openai/gpt-5.6-sol-pro": {
@@ -6854,7 +6860,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.09,
         "price_output_usd_per_m": 1.1,
         "slug": "qwen/qwen3-next-80b-a3b-instruct"
       },
@@ -6991,8 +6997,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.065,
-        "price_output_usd_per_m": 0.75,
+        "price_input_usd_per_m": 0.15,
+        "price_output_usd_per_m": 1.0,
         "slug": "qwen/qwen3.5-35b-a3b"
       },
       "qwen/qwen3.5-397b-a17b": {
@@ -7814,24 +7820,6 @@
         "price_output_usd_per_m": 0.0,
         "slug": "scaledown/summarize"
       },
-      "scaledown/toolcall-fast:free": {
-        "context_length": 100000,
-        "created": 1797356898,
-        "free_tier": true,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "text"
-        ],
-        "key": "toolcall-fast",
-        "name": "ScaleDown: Toolcall Fast (free)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.0,
-        "price_output_usd_per_m": 0.0,
-        "slug": "scaledown/toolcall-fast:free"
-      },
       "scaledown/toolcall:free": {
         "context_length": 1000000,
         "created": 1796133865,
@@ -8091,8 +8079,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0248,
-        "price_output_usd_per_m": 0.099,
+        "price_input_usd_per_m": 0.06,
+        "price_output_usd_per_m": 0.24,
         "slug": "thinkingmachines/inkling-2-mini"
       },
       "thinkingmachines/inkling-2-mini:tee": {
@@ -8766,8 +8754,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.11,
-        "price_output_usd_per_m": 0.6,
+        "price_input_usd_per_m": 0.075,
+        "price_output_usd_per_m": 0.25,
         "slug": "z-ai/glm-5.3-flash"
       },
       "z-ai/glm-5.3-flash:batch": {
@@ -9057,8 +9045,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.034,
-        "price_output_usd_per_m": 0.46,
+        "price_input_usd_per_m": 0.15,
+        "price_output_usd_per_m": 0.6,
         "slug": "~deepseek/deepseek-flash-latest"
       },
       "~deepseek/deepseek-flash-latest:tee": {
@@ -9282,8 +9270,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2298,
-        "price_output_usd_per_m": 8.991,
+        "price_input_usd_per_m": 0.3,
+        "price_output_usd_per_m": 8.0,
         "slug": "~moonshotai/kimi-pro-latest"
       },
       "~moonshotai/kimi-pro-latest:tee": {
@@ -9480,8 +9468,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.11,
-        "price_output_usd_per_m": 0.6,
+        "price_input_usd_per_m": 0.075,
+        "price_output_usd_per_m": 0.25,
         "slug": "~z-ai/glm-flash-latest"
       },
       "~z-ai/glm-flash-latest:tee": {
