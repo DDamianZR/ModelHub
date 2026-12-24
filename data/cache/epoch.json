@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23",
+  "fetched_at": "2026-12-24",
   "payload": {
     "boards": {
       "agentic": {
@@ -3391,6 +3391,15 @@
         "id_key": "minimax-m3",
         "organization": "MiniMax",
         "release_date": "2026-06-01"
+      },
+      "ministral-3b-2512": {
+        "accessibility": "Open weights (unrestricted)",
+        "country": "France",
+        "display_name": "Ministral 3 3B",
+        "eci": 0.0,
+        "id_key": "ministral-3b-2512",
+        "organization": "Mistral AI",
+        "release_date": "2025-12-02"
       },
       "mistral-5.0-flash": {
         "accessibility": "Open weights (restricted use)",

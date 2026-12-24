@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T13:40:27+00:00",
+  "generated_at": "2026-12-24T13:52:22+00:00",
   "ok": true,
   "sources": {
     "epoch": {
       "state": "ok",
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "error": null,
       "consecutive_failures": 0
     },
     "livebench": {
       "state": "ok",
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "error": null,
       "consecutive_failures": 0,
       "category_rule": {
@@ -54,33 +54,33 @@
     },
     "lmarena": {
       "state": "ok",
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "error": null,
       "served_by": "filter",
       "consecutive_failures": 0
     },
     "openrouter": {
       "state": "ok",
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "error": null,
       "consecutive_failures": 0
     },
     "fx": {
       "state": "ok",
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "error": null,
       "consecutive_failures": 0
     },
     "llmfit": {
       "state": "ok",
-      "last_success": "2026-12-23",
+      "last_success": "2026-12-24",
       "error": null,
       "consecutive_failures": 0
     }
   },
   "snapshot_ages": {
     "epoch": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -89,7 +89,7 @@
     },
     "livebench": {
       "date": "2026-12-23",
-      "age_days": 0,
+      "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 30,
       "warn_days": 60,
@@ -105,8 +105,8 @@
       }
     },
     "lmarena": {
-      "date": "2026-12-20",
-      "age_days": 3,
+      "date": "2026-12-23",
+      "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 4,
       "warn_days": 8,
@@ -114,7 +114,7 @@
       "category": "human_preference"
     },
     "openrouter": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -122,7 +122,7 @@
       "degraded_days": 4
     },
     "llmfit": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 7,
@@ -130,7 +130,7 @@
       "degraded_days": 28
     },
     "fx": {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 3,
@@ -147,13 +147,13 @@
   "rejected_snapshots": [],
   "integrity": {
     "epoch": {
-      "normalised_sha256": "b0e197f27799d9b3d7885fdebc2e6a9c1d6a5ba8d211adc41c7b361cfeb66d20",
+      "normalised_sha256": "53900b978ceee216940aef044a1ed3264799511a60d690b0a1ba63331362cd38",
       "requests": 1,
       "upstream": [
         {
           "url": "https://epoch.ai/data/benchmark_data.zip",
-          "sha256": "fced0bed4569a31563e65c969289e3f06c36fa2192312773d8be6f045b63164f",
-          "bytes": 2537835
+          "sha256": "e8da5fb0ba08fd0f2a26b5ef393725a2fb7faa575c4fc2a1fa8bf89310a372f5",
+          "bytes": 2537173
         }
       ]
     },
@@ -163,40 +163,40 @@
       "upstream": []
     },
     "lmarena": {
-      "normalised_sha256": "20e6c6acc9cd2d065f7d3d5daceec9a5c72cf2ea19580c2a2cb4081c046b142c",
-      "requests": 17,
+      "normalised_sha256": "9c761737271aee7c562f8440fb2903f6f68bb6023471a34ad9838144be07bdc8",
+      "requests": 12,
       "upstream": []
     },
     "openrouter": {
-      "normalised_sha256": "d384f7cce62a87cab01b225bd0791672bb69457b4901b22e3ffb368a9beae8ee",
+      "normalised_sha256": "a975db7d4b7359358eb4d1d76359288410bbff7c71439711dfef62c88feb8b05",
       "requests": 1,
       "upstream": [
         {
           "url": "https://openrouter.ai/api/v1/models",
-          "sha256": "8e30354fe5820db85d94043df7de2afce6d7db7cc255ddd96d5785f681d37af9",
-          "bytes": 985047
+          "sha256": "a0c9ff6798eac78a27339e8539b21452857274e572746bf042b75eeb118fb1fa",
+          "bytes": 984891
         }
       ]
     },
     "fx": {
-      "normalised_sha256": "8a65cbbf73d53394c63b1c911f821f4616e4abb83e7492d704685a8796e3762f",
+      "normalised_sha256": "4a259b96667bcc82ada18c7085b5890fb7c839f8ed2149933ab04d32106fb7f9",
       "requests": 1,
       "upstream": [
         {
           "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=MXN",
-          "sha256": "84381c890b9bd24f92f0f508354f1962ab5de2879332edb4ae561e2d6faba125",
+          "sha256": "c689381179497a25d8f8911513a3b5792baef068882c9bb044766447bf297b7a",
           "bytes": 70
         }
       ]
     },
     "llmfit": {
-      "normalised_sha256": "11c90180c49b485b0dc9e2f2969a79b02ac357c186021a4b1c118661f5deae02",
+      "normalised_sha256": "c71b5427ea9df6db683cfb0a3a105e43c407a857d0764cadcc3e6698a10850dd",
       "requests": 1,
       "upstream": [
         {
           "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/llmfit-core/data/hf_models.json",
-          "sha256": "ffbd6c95f5872e8f1ed848382a875af557f6ccd0b25be77fc2ae4e3ba3bf32d6",
-          "bytes": 21324576
+          "sha256": "b2dc8e588a9ee4b291ca3e2af0b33abe1413cc4aece389fb2d71e2d0918e4d5b",
+          "bytes": 22596406
         }
       ]
     }
