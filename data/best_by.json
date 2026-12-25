@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "in_composite": false,
     "price_blend": {
       "input": 3,
@@ -17,7 +17,7 @@
       "order": "max",
       "filter": {},
       "candidates": 25,
-      "value": 90.01,
+      "value": 90.02,
       "winners": [
         "google-deepmind-gemini-3.1-pro"
       ],
@@ -91,7 +91,7 @@
       "order": "max",
       "filter": {},
       "candidates": 24,
-      "value": 93.69,
+      "value": 93.63,
       "winners": [
         "anthropic-claude-opus-4-7",
         "google-deepmind-gemini-3.1-pro",
@@ -120,7 +120,7 @@
         "is_open_weights": true
       },
       "candidates": 6,
-      "value": 81.87,
+      "value": 81.88,
       "winners": [
         "thinking-machines-inkling"
       ],
@@ -134,7 +134,7 @@
         "max_blended_price": 1.0
       },
       "candidates": 5,
-      "value": 75.38,
+      "value": 75.35,
       "winners": [
         "minimax-minimax-m3",
         "google-deepmind-gemini-3.5-flash-lite"
