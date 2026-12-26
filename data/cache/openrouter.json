@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25",
+  "fetched_at": "2026-12-26",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -1475,8 +1475,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.13,
-        "price_output_usd_per_m": 0.59,
+        "price_input_usd_per_m": 0.05,
+        "price_output_usd_per_m": 0.24,
         "slug": "deepseek/deepseek-v4.1-flash"
       },
       "deepseek/deepseek-v4.1-flash-1017": {
@@ -1494,8 +1494,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.098,
-        "price_output_usd_per_m": 0.294,
+        "price_input_usd_per_m": 0.045,
+        "price_output_usd_per_m": 0.25,
         "slug": "deepseek/deepseek-v4.1-flash-1017"
       },
       "deepseek/deepseek-v4.1-flash-1017:batch": {
@@ -1551,8 +1551,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.013,
-        "price_output_usd_per_m": 0.21,
+        "price_input_usd_per_m": 0.02,
+        "price_output_usd_per_m": 0.1,
         "slug": "deepseek/deepseek-v4.1-flash-1214"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -1570,8 +1570,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.027,
-        "price_output_usd_per_m": 0.159,
+        "price_input_usd_per_m": 0.026,
+        "price_output_usd_per_m": 0.151,
         "slug": "deepseek/deepseek-v4.1-flash-1214:batch"
       },
       "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -2663,8 +2663,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.075,
-        "price_output_usd_per_m": 0.225,
+        "price_input_usd_per_m": 0.0562,
+        "price_output_usd_per_m": 0.1688,
         "slug": "google/gemma-4-26b-a4b-it"
       },
       "google/gemma-4-26b-a4b-it:free": {
@@ -2724,7 +2724,7 @@
           "text"
         ],
         "price_input_usd_per_m": 0.069,
-        "price_output_usd_per_m": 0.115,
+        "price_output_usd_per_m": 0.116,
         "slug": "google/gemma-4-31b-it"
       },
       "google/gemma-4-31b-it:free": {
@@ -4075,6 +4075,26 @@
         "price_input_usd_per_m": 4.0,
         "price_output_usd_per_m": 20.0,
         "slug": "moonshotai/kimi-k3.1-pro:tee"
+      },
+      "moonshotai/kimi-k3.2-flash": {
+        "context_length": 1048576,
+        "created": 1798207066,
+        "free_tier": false,
+        "hugging_face_id": null,
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "key": "kimi-k3.2-flash",
+        "name": "MoonshotAI: Kimi K3.2 Flash",
+        "open_weights": false,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.3,
+        "price_output_usd_per_m": 1.2,
+        "slug": "moonshotai/kimi-k3.2-flash"
       },
       "moonshotai/kimi-k3:batch": {
         "context_length": 1048576,
@@ -6752,7 +6772,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.09,
         "price_output_usd_per_m": 0.3,
         "slug": "qwen/qwen3-30b-a3b-instruct-2507"
       },
@@ -7017,8 +7037,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.45,
-        "price_output_usd_per_m": 3.0,
+        "price_input_usd_per_m": 0.5,
+        "price_output_usd_per_m": 3.6,
         "slug": "qwen/qwen3.5-397b-a17b"
       },
       "qwen/qwen3.5-9b": {
@@ -8026,6 +8046,25 @@
         "price_input_usd_per_m": 0.035,
         "price_output_usd_per_m": 0.1405,
         "slug": "tencent/hy4.1-flash"
+      },
+      "tencent/hy4.1-flash:tee": {
+        "context_length": 1048576,
+        "created": 1798084902,
+        "free_tier": false,
+        "hugging_face_id": "tencent/Hy4.1-flash",
+        "input_modalities": [
+          "image",
+          "text"
+        ],
+        "key": "hy4.1-flash",
+        "name": "Tencent: Hy4.1 flash (TEE)",
+        "open_weights": true,
+        "output_modalities": [
+          "text"
+        ],
+        "price_input_usd_per_m": 0.15,
+        "price_output_usd_per_m": 0.6,
+        "slug": "tencent/hy4.1-flash:tee"
       },
       "thedrummer/cydonia-24b-v4.1": {
         "context_length": 131072,
@@ -9062,8 +9101,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.013,
-        "price_output_usd_per_m": 0.21,
+        "price_input_usd_per_m": 0.02,
+        "price_output_usd_per_m": 0.1,
         "slug": "~deepseek/deepseek-flash-latest"
       },
       "~deepseek/deepseek-flash-latest:tee": {
