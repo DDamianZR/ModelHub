@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-27",
+    "generated_at": "2026-12-28",
     "in_composite": false,
     "price_blend": {
       "input": 3,
@@ -8,7 +8,7 @@
     },
     "ranked_only": true,
     "pareto_members": 6,
-    "pareto_evaluated": 23
+    "pareto_evaluated": 22
   },
   "boards": [
     {
@@ -148,7 +148,7 @@
       "filter": {
         "min_coverage": 4
       },
-      "candidates": 23,
+      "candidates": 22,
       "value": 0.1187,
       "winners": [
         "z-ai-zhipu-ai-glm-5.3-flash"

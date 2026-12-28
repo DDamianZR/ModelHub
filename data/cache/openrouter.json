@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27",
+  "fetched_at": "2026-12-28",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -142,8 +142,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.485,
-        "price_output_usd_per_m": 1.466,
+        "price_input_usd_per_m": 0.5,
+        "price_output_usd_per_m": 1.337,
         "slug": "amazon/ergo-1.0:batch"
       },
       "amazon/ergo-1.0:tee": {
@@ -520,26 +520,6 @@
         "price_input_usd_per_m": 15.0,
         "price_output_usd_per_m": 75.0,
         "slug": "anthropic/claude-opus-4.1"
-      },
-      "anthropic/claude-opus-4.1:batch": {
-        "context_length": 200000,
-        "created": 1754411591,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "claude-opus-4.1",
-        "name": "Anthropic: Claude Opus 4.1 (batch)",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 7.5,
-        "price_output_usd_per_m": 37.5,
-        "slug": "anthropic/claude-opus-4.1:batch"
       },
       "anthropic/claude-opus-4.5": {
         "context_length": 200000,
@@ -1130,8 +1110,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.1,
-        "price_output_usd_per_m": 0.45,
+        "price_input_usd_per_m": 0.2,
+        "price_output_usd_per_m": 0.9,
         "slug": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
       },
       "cohere/command-a": {
@@ -1588,8 +1568,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.02,
-        "price_output_usd_per_m": 0.115,
+        "price_input_usd_per_m": 0.023,
+        "price_output_usd_per_m": 0.135,
         "slug": "deepseek/deepseek-v4.1-flash-1214:batch"
       },
       "deepseek/deepseek-v4.1-flash-1214:tee": {
@@ -1711,27 +1691,6 @@
         "price_output_usd_per_m": 0.4,
         "slug": "google/gemini-2.5-flash-lite"
       },
-      "google/gemini-2.5-pro-preview": {
-        "context_length": 1048576,
-        "created": 1749137257,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "audio",
-          "file",
-          "image",
-          "text"
-        ],
-        "key": "gemini-2.5-pro",
-        "name": "Google: Gemini 2.5 Pro Preview 06-05",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 1.25,
-        "price_output_usd_per_m": 10.0,
-        "slug": "google/gemini-2.5-pro-preview"
-      },
       "google/gemini-3-flash-preview": {
         "context_length": 1048576,
         "created": 1765987078,
@@ -1796,26 +1755,6 @@
         "price_output_usd_per_m": 12.0,
         "slug": "google/gemini-3-pro-image"
       },
-      "google/gemini-3-pro-image-preview": {
-        "context_length": 65536,
-        "created": 1763653797,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "key": "gemini-3-pro-image",
-        "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-        "open_weights": false,
-        "output_modalities": [
-          "image",
-          "text"
-        ],
-        "price_input_usd_per_m": 2.0,
-        "price_output_usd_per_m": 12.0,
-        "slug": "google/gemini-3-pro-image-preview"
-      },
       "google/gemini-3.1-flash-image": {
         "context_length": 131072,
         "created": 1781754065,
@@ -1835,26 +1774,6 @@
         "price_input_usd_per_m": 0.5,
         "price_output_usd_per_m": 3.0,
         "slug": "google/gemini-3.1-flash-image"
-      },
-      "google/gemini-3.1-flash-image-preview": {
-        "context_length": 65536,
-        "created": 1772119558,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "image",
-          "text"
-        ],
-        "key": "gemini-3.1-flash-image",
-        "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-        "open_weights": false,
-        "output_modalities": [
-          "image",
-          "text"
-        ],
-        "price_input_usd_per_m": 0.5,
-        "price_output_usd_per_m": 3.0,
-        "slug": "google/gemini-3.1-flash-image-preview"
       },
       "google/gemini-3.1-flash-lite": {
         "context_length": 1048576,
@@ -1917,28 +1836,6 @@
         "price_input_usd_per_m": 0.125,
         "price_output_usd_per_m": 0.75,
         "slug": "google/gemini-3.1-flash-lite-image:batch"
-      },
-      "google/gemini-3.1-flash-lite-preview": {
-        "context_length": 1048576,
-        "created": 1772512673,
-        "free_tier": false,
-        "hugging_face_id": null,
-        "input_modalities": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "key": "gemini-3.1-flash-lite",
-        "name": "Google: Gemini 3.1 Flash Lite Preview",
-        "open_weights": false,
-        "output_modalities": [
-          "text"
-        ],
-        "price_input_usd_per_m": 0.25,
-        "price_output_usd_per_m": 1.5,
-        "slug": "google/gemini-3.1-flash-lite-preview"
       },
       "google/gemini-3.1-flash-lite:batch": {
         "context_length": 1048576,
@@ -2681,8 +2578,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.0562,
-        "price_output_usd_per_m": 0.1688,
+        "price_input_usd_per_m": 0.075,
+        "price_output_usd_per_m": 0.225,
         "slug": "google/gemma-4-26b-a4b-it"
       },
       "google/gemma-4-26b-a4b-it:free": {
@@ -2741,8 +2638,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.069,
-        "price_output_usd_per_m": 0.116,
+        "price_input_usd_per_m": 0.06,
+        "price_output_usd_per_m": 0.1,
         "slug": "google/gemma-4-31b-it"
       },
       "google/gemma-4-31b-it:free": {
@@ -2895,8 +2792,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.075,
-        "price_output_usd_per_m": 0.225,
+        "price_input_usd_per_m": 0.4,
+        "price_output_usd_per_m": 1.2,
         "slug": "inclusionai/ling-3.1-flash"
       },
       "inclusionai/ling-3.2-air": {
@@ -3272,7 +3169,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.29,
+        "price_input_usd_per_m": 0.3,
         "price_output_usd_per_m": 1.2,
         "slug": "meta/muse-glimmer-1.5"
       },
@@ -3531,8 +3428,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.15,
-        "price_output_usd_per_m": 0.6,
+        "price_input_usd_per_m": 0.075,
+        "price_output_usd_per_m": 0.3,
         "slug": "minimax/minimax-m3.1-flash"
       },
       "minimax/minimax-m3:batch": {
@@ -4352,8 +4249,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.025,
-        "price_output_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.05,
+        "price_output_usd_per_m": 0.16,
         "slug": "nvidia/nemotron-3.5-lightning"
       },
       "nvidia/nemotron-3.5-lightning:free": {
@@ -7440,8 +7337,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.04,
-        "price_output_usd_per_m": 2.3,
+        "price_input_usd_per_m": 0.06,
+        "price_output_usd_per_m": 1.96,
         "slug": "qwen/qwen3.8-27b"
       },
       "qwen/qwen3.8-27b:batch": {
