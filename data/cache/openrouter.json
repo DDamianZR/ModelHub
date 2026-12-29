@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28",
+  "fetched_at": "2026-12-29",
   "payload": {
     "catalogue": {
       "aion-labs/aion-2.0": {
@@ -1110,8 +1110,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.2,
-        "price_output_usd_per_m": 0.9,
+        "price_input_usd_per_m": 0.1,
+        "price_output_usd_per_m": 0.45,
         "slug": "cognitivecomputations/dolphin-mistral-24b-venice-edition"
       },
       "cohere/command-a": {
@@ -1549,8 +1549,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.02,
-        "price_output_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.015,
+        "price_output_usd_per_m": 0.06,
         "slug": "deepseek/deepseek-v4.1-flash-1214"
       },
       "deepseek/deepseek-v4.1-flash-1214:batch": {
@@ -1568,7 +1568,7 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.023,
+        "price_input_usd_per_m": 0.038,
         "price_output_usd_per_m": 0.135,
         "slug": "deepseek/deepseek-v4.1-flash-1214:batch"
       },
@@ -2638,8 +2638,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.06,
-        "price_output_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.083,
+        "price_output_usd_per_m": 0.139,
         "slug": "google/gemma-4-31b-it"
       },
       "google/gemma-4-31b-it:free": {
@@ -3428,8 +3428,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.075,
-        "price_output_usd_per_m": 0.3,
+        "price_input_usd_per_m": 0.15,
+        "price_output_usd_per_m": 0.6,
         "slug": "minimax/minimax-m3.1-flash"
       },
       "minimax/minimax-m3:batch": {
@@ -6687,8 +6687,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.14,
-        "price_output_usd_per_m": 0.8,
+        "price_input_usd_per_m": 0.09,
+        "price_output_usd_per_m": 0.55,
         "slug": "qwen/qwen3-235b-a22b-2507"
       },
       "qwen/qwen3-30b-a3b": {
@@ -6795,8 +6795,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.15,
-        "price_output_usd_per_m": 0.6,
+        "price_input_usd_per_m": 0.07,
+        "price_output_usd_per_m": 0.28,
         "slug": "qwen/qwen3-coder-30b-a3b-instruct"
       },
       "qwen/qwen3-coder-flash": {
@@ -8199,8 +8199,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.15,
-        "price_output_usd_per_m": 0.5,
+        "price_input_usd_per_m": 0.19,
+        "price_output_usd_per_m": 1.5,
         "slug": "thinkingmachines/inkling-2-small"
       },
       "thinkingmachines/inkling-2-small:tee": {
@@ -9107,8 +9107,8 @@
         "output_modalities": [
           "text"
         ],
-        "price_input_usd_per_m": 0.02,
-        "price_output_usd_per_m": 0.1,
+        "price_input_usd_per_m": 0.015,
+        "price_output_usd_per_m": 0.06,
         "slug": "~deepseek/deepseek-flash-latest"
       },
       "~deepseek/deepseek-flash-latest:tee": {
