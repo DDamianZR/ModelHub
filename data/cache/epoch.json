@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29",
+  "fetched_at": "2026-12-30",
   "payload": {
     "boards": {
       "agentic": {
@@ -340,6 +340,12 @@
               "stderr": 0.936,
               "value": 1.33,
               "variant": "claude-sonnet-5-5_max"
+            },
+            "claude-sonnet-5.6": {
+              "measured_at": "2026-12-28",
+              "stderr": 2.89,
+              "value": 13.0,
+              "variant": "claude-sonnet-5-6_max"
             },
             "gemini-4-argon": {
               "measured_at": "2026-11-20",
@@ -953,6 +959,12 @@
               "stderr": 1.534,
               "value": 62.2,
               "variant": "kimi-k3.1-pro-together_max"
+            },
+            "kimi-k3.2-flash": {
+              "measured_at": "2026-12-29",
+              "stderr": 1.507,
+              "value": 34.8,
+              "variant": "kimi-k3.2-flash_max"
             },
             "mistral-5.0-flash": {
               "measured_at": "2026-12-18",
@@ -3221,6 +3233,15 @@
         "organization": "Moonshot",
         "release_date": "2026-10-23"
       },
+      "kimi-k3.2-flash": {
+        "accessibility": "API access",
+        "country": "China",
+        "display_name": "Kimi K3.2 Flash (high)",
+        "eci": 0.0,
+        "id_key": "kimi-k3.2-flash",
+        "organization": "Moonshot",
+        "release_date": "2026-12-22"
+      },
       "laguna-m.1": {
         "accessibility": "",
         "country": "United States of America",
@@ -3412,7 +3433,7 @@
       },
       "mistral-5.0-flash": {
         "accessibility": "Open weights (restricted use)",
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "display_name": "Mistral 5 Flash Preview (high)",
         "eci": 160.05,
         "id_key": "mistral-5-0-flash",
@@ -3421,7 +3442,7 @@
       },
       "mistral-5.0-nano": {
         "accessibility": "Open weights (restricted use)",
-        "country": "France,United States of America",
+        "country": "United States of America,France",
         "display_name": "Mistral 5 Nano Preview (high)",
         "eci": 156.97,
         "id_key": "mistral-5-0-nano",
@@ -7085,6 +7106,18 @@
           "stderr": 1.439,
           "value": 94.19,
           "variant": "kimi-k3.1-pro-together_max"
+        }
+      ],
+      "kimi-k3.2-flash": [
+        {
+          "benchmark_id": "gpqa_diamond",
+          "category": "reasoning",
+          "measured_at": "2026-12-29",
+          "source_type": "third_party_benchmark",
+          "source_url": "https://epoch.ai/benchmarks",
+          "stderr": 1.696,
+          "value": 92.11,
+          "variant": "kimi-k3.2-flash_max"
         }
       ],
       "magistral-small-2506": [

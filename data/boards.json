@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29",
+    "generated_at": "2026-12-30",
     "in_composite": false
   },
   "boards": [
@@ -376,6 +376,13 @@
               "value": 13.5,
               "stderr": 2.995,
               "measured_at": "2026-11-22"
+            },
+            {
+              "model_id": "anthropic-claude-sonnet-5-6",
+              "variant": "claude-sonnet-5-6_max",
+              "value": 13.0,
+              "stderr": 2.89,
+              "measured_at": "2026-12-28"
             },
             {
               "model_id": "openai-gpt-6-sol",
@@ -844,6 +851,13 @@
               "value": 34.9,
               "stderr": 1.508,
               "measured_at": "2026-08-10"
+            },
+            {
+              "model_id": "moonshot-kimi-k3.2-flash",
+              "variant": "kimi-k3.2-flash_max",
+              "value": 34.8,
+              "stderr": 1.507,
+              "measured_at": "2026-12-29"
             },
             {
               "model_id": "z-ai-zhipu-ai-glm-5.2",
