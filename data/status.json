@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T14:12:04+00:00",
+  "generated_at": "2026-12-31T14:26:02+00:00",
   "ok": true,
   "sources": {
     "epoch": {
       "state": "ok",
-      "last_success": "2026-12-30",
+      "last_success": "2026-12-31",
       "error": null,
       "consecutive_failures": 0
     },
     "livebench": {
       "state": "ok",
-      "last_success": "2026-12-30",
+      "last_success": "2026-12-31",
       "error": null,
       "consecutive_failures": 0,
       "category_rule": {
@@ -54,33 +54,33 @@
     },
     "lmarena": {
       "state": "ok",
-      "last_success": "2026-12-30",
+      "last_success": "2026-12-31",
       "error": null,
       "served_by": "filter",
       "consecutive_failures": 0
     },
     "openrouter": {
       "state": "ok",
-      "last_success": "2026-12-30",
+      "last_success": "2026-12-31",
       "error": null,
       "consecutive_failures": 0
     },
     "fx": {
       "state": "ok",
-      "last_success": "2026-12-30",
+      "last_success": "2026-12-31",
       "error": null,
       "consecutive_failures": 0
     },
     "llmfit": {
       "state": "ok",
-      "last_success": "2026-12-30",
+      "last_success": "2026-12-31",
       "error": null,
       "consecutive_failures": 0
     }
   },
   "snapshot_ages": {
     "epoch": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -89,7 +89,7 @@
     },
     "livebench": {
       "date": "2026-12-30",
-      "age_days": 0,
+      "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 30,
       "warn_days": 60,
@@ -106,7 +106,7 @@
     },
     "lmarena": {
       "date": "2026-12-28",
-      "age_days": 2,
+      "age_days": 3,
       "freshness": "fresh",
       "cadence_days": 4,
       "warn_days": 8,
@@ -114,7 +114,7 @@
       "category": "human_preference"
     },
     "openrouter": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 1,
@@ -122,7 +122,7 @@
       "degraded_days": 4
     },
     "llmfit": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "age_days": 0,
       "freshness": "fresh",
       "cadence_days": 7,
@@ -130,7 +130,7 @@
       "degraded_days": 28
     },
     "fx": {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "age_days": 1,
       "freshness": "fresh",
       "cadence_days": 3,
@@ -147,13 +147,13 @@
   "rejected_snapshots": [],
   "integrity": {
     "epoch": {
-      "normalised_sha256": "d2553fd82f0bf1c815b1a8e83d4f30cf565353c664808752ce71825a62ec2332",
+      "normalised_sha256": "53353c9546140689161726bb3e2d00d94f34954734d61ce1de43b3ad855cbe22",
       "requests": 1,
       "upstream": [
         {
           "url": "https://epoch.ai/data/benchmark_data.zip",
-          "sha256": "9e77666477c8663ecc7104821ee4557400907f22f1901337f052d3362deafc1f",
-          "bytes": 2554500
+          "sha256": "22ac954671a372f07caeaa2d83844041295ad4a57695684dc7744472fd5e859b",
+          "bytes": 2554548
         }
       ]
     },
@@ -164,27 +164,27 @@
     },
     "lmarena": {
       "normalised_sha256": "420a25926199927597b41bab734917b569a240a82bf2fd0df16cf2fdd070e2f6",
-      "requests": 13,
+      "requests": 18,
       "upstream": []
     },
     "openrouter": {
-      "normalised_sha256": "3450c09f8fd8a23094d52af2c7862d6ce8c1f630e159776eb1c73e63ee9efd64",
+      "normalised_sha256": "00049bf5d3f38d0976e99a0d633a593c924fb648c1e70001bae833e4bb18dc54",
       "requests": 1,
       "upstream": [
         {
           "url": "https://openrouter.ai/api/v1/models",
-          "sha256": "eb7e2a8472099a288588a38797dc377e6cbba100bd2184288654b4fe278a5621",
-          "bytes": 998494
+          "sha256": "2bb8a7a09d619c285c3b12cd7630eee6a862f61f92be76f3fddca23c19231228",
+          "bytes": 993444
         }
       ]
     },
     "fx": {
-      "normalised_sha256": "7f29b5b0cd2921beee369613f1ca89d65cc8fb51c4e3e18ef4b3e8734bb715e3",
+      "normalised_sha256": "489e23719864516852e7d70642cd747c184ef42bfa73c413c0054f736c48b52b",
       "requests": 1,
       "upstream": [
         {
           "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=MXN",
-          "sha256": "4fd2d6b5228f02c47e716788a01bdf3bf0f5a4fcd604a7b5f4a985172cdbeb6d",
+          "sha256": "59720d7ce902c08247054f04ad0acfc85cc4b78e5d54675969c90bde2c9ce54f",
           "bytes": 71
         }
       ]

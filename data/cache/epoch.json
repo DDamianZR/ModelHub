@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30",
+  "fetched_at": "2026-12-31",
   "payload": {
     "boards": {
       "agentic": {
@@ -324,9 +324,9 @@
               "variant": "claude-fable-5-1_max"
             },
             "claude-fable-5.2": {
-              "measured_at": "2026-12-23",
-              "stderr": 3.201,
-              "value": 16.17,
+              "measured_at": "2026-12-29",
+              "stderr": 3.288,
+              "value": 17.5,
               "variant": "claude-fable-5-2_max"
             },
             "claude-opus-5.5": {
@@ -334,6 +334,12 @@
               "stderr": 2.029,
               "value": 5.83,
               "variant": "claude-opus-5-5_max"
+            },
+            "claude-opus-5.6": {
+              "measured_at": "2026-12-29",
+              "stderr": 4.063,
+              "value": 32.83,
+              "variant": "claude-opus-5-6_max"
             },
             "claude-sonnet-5.5": {
               "measured_at": "2026-11-05",
